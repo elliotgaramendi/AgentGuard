@@ -1,0 +1,20 @@
+{
+  "device": "cpu",
+  "architecture": "arm64",
+  "python": "3.12.14",
+  "torch": "2.8.0",
+  "transformers": "4.57.3",
+  "dataset_sha256": "bfcca9ae515623541dc1983c94c4ed7cae9d26b42ae47d74b972e51bb6f7a21f",
+  "weights_sha256": "01671831dfec6818302153919efbfd6ee4ad91dd9fba7f3649bdd6cb7b0f16e4",
+  "seed": 42,
+  "threads": 4,
+  "examples": 128,
+  "examples_per_class": 64,
+  "batch_size": 8,
+  "max_length": 48,
+  "learning_rate": 2e-05,
+  "epochs": 1,
+  "parameters": 11171074,
+  "epoch_seconds": 3.62,
+  "peak_process_mib": 326.0
+}

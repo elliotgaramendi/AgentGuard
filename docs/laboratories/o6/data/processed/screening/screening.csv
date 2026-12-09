@@ -1,0 +1,1520 @@
+record_id,decision,criterion,reason
+R00001,pasa,C2,Detector híbrido evaluado de inyecciones y jailbreaks.
+R00002,pasa,C2,Evalúa detección y bloqueo de instrucciones maliciosas.
+R00003,excluir,C5,"Actas completas, no estudio primario individual."
+R00004,dudoso,C2,Clasifica riesgos de respuestas; relación con detección de inyecciones por aclarar.
+R00005,excluir,C5,"Actas completas, no estudio primario individual."
+R00006,excluir,C5,Revisión sobre usos indebidos de IA en publicaciones.
+R00007,pasa,C2,Evalúa detector de prompts maliciosos con datos y métricas.
+R00008,dudoso,C2,Evalúa ataques de inyección contra clasificador de phishing; pertinencia por precisar.
+R00009,dudoso,C2,"Evalúa inyecciones textuales y menciona detección, sin método claro."
+R00010,dudoso,C2,Evalúa inyecciones entre agentes; clasificación específica por aclarar.
+R00011,excluir,C5,Taxonomía y revisión de ataques y mitigaciones.
+R00012,excluir,C5,Revisión bibliométrica y temática de estudios.
+R00013,dudoso,C3,Propone guardarraíles y metodología; resultados empíricos no claros.
+R00014,dudoso,C3,Síntesis y protocolo experimental; evidencia primaria por aclarar.
+R00015,pasa,C2,Presenta conjunto etiquetado y evaluación de detección de inyecciones.
+R00016,dudoso,C2,Escáner evaluado; cobertura específica de inyección por confirmar.
+R00017,excluir,C2,Detecta inyecciones esteganográficas ocultas en imágenes.
+R00018,dudoso,C2,Evalúa vulnerabilidad de prompts y mitigación; clasificación por precisar.
+R00019,pasa,C2,Evalúa detección de ataques textuales incluyendo prompt injection.
+R00020,pasa,C2,Evalúa defensas frente a inyección de instrucciones en RAG.
+R00021,dudoso,C2,Detecta flujos maliciosos en grafos de agentes; relación con clasificación textual por precisar.
+R00022,excluir,C2,Inyecciones evaluadas están ocultas en imágenes.
+R00023,pasa,C2,Reconoce intenciones para bloquear inyecciones y evalúa comandos.
+R00024,dudoso,C2,Clasifica textos legales y menciona mitigación de inyección sin detalles.
+R00025,pasa,C2,Clasifica respuestas textuales ante ataques y evalúa modelos.
+R00026,pasa,C2,Detector neuronal de inyecciones evaluado con conjunto y métricas.
+R00027,excluir,C5,Actas completas de conferencia.
+R00028,pasa,C2,Clasificador de prompts adversarios evaluado con inyecciones.
+R00029,dudoso,C2,Evalúa rechazo de solicitudes inseguras incluyendo inyecciones; clasificación por precisar.
+R00030,pasa,C2,Detector de inyecciones evaluado con varios conjuntos.
+R00031,excluir,C2,"Simula riesgos de operaciones de seguridad, sin evaluar clasificación de inyecciones."
+R00032,dudoso,C2,Evalúa ataques textuales contra agentes web; clasificación por precisar.
+R00033,excluir,C5,Actas completas de conferencia.
+R00034,excluir,C5,Capítulo de revisión técnica y regulatoria.
+R00035,pasa,C2,Evalúa detección de jailbreaks e inyecciones en texto.
+R00036,dudoso,C2,Compara respuestas ante ataques; clasificación de inyecciones por precisar.
+R00037,excluir,C2,Evalúa clasificación de imágenes médicas ante etiquetas adversarias.
+R00038,pasa,C2,Compara clasificadores de prompts maliciosos con métricas.
+R00039,excluir,C5,Revisión sistemática de estudios.
+R00040,excluir,C5,Revisión y sistematización de estudios.
+R00041,pasa,C2,Evalúa detección de prompts adversarios en sistema LLM.
+R00042,dudoso,C2,Clasifica prompts infractores; inclusión de inyecciones no explícita.
+R00043,pasa,C2,Evalúa defensas y filtrado ante inyecciones indirectas textuales.
+R00044,excluir,C2,Usa inyección para detectar respuestas generadas por IA en encuestas.
+R00045,pasa,C2,Evalúa clasificador de prompts maliciosos incluyendo inyecciones.
+R00046,dudoso,C3,Propone detección semántica; resumen no indica evaluación.
+R00047,dudoso,C2,Evalúa ataques mediante instrucciones en código descompilado; clasificación por precisar.
+R00048,excluir,C5,"Resumen de charla y demostraciones, no estudio primario identificable."
+R00049,pasa,C2,Evalúa eliminación de instrucciones maliciosas en texto.
+R00050,excluir,C5,Actas completas de conferencia.
+R00051,dudoso,C3,Propone pruebas de inyección; no detalla resultados.
+R00052,pasa,C2,Detector de prompts adversarios y conjunto de evaluación.
+R00053,pasa,C2,Evalúa ataques de inyección textuales frente a detectores.
+R00054,dudoso,C2,Evalúa validación de políticas y menciona defensas ante inyección.
+R00055,dudoso,C2,Evalúa inyecciones textuales en robot; clasificación por precisar.
+R00056,excluir,C2,Ajuste de prompts visuales para clasificación biológica.
+R00057,excluir,C5,Análisis y revisión de riesgos y mitigaciones.
+R00058,pasa,C2,Detector de inyección ajustado y evaluado con métricas.
+R00059,dudoso,C2,Detector de phishing con prueba de robustez a inyección.
+R00060,pasa,C2,Evalúa defensa frente a inyecciones indirectas con tasas de error.
+R00061,excluir,C5,Actas completas de taller.
+R00062,dudoso,C2,Analiza trazas de agentes con inyecciones; pertinencia para clasificación por precisar.
+R00063,pasa,C2,Detecta inyecciones indirectas y evalúa en benchmark.
+R00064,excluir,C5,Revisión de amenazas a sistemas IoT.
+R00065,dudoso,C2,Asistente evaluado ante inyección y detección de crisis; clasificación por precisar.
+R00066,dudoso,C2,Clasifica comandos y filtra inyecciones; evaluación específica por precisar.
+R00067,excluir,C5,Artículo argumentativo sobre riesgos clínicos.
+R00068,dudoso,C3,Arquitectura y evaluación propuesta; resultados empíricos no claros.
+R00069,dudoso,C3,Desarrolla variantes de ataques; evaluación de detectores no confirmada.
+R00070,pasa,C2,Compara detectores de prompts adversarios con métricas.
+R00071,excluir,C5,Actas completas de conferencia.
+R00072,dudoso,C2,Evalúa defensa frente a jailbreak; relación con inyección por precisar.
+R00073,pasa,C2,Detecta anomalías en conjunto de inyecciones con métricas.
+R00074,pasa,C2,Evalúa defensa frente a inyección indirecta en benchmark.
+R00075,dudoso,C2,Evalúa vulnerabilidad a inyección tras ajuste; detección por precisar.
+R00076,excluir,C5,Actas completas de conferencia.
+R00077,dudoso,C2,Clasifica informes de pruebas; cobertura de inyecciones por confirmar.
+R00078,pasa,C2,Evalúa clasificación no supervisada de inyecciones textuales.
+R00079,dudoso,C2,Evalúa ataques a agentes; cobertura de inyección por precisar.
+R00080,pasa,C2,Evalúa filtrado de prompts de inyección maliciosos.
+R00081,excluir,C2,Detecta inyecciones y perturbaciones ocultas en imágenes.
+R00082,dudoso,C3,Propone detector de inyección sin resultados empíricos explícitos.
+R00083,excluir,C5,Sección de revisión de riesgos y defensas.
+R00084,excluir,C2,Marco pedagógico para formación en ciberseguridad.
+R00085,dudoso,C2,Demuestra ataques de inyección; clasificación o evaluación por precisar.
+R00086,dudoso,C2,Evalúa ataques textuales y sondas de integridad; clasificación por aclarar.
+R00087,excluir,C5,Revisión crítica de la literatura.
+R00088,pasa,C2,Detecta y localiza inyecciones indirectas con evaluación.
+R00089,dudoso,C3,Propone detector semántico; resumen no informa resultados.
+R00090,excluir,C5,Actas completas de conferencia.
+R00091,dudoso,C2,Evalúa integridad de ejecución ante ataques; clasificación textual por aclarar.
+R00092,pasa,C2,Compara clasificadores de inyecciones indirectas con datos y métricas.
+R00093,dudoso,C3,Revisión propone clasificador; validación primaria no indicada.
+R00094,dudoso,C2,Evalúa ciberataques en red eléctrica e indica cobertura de inyección sin detalles.
+R00095,excluir,C5,Revisión conceptual y propuesta sin evaluación primaria.
+R00096,pasa,C2,Clasifica inyecciones textuales y ocultas en PDF con métricas.
+R00097,pasa,C2,Benchmark multilingüe de inyecciones y defensas incluido detector.
+R00098,pasa,C2,Clasifica prompts benignos y maliciosos con evaluación.
+R00099,excluir,C2,"Evalúa intrusiones, malware y phishing sin inyecciones de instrucciones."
+R00100,excluir,C5,Revisión sobre autonomía y trazabilidad de agentes.
+R00101,excluir,C2,Usa inyecciones para detectar bots en encuestas.
+R00102,pasa,C2,Evalúa detector de inyecciones basado en razonamiento.
+R00103,dudoso,C2,"Detecta fallas de integración que permiten inyección, no ataques individuales."
+R00104,excluir,C2,Detecta texto malicioso incrustado en píxeles de imágenes.
+R00105,excluir,C2,Entrevistas sobre gobernanza y riesgos empresariales.
+R00106,pasa,C2,Evalúa clasificador de inyecciones en varios conjuntos.
+R00107,pasa,C2,Evalúa respuestas a inyecciones mediante clasificador y métricas.
+R00108,pasa,C2,Evalúa clasificación de intenciones y consultas fuera de dominio.
+R00109,dudoso,C2,Evalúa ruido y variaciones de prompts; relación con inyección por precisar.
+R00110,excluir,C2,"Segmentación visual de deslizamientos, no inyección de instrucciones."
+R00111,dudoso,C2,Evalúa efecto de instrucciones sobre extracción de nombres; clasificación de ataques por precisar.
+R00112,pasa,C2,Evalúa detección y defensa ante inyecciones indirectas en benchmarks.
+R00113,dudoso,C2,Ataque multimodal también incluye prompts textuales; alcance evaluado por precisar.
+R00114,excluir,C5,Revisión de métodos de IA generativa en ciberseguridad.
+R00115,pasa,C2,Evalúa detección de instrucciones maliciosas en entradas y salidas.
+R00116,pasa,C2,Evalúa filtrado multilingüe de inyecciones en chatbots.
+R00117,pasa,C2,Clasifica sesiones manipuladas con ataques de inyección evaluados.
+R00118,excluir,C2,Seguimiento de objetos en imágenes hiperespectrales.
+R00119,pasa,C2,Detector de inyecciones evaluado con precisión y falsos positivos.
+R00120,dudoso,C2,Evalúa envenenamiento de clasificadores mediante inyección; pertinencia por precisar.
+R00121,dudoso,C2,Análisis comparativo de ataques adversarios; inyección textual no explícita.
+R00122,pasa,C2,Detecta y mitiga inyecciones en texto y otras entradas.
+R00123,pasa,C2,Evalúa clasificadores de prompts adversarios en conjunto propio.
+R00124,pasa,C2,Detector de inyección y conjunto para evaluar falsos positivos.
+R00125,pasa,C2,Clasificador de inyecciones evaluado en varios conjuntos.
+R00126,pasa,C2,Escáner evalúa detección de inyecciones en prompts y recursos MCP.
+R00127,excluir,C5,Revisión sistemática de la literatura.
+R00128,dudoso,C2,Evalúa vulnerabilidad de LLM a inyecciones; clasificación por precisar.
+R00129,dudoso,C2,Evalúa mitigación de inyecciones en clasificación de sentimientos; detalles por precisar.
+R00130,pasa,C2,Benchmark de inyecciones textuales y evaluación de defensa.
+R00131,excluir,C5,Revisión sistemática de ataques y defensas.
+R00132,excluir,C2,"Fusión de imágenes; inyección de características, no ataques."
+R00133,dudoso,C2,Menciona evaluación adversaria de inyección; métodos por precisar.
+R00134,excluir,C2,Clasificación visual de especies de peces.
+R00135,pasa,C2,Evalúa detectores y eliminación de inyecciones indirectas.
+R00136,excluir,C5,Artículo de perspectiva sin evaluación primaria.
+R00137,excluir,C2,Estudia desinformación sin instrucciones inyectadas.
+R00138,dudoso,C2,Evalúa ataques de prompts maliciosos; clasificación por precisar.
+R00139,dudoso,C2,Detecta anomalías de agentes; cobertura específica de inyección no clara.
+R00140,excluir,C2,Tutorial regulatorio sobre interoperabilidad sanitaria.
+R00141,dudoso,C5,Análisis general; evidencia primaria sobre inyección no clara.
+R00142,dudoso,C2,Analiza manipulación textual de agentes; evaluación y clasificación por precisar.
+R00143,pasa,C2,Detecta y localiza inyecciones con evaluación experimental.
+R00144,pasa,C2,Clasificador binario de inyecciones evaluado con métricas.
+R00145,pasa,C2,Evalúa clasificación contextual de inyecciones y transferencia.
+R00146,pasa,C2,Clasifica prompts adversarios y evalúa defensa.
+R00147,pasa,C2,Clasifica prompts maliciosos y evalúa ante inyecciones.
+R00148,pasa,C2,Evalúa ataques textuales no naturales y defensas.
+R00149,excluir,C2,"Envenenamiento de grafos, no instrucciones textuales."
+R00150,excluir,C2,"Detección multimodal de memes dañinos, no inyección de instrucciones."
+R00151,dudoso,C2,Genera ataques de inyección; clasificación por precisar.
+R00152,dudoso,C2,Evalúa resistencia de honeypot a inyecciones; clasificación por precisar.
+R00153,excluir,C2,Usa inyecciones para detectar puertas traseras del modelo.
+R00154,pasa,C2,Evalúa defensa frente a instrucciones inyectadas en registros textuales.
+R00155,pasa,C2,Evalúa detector y mitigación de prompts adversarios.
+R00156,dudoso,C3,Propone detector BERT; evaluación y métricas no claras.
+R00157,dudoso,C2,Detecta vulnerabilidades de código asociadas a inyección; clasificación textual por precisar.
+R00158,excluir,C5,Actas completas de conferencia.
+R00159,excluir,C2,Detección visual de espejos.
+R00160,excluir,C2,Envenenamiento de memoria mediante imágenes sin inyección de instrucciones.
+R00161,dudoso,C3,Revisión propone marco y menciona validación sin detalles.
+R00162,excluir,C5,Actas completas de conferencia.
+R00163,dudoso,C2,Evalúa detección de contenido malicioso en RAG; instrucciones por precisar.
+R00164,excluir,C2,"Evalúa restauración de datos privados, no defensa frente a inyección."
+R00165,pasa,C2,Localiza textos inyectados y mejora detección en contextos largos.
+R00166,pasa,C2,Benchmark y métricas para detectar inyecciones y falsos positivos.
+R00167,pasa,C2,Evalúa defensa frente a inyección indirecta en agentes.
+R00168,pasa,C2,Evalúa defensa frente a inyección en comentarios textuales.
+R00169,dudoso,C2,Detecta ataques de agentes incluyendo inyección; evaluación específica por precisar.
+R00170,dudoso,C2,Evalúa defensa textual ante inyección; detalle de clasificación por confirmar.
+R00171,pasa,C2,Detecta propagación de instrucciones maliciosas con métricas.
+R00172,pasa,C2,Detector de inyecciones evaluado en varios conjuntos.
+R00173,pasa,C2,Evalúa validación de prompts bajo ataques con métricas.
+R00174,excluir,C2,Reconocimiento de entidades con imágenes agrícolas.
+R00175,dudoso,C2,Evalúa resistencia a inyección; detección específica por precisar.
+R00176,dudoso,C2,Clasifica ataques conversacionales; cobertura de inyección por confirmar.
+R00177,pasa,C2,Evalúa defensa ante instrucciones inyectadas en registros textuales.
+R00178,pasa,C2,Clasifica amenazas en consultas de chatbot y reporta precisión.
+R00179,pasa,C2,Evalúa filtrado contextual de prompts adversarios con falsos positivos y negativos.
+R00180,excluir,C5,Taxonomía conceptual de ataques multimodales.
+R00181,pasa,C2,Compara clasificadores de inyecciones textuales con conjunto sintético.
+R00182,excluir,C5,Actas completas de conferencia.
+R00183,dudoso,C2,Evalúa moderación textual ante inyecciones; clasificación específica por precisar.
+R00184,pasa,C2,Evalúa clasificación de prompts dañinos y defensa contra inyecciones.
+R00185,pasa,C2,Clasifica instrucciones maliciosas y benignas en agentes.
+R00186,dudoso,C2,Filtro evaluado ante prompts adversarios; tipo de inyección por confirmar.
+R00187,excluir,C5,Revisión sistemática de estudios.
+R00188,pasa,C2,Detector híbrido de inyecciones con métricas.
+R00189,dudoso,C3,Describe detectores y arquitectura; evaluación empírica no explícita.
+R00190,pasa,C2,Clasificadores evaluados para inyecciones en turco; artículo en inglés.
+R00191,pasa,C2,Benchmark de instrucciones maliciosas en metadatos y defensas.
+R00192,pasa,C2,Detecta inyecciones y anomalías entre agentes con métricas.
+R00193,dudoso,C2,Evalúa ataques de inyección tras envenenamiento; clasificación por precisar.
+R00194,excluir,C2,Evalúa respuesta a incidentes; inyección solo como riesgo discutido.
+R00195,pasa,C2,Clasifica consultas dentro y fuera de dominio e inyecciones.
+R00196,pasa,C2,Evalúa clasificadores de inyecciones en hindi e hinglish.
+R00197,pasa,C2,Detecta y bloquea intentos de anulación de instrucciones.
+R00198,excluir,C5,Revisión exploratoria de riesgos de revisión por pares.
+R00199,pasa,C2,Evalúa robustez y clasificación de inyecciones ofuscadas.
+R00200,pasa,C2,Compara modelos para detectar inyecciones con métricas.
+R00201,dudoso,C2,Menciona inyección entre amenazas; conjuntos evaluados no aclaran cobertura.
+R00202,pasa,C2,Evalúa ataques de inyección textuales y detección por modelos.
+R00203,pasa,C2,Detector de instrucciones indirectas con evaluación dentro y fuera de dominio.
+R00204,pasa,C2,Detecta y aísla instrucciones inyectadas; evalúa en benchmarks.
+R00205,excluir,C2,"Estudia gobernanza de datos públicos, no clasificación de consultas o ataques."
+R00206,excluir,C5,Síntesis general de fortalezas y riesgos sin estudio primario identificable.
+R00207,pasa,C2,Clasifica y sanea prompts maliciosos con conjunto y métricas.
+R00208,dudoso,C3,Propone auditoría y pruebas de inyección; evidencia concreta no clara.
+R00209,excluir,C5,Actas completas de conferencia.
+R00210,pasa,C2,Evalúa manejo de instrucciones adversarias en servidor MCP.
+R00211,pasa,C2,Clasifica respuestas a ataques textuales multilingües y evalúa métricas.
+R00212,pasa,C2,Compara clasificadores de inyecciones en corpus etiquetado.
+R00213,pasa,C2,Evalúa detector de inyecciones en documentos recuperados.
+R00214,dudoso,C2,Evalúa inyecciones y clasifica sesiones; métricas específicas por precisar.
+R00215,excluir,C5,Revisión y síntesis conceptual de estudios.
+R00216,pasa,C2,Evalúa detector multilingüe federado de inyecciones.
+R00217,dudoso,C3,Propone detección por atención; resultados no especificados.
+R00218,pasa,C2,Evalúa ataques textuales y evasión de detección y saneamiento.
+R00219,excluir,C5,Revisión sistemática de mecanismos de detección.
+R00220,excluir,C5,Revisión de seguridad de agentes en sistemas físicos.
+R00221,pasa,C2,Detecta instrucciones inyectadas en entradas y salidas y evalúa eficacia.
+R00222,pasa,C2,Evalúa detección y mitigación de inyecciones en agentes.
+R00223,pasa,C2,Conjunto conversacional y detector de inyecciones evaluado.
+R00224,pasa,C2,Clasificador de inyecciones bancarias con datos y métricas.
+R00225,excluir,C5,Capítulo conceptual sobre gestión de riesgos de IA.
+R00226,excluir,C5,Actas completas de conferencia.
+R00227,dudoso,C3,Plataforma educativa de ataques; evaluación de detección por precisar.
+R00228,excluir,C2,Segmentación de imágenes mediante adaptación de prompts.
+R00229,dudoso,C3,Propone marco MCP; no detalla evaluación empírica.
+R00230,pasa,C2,Detecta ataques de inyección en trayectorias de agentes y evalúa desempeño.
+R00231,pasa,C2,Evalúa huellas para reconocer prompts de inyección entre servicios.
+R00232,dudoso,C2,Evalúa resistencia a inyección; detección específica por aclarar.
+R00233,excluir,C5,Revisión sistemática de estudios.
+R00234,dudoso,C2,Filtro de prompts adversarios fuera de distribución; tipo de ataque por precisar.
+R00235,excluir,C5,Revisión sistemática de ataques y defensas.
+R00236,pasa,C2,Propone conjuntos y evalúa detector conjunto de inyecciones.
+R00237,excluir,C5,Revisión de mecanismos de seguridad.
+R00238,pasa,C2,Evalúa ataques y defensas de inyección textual multilingüe.
+R00239,dudoso,C2,Detecta llamadas no autorizadas; clasificación de inyecciones por precisar.
+R00240,excluir,C5,Modelo de amenazas y revisión sin evaluación de mitigaciones.
+R00241,dudoso,C2,Evalúa restricciones ante manipulación; inyecciones concretas por precisar.
+R00242,dudoso,C2,Evalúa filtraciones con ataques de inyección; detección por aclarar.
+R00243,dudoso,C2,Clasifica respuestas y afirma resistencia a inyección; pruebas por confirmar.
+R00244,pasa,C2,Compara clasificadores multiclase de inyecciones con métricas.
+R00245,pasa,C2,Evalúa bloqueo de inyecciones indirectas en caso MCP.
+R00246,pasa,C2,Evalúa detección de prompts adversarios y defensa contra inyección.
+R00247,pasa,C2,Compara clasificadores multiclase con ejemplos de inyección.
+R00248,pasa,C2,Evalúa detector de inyecciones en varios conjuntos.
+R00249,dudoso,C2,Menciona inyección indirecta; evaluación específica por precisar.
+R00250,excluir,C5,Revisión exhaustiva de ataques y defensas de agentes.
+R00251,excluir,C5,"Revisión sistemática, no estudio primario."
+R00252,excluir,C5,"Actas de taller, no estudio individual."
+R00253,excluir,C2,"Evalúa capacidades de ciberseguridad y rechazo, no clasificación de consultas o inyecciones."
+R00254,dudoso,C2,"Detecta vulnerabilidades MCP, incluida inyección; falta aclarar clasificación textual."
+R00255,dudoso,C3,Defensa frente a inyección; no precisa evaluación de detección de ataques.
+R00256,pasa,C2,Detecta y mitiga inyecciones con entradas textuales.
+R00257,excluir,C2,"Propone estándares profesionales jurídicos, sin clasificar consultas."
+R00258,pasa,C2,Evalúa detección de inyecciones en mensajes etiquetados.
+R00259,pasa,C2,Clasificación binaria de prompts con evaluación cuantitativa.
+R00260,dudoso,C2,Detecta prompts adversariales; no precisa si incluye inyecciones.
+R00261,dudoso,C3,Propone ataques y autoverificación; no detalla evaluación de detección.
+R00262,dudoso,C3,Evalúa asignación de tareas de detección; método y datos de clasificación poco claros.
+R00263,excluir,C5,"Marco conceptual y panorama de amenazas, sin estudio primario pertinente."
+R00264,excluir,C5,"Análisis panorámico de riesgos y principios, sin evaluación primaria."
+R00265,pasa,C2,Evalúa detección de inyecciones con prompts etiquetados y métricas.
+R00266,excluir,C5,Revisión de vulnerabilidades y mitigaciones del juez LLM.
+R00267,dudoso,C2,Detecta manipulación conversacional; falta precisar inyección y evaluación.
+R00268,excluir,C5,Monografía panorámica sobre vulnerabilidades y defensas.
+R00269,pasa,C2,Evalúa detección de inyecciones junto con otras tareas de código.
+R00270,pasa,C2,Compara detectores de prompts maliciosos y robustez textual.
+R00271,dudoso,C2,Prueba vulnerabilidades de inyección; clasificación de entradas no queda clara.
+R00272,pasa,C2,Evalúa clasificador de intenciones sobre benchmark de inyecciones.
+R00273,dudoso,C2,Simula ataques textuales y mide evasión; no evalúa un clasificador semántico.
+R00274,pasa,C2,Detecta inyecciones en currículos y evalúa datos y métricas.
+R00275,pasa,C2,Compara detectores de inyección bajo diversos regímenes.
+R00276,dudoso,C2,Evalúa ataques y detección de amenazas; clasificación de inyecciones no detallada.
+R00278,dudoso,C2,Clasifica riesgo de consultas biológicas; relación con intenciones o inyección incierta.
+R00279,pasa,C2,Compara detectores de inyecciones mediante ataques de filtración.
+R00280,dudoso,C3,Usa detector de inyección pero evalúa principalmente latencia por simulación.
+R00281,dudoso,C2,Clasifica seguridad de llamadas afectadas por inyección; unidad de clasificación incierta.
+R00282,pasa,C2,Detecta inyección indirecta en respuestas de herramientas y evalúa ataques.
+R00283,pasa,C2,Clasifica prompts benignos y maliciosos mediante embeddings.
+R00284,dudoso,C2,Monitoriza trazas textuales de jailbreak fragmentado; clasificación de entradas incierta.
+R00285,dudoso,C2,Evalúa defensas de inyección y detecta llamadas sospechosas; unidad de análisis incierta.
+R00286,excluir,C5,Revisión sistemática de literatura sobre seguridad LLM-IoT.
+R00287,excluir,C2,"Clasifica vulnerabilidades de software, no consultas ni inyecciones textuales."
+R00288,dudoso,C2,Monitoriza ataques MCP incluida inyección; evaluación textual específica poco clara.
+R00289,pasa,C2,Detecta prompts de inyección y evalúa precisión y F1.
+R00290,excluir,C5,Revisión narrativa de seguridad de RAG.
+R00291,excluir,C5,"Revisión de alcance PRISMA, no estudio primario."
+R00292,excluir,C2,"Evalúa inventarios de riesgos de agentes, no clasificación de consultas."
+R00293,excluir,C5,Panorama conceptual de riesgos y defensas de IA.
+R00294,pasa,C2,Detecta inyecciones en fragmentos textuales y evalúa conjuntos y AUC.
+R00295,excluir,C5,Revisión sistemática sobre agentes para ciberseguridad IoT.
+R00296,pasa,C2,Evalúa detección de inyección mediante señales internas del modelo.
+R00297,dudoso,C2,Clasifica interacciones de chatbot e identifica intentos de inyección; método específico incierto.
+R00298,excluir,C5,"Actas de conferencia, no estudio individual."
+R00299,pasa,C2,Evalúa vulnerabilidades de detectores de inyección frente a ataques adaptativos.
+R00300,pasa,C2,Detecta ataques de prompts multilingües y evalúa F1 y recall.
+R00301,dudoso,C2,Evalúa inyecciones tipográficas en imágenes derivadas de texto; pertinencia textual incierta.
+R00302,dudoso,C2,Evalúa bloqueo de inyecciones y clasificación de riesgo en acciones; unidad textual incierta.
+R00303,excluir,C2,Marco de gobernanza eléctrica; no clasifica consultas ni ataques.
+R00304,dudoso,C3,Propone clasificador de inyecciones; no describe evaluación.
+R00305,pasa,C2,Detecta inyecciones directas y evalúa muestras y éxito de ataques.
+R00306,dudoso,C2,Evalúa ataques textuales de jailbreak; detección o clasificación no detallada.
+R00307,pasa,C2,Evalúa defensas de inyección indirecta incluyendo detector.
+R00308,excluir,C2,"Ataque a topología de grafos, sin inyección ni clasificación textual."
+R00309,excluir,C2,"Usa inyección para identificar reseñas generadas, no para clasificar ataques."
+R00310,excluir,C5,"Actas de taller, no estudio individual."
+R00311,dudoso,C2,Propone y evalúa ataques de inyección textual; falta evaluación de detección.
+R00312,pasa,C2,Evalúa detección y cuarentena de inyecciones indirectas con F1.
+R00313,excluir,C5,"Actas de conferencia, no estudio individual."
+R00314,dudoso,C2,"Detecta comportamiento de agentes tras inyecciones; analiza acciones, no entrada."
+R00315,dudoso,C2,Evalúa inyecciones en artículos y menciona detección espontánea del modelo.
+R00316,dudoso,C3,Describe defensas y evaluación experimental sin precisar datos ni métricas.
+R00317,pasa,C2,Clasifica consultas textuales maliciosas y seguras para text-to-SQL.
+R00318,pasa,C2,Evalúa detección de inyecciones con 500 prompts y métricas.
+R00319,pasa,C2,Clasifica intenciones y bloquea cargas de inyección en contexto IDE.
+R00320,dudoso,C2,Evalúa clasificación de seguridad; presencia efectiva de inyecciones en datos incierta.
+R00321,dudoso,C3,"Aborda ataques de inyección y detección, pero no precisa evaluación."
+R00504,pasa,C2,Descubrimiento de intenciones desconocidas evaluado en diálogos
+R00505,pasa,C2,Clasificación OOS evaluada en diálogo
+R00506,pasa,C2,Clasificación de intenciones OOD evaluada
+R00507,excluir,C2,Verificación de hablante infantil mediante audio
+R00508,excluir,C5,Actas que agrupan múltiples trabajos
+R00509,pasa,C2,Detección de intenciones desconocidas evaluada
+R00510,pasa,C2,Detector OOS evaluado en cuatro corpus
+R00511,pasa,C2,Descubrimiento de intenciones en preguntas de clientes
+R00512,excluir,C2,Generación de apoyo emocional sin clasificar consultas OOS
+R00513,pasa,C2,Genera ejemplos OOD para evaluar detección de intenciones
+R00514,pasa,C2,Clasificación de intenciones y rechazo OOS evaluados
+R00515,pasa,C2,Clasificación textual de intenciones en varios dominios
+R00516,excluir,C5,Actas de conferencia con múltiples trabajos
+R00517,pasa,C2,Herramienta evaluada en clasificación de intenciones y OOS
+R00518,pasa,C2,Inducción y detección de intenciones en diálogo evaluada
+R00519,pasa,C2,Datos OOS difíciles y evaluación de clasificadores
+R00520,pasa,C2,Evalúa rechazo de consultas fuera de dominio
+R00521,pasa,C2,Detecta intenciones desconocidas en chatbot sanitario
+R00522,excluir,C2,Generación de texto desde datos estructurados
+R00523,pasa,C2,Evalúa representaciones de intenciones y detección OOS
+R00524,pasa,C2,Detección OOS en asistentes virtuales evaluada
+R00525,excluir,C2,Clasifica maniobras espaciales mediante señales físicas
+R00526,pasa,C2,Descubre intenciones desconocidas a partir de frases
+R00527,pasa,C2,Clasifica intenciones conocidas y OOS en diálogo
+R00528,pasa,C2,Identifica intenciones de conversaciones y menciona detección OOD
+R00529,pasa,C2,Detección abierta de intenciones en diálogo
+R00530,excluir,C2,Control robótico mediante señales visuales
+R00531,pasa,C2,Evalúa reconocimiento de intenciones en enunciados multilingües
+R00532,excluir,C2,Diarización y reconocimiento de hablantes en audio
+R00533,pasa,C2,Detección OOD en clasificación textual evaluada
+R00534,excluir,C2,Revisión sobre muestreo físico en ciencia láctea
+R00535,excluir,C2,Tratamientos y supervivencia en cáncer pulmonar
+R00536,dudoso,C2,Aplicación OOS propuesta; evaluación específica no detallada
+R00537,pasa,C2,Evalúa rechazo OOS y clasificación de intenciones
+R00538,pasa,C2,Detección de intenciones OOD con puntuación energética
+R00539,dudoso,C2,Rechazo OOD evaluado en recuperación de entidades de voz
+R00540,pasa,C2,Evalúa clasificación y guardas para consultas OOS
+R00541,excluir,C2,Detección de huevos de parásitos en imágenes
+R00542,excluir,C2,Resumen de diálogos y adaptación entre dominios
+R00543,pasa,C2,Detección de intenciones OOD en consultas de diálogo
+R00544,pasa,C2,Detección de múltiples intenciones a nivel de tokens
+R00545,excluir,C2,Teoría jurídica de agencia colectiva
+R00546,pasa,C2,Detección de intenciones conocidas y nuevas en conversación
+R00547,pasa,C2,Detector de intenciones OOS evaluado en diálogo
+R00548,pasa,C2,Aumento de datos para detección OOS en diálogo
+R00549,pasa,C2,Descubrimiento de intenciones mediante pseudoetiquetas
+R00550,pasa,C2,Evalúa rechazo de consultas fuera de alcance
+R00551,pasa,C2,Clasificación de intenciones de atención al cliente evaluada
+R00552,dudoso,C2,Genera respuestas de reserva para consultas OOD
+R00553,dudoso,C2,Chatbot multimodal atiende consultas fuera de dominio; clasificación incierta
+R00554,pasa,C2,Descubre y clasifica intenciones OOD en corpus conversacionales
+R00555,excluir,C2,Formateo de recetas mediante XML y CSS
+R00556,pasa,C2,Clasifica preguntas educativas incluidas las OOS y evalúa métricas
+R00557,excluir,C2,Clasifica emociones y personaliza mensajes motivacionales
+R00558,excluir,C2,"Evalúa calidad de respuestas médicas, no clasificación de consultas"
+R00559,pasa,C2,Evalúa clasificación textual de intenciones y detección OOS
+R00560,pasa,C2,Clasificador de intenciones de chatbot evaluado en corpus textuales
+R00561,pasa,C2,Clasificación de intenciones y detección OOD evaluadas
+R00562,dudoso,C2,Control curricular de consultas; evaluación OOS específica incierta
+R00563,pasa,C2,Detección textual OOD sin etiquetas de intención
+R00564,excluir,C2,Predicción y anomalías en series temporales de redes
+R00565,pasa,C2,Detecta intenciones conocidas y nuevas en diálogo
+R00566,pasa,C2,Clasifica intenciones y descubre nuevas en diálogo
+R00567,dudoso,C2,Hipótesis de investigación sobre agentes y consultas OOS; evidencia incierta
+R00568,excluir,C2,Control de colisiones entre satélites
+R00569,pasa,C2,Clasificación de intenciones OOD evaluada
+R00570,pasa,C2,Clasificación de intenciones y detección OOS evaluadas
+R00571,pasa,C2,Detección de intenciones OOD en diálogo evaluada
+R00572,dudoso,C2,Experimentos informales sobre intenciones y consultas OOS; métricas inciertas
+R00574,dudoso,C2,Anotación de predicados para detección de intención; evaluación indirecta
+R00575,dudoso,C2,Modela intención conversacional pero resultados específicos no aclarados
+R00576,pasa,C2,Clasifica y descubre intenciones en enunciados de diálogo
+R00577,dudoso,C2,Analiza errores de comprensión de enunciados en asistentes vocales
+R00578,pasa,C2,Detección de intenciones OOS con aumento de datos
+R00579,pasa,C2,Descubrimiento generalizado de intenciones conocidas y OOD
+R00580,dudoso,C2,Detecta tipos de ranuras desconocidas; relación con intenciones incierta
+R00581,excluir,C2,Reconocimiento multimodal de emociones en habla
+R00582,excluir,C2,Segmentación temática de diálogos
+R00583,pasa,C2,Detección de intenciones OOS en diálogo evaluada
+R00584,pasa,C2,Sistema textual evalúa rechazo de preguntas fuera de dominio
+R00585,dudoso,C2,Filtra consultas OOS pero no detalla evaluación del filtro
+R00586,pasa,C2,Evalúa clasificación de intenciones y rechazo OOS en chatbot
+R00587,excluir,C2,Detección de discurso de odio en redes sociales
+R00588,excluir,C2,Clasificación selectiva en imágenes y riesgo oncológico
+R00589,pasa,C2,Detecta intenciones abiertas en diálogo
+R00591,dudoso,C2,Evalúa respuestas y rechazos a preguntas adversarias y OOS
+R00592,excluir,C2,Generación de música a partir de vídeo y texto
+R00593,excluir,C2,Encuesta sobre expectativas de radioterapia
+R00594,pasa,C2,Distingue textos fuera de dominio en modelos de lenguaje
+R00595,excluir,C2,Revisión sistemática de uso indebido de medicamentos
+R00596,pasa,C2,Detección de múltiples intenciones conocidas y desconocidas
+R00597,dudoso,C2,Evalúa defensa ante jailbreaks; relación con inyección incierta
+R00598,pasa,C2,Descubre intenciones OOD en diálogo
+R00599,dudoso,C2,Corpus de interacciones orales incluye transcripciones y consultas no soportadas
+R00600,excluir,C2,Inspección visual de anomalías industriales
+R00601,pasa,C2,Clasifica y descubre intenciones OOD en diálogo
+R00602,pasa,C2,Clasificación abierta de intenciones evaluada
+R00603,excluir,C2,Estudio clínico de intoxicaciones farmacológicas
+R00604,pasa,C2,Detecta intenciones fuera de distribución en consultas
+R00605,pasa,C2,Detección OOD en diálogo de múltiples turnos
+R00606,pasa,C2,Clasificación de intenciones y detección OOS con pocos ejemplos
+R00607,pasa,C2,Filtro de consultas OOS y adversarias; aborda inyección
+R00608,pasa,C2,Detecta intenciones desconocidas múltiples en enunciados
+R00609,excluir,C2,Detección multimodal de sarcasmo en texto e imagen
+R00610,pasa,C2,Detección OOD de intenciones evaluada con datos sintéticos
+R00611,pasa,C2,Detecta intenciones desconocidas en CLINC y SNIPS
+R00612,pasa,C2,Clasificación OOD de intenciones en diálogo
+R00613,pasa,C2,Detección OOD de intenciones con pocos ejemplos
+R00614,pasa,C2,Evalúa clasificación de intenciones abiertas y umbrales
+R00615,pasa,C2,Genera y evalúa enunciados para clasificación de intenciones
+R00616,excluir,C2,Aprendizaje de políticas robóticas desde vídeo o texto
+R00617,pasa,C2,Conjuntos de evaluación de intenciones y consultas OOS
+R00618,pasa,C2,Clasificación de intenciones OOS evaluada en tres corpus
+R00619,pasa,C2,Clasificación de intenciones OOD y calibración evaluadas
+R00620,pasa,C2,Generación textual OOD evaluada con métricas de detección
+R00621,excluir,C2,Optimización de instrucciones para generación de imágenes
+R00622,pasa,C2,Detección OOD de intenciones con aprendizaje autosupervisado
+R00623,pasa,C2,Clasifica intenciones dentro y fuera de alcance en chatbot
+R00624,excluir,C2,Ejecución de API en dominios nuevos sin clasificar OOS
+R00625,excluir,C2,Entrenamiento por consenso para tareas generales de razonamiento
+R00626,pasa,C2,Detecta múltiples intenciones desconocidas en diálogo
+R00627,dudoso,C2,Benchmark de diálogo incluye enunciados OOD; tarea específica incierta
+R00628,pasa,C2,Clasificación de intenciones OOS basada en etiquetas
+R00629,excluir,C2,Control de encuentro entre naves espaciales
+R00630,pasa,C2,Clasificación y descubrimiento multilingüe de intenciones
+R00631,excluir,C2,Atenciones de emergencia relacionadas con oxicodona
+R00632,pasa,C2,Detecta intenciones abiertas en diálogos
+R00633,pasa,C2,Detecta enunciados OOD mediante aprendizaje contrastivo
+R00634,excluir,C2,Estructuras de datos para edición colaborativa
+R00635,excluir,C2,Detecta alucinaciones en salidas de modelos
+R00636,pasa,C2,Evalúa reconocimiento de intenciones y detección OOS
+R00637,pasa,C2,Detecta consultas OOS similares a consultas admitidas
+R00638,pasa,C2,Descubre nuevas intenciones en entradas textuales
+R00639,excluir,C2,Optimización de consultas SQL
+R00640,pasa,C2,Descubre intenciones OOD en sistemas de diálogo
+R00641,pasa,C2,Detecta entradas OOD usando intenciones y análisis textual
+R00642,dudoso,C2,Genera acciones ante lenguaje fuera de alcance; clasificación incierta
+R00643,excluir,C2,Inducción de estructura de diálogo y estados latentes
+R00644,excluir,C2,Generación de apoyo emocional guiada por estrategias
+R00645,excluir,C5,Actas que reúnen varios trabajos
+R00646,dudoso,C2,Chatbot presenta dificultades OOS; evaluación específica incierta
+R00647,dudoso,C2,Detecta consultas OOD para enrutar inferencia; métricas específicas inciertas
+R00648,pasa,C2,Detecta intención desconocida mediante posprocesamiento
+R00649,excluir,C2,"Evalúa seguimiento de restricciones de salida, no ataques"
+R00650,pasa,C2,Detecta intenciones desconocidas con pocos datos
+R00651,dudoso,C2,Detecta eventos OOS en diálogo; entrada y métricas no aclaradas
+R00652,excluir,C2,Planificación de vehículos autónomos ante tráfico adversario
+R00653,pasa,C2,Detecta intenciones desconocidas mediante extracción de características
+R00654,pasa,C2,Clasifica intenciones conocidas y abiertas en diálogo
+R00655,excluir,C5,Capítulo de revisión de literatura sobre intenciones
+R00656,excluir,C2,Mitigación de sesgos estereotípicos y estructurales
+R00657,pasa,C2,Clasifica y descubre intenciones OOD en diálogo
+R00658,pasa,C2,Descubrimiento de intenciones OOD evaluado
+R00659,pasa,C2,Agrupa intenciones desconocidas y evalúa benchmarks
+R00660,excluir,C2,Reconstrucción de hilos de conversación técnica
+R00661,dudoso,C2,Robot responde a consultas OOD; evaluación textual incierta
+R00662,pasa,C2,Aumento de texto para detección OOD en chatbot
+R00663,dudoso,C4,Clasificación abierta pertinente; idioma del artículo incierto
+R00664,excluir,C2,Selección de herramientas y recuperación de documentación
+R00665,pasa,C2,Evaluación de detección de intenciones IND y OOD
+R00666,excluir,C2,Verificación de hablante infantil mediante audio
+R00667,pasa,C2,Clasificación de intenciones y manejo de consultas OOS evaluados
+R00668,pasa,C2,Descubre intenciones desconocidas en registros de chatbot
+R00669,dudoso,C2,Manipulación de instrucciones mediante ajuste; relación con inyección incierta
+R00670,dudoso,C3,Chatbot menciona consultas OOS sin describir evaluación
+R00672,pasa,C2,Clasifica intenciones OOD con ejemplos adversarios
+R00673,pasa,C2,Detección OOS mediante incertidumbre y modelos de lenguaje
+R00674,pasa,C2,Clasificación de intenciones y detección OOS evaluadas
+R00675,pasa,C2,Clasificación conjunta de dominio e intención OOS
+R00676,pasa,C2,Detecta y descubre intenciones en registros de usuario
+R00677,excluir,C2,Aprendizaje federado sin clasificación de consultas
+R00678,dudoso,C2,Filtrado de dominios en seguimiento de estados; pertinencia incierta
+R00679,pasa,C2,Chatbot evalúa identificación de consultas fuera de dominio
+R00680,excluir,C2,Estancia hospitalaria y consulta a centros de toxicología
+R00681,pasa,C2,Evalúa rechazo de preguntas fuera de alcance en chatbot
+R00682,excluir,C2,Seguridad química y toxicología de compuestos
+R00683,pasa,C2,Chatbot evalúa reconocimiento de intenciones y menciona consultas OOS
+R00684,pasa,C2,Detecta consultas OOD en sistemas de diálogo
+R00685,pasa,C2,Detecta y descubre intenciones fuera de alcance
+R00686,excluir,C2,Estudio de intoxicaciones mortales con clozapina
+R00687,pasa,C2,Clasificación de intenciones en chatbot turístico evaluada
+R00688,pasa,C2,Clasificación de intenciones en consultas de salud evaluada
+R00689,pasa,C2,Corpus y evaluación de detección de intenciones en ChatGPT
+R00691,pasa,C2,Clasificación de intenciones textuales en chatbot comercial
+R00692,pasa,C2,Modelo BERT evalúa detección de intenciones en diálogo
+R00693,excluir,C2,Clasifica intención criminal en fragmentos judiciales
+R00694,excluir,C2,Clasificación de intenciones directamente desde audio prosódico
+R00695,pasa,C2,Evalúa modelos de clasificación de intenciones con pocos ejemplos
+R00696,pasa,C2,Detección de intenciones mediante representaciones textuales evaluada
+R00697,pasa,C2,Detecta intención en enunciados de diálogo con SNIPS y ATIS
+R00699,pasa,C2,Chatbot evalúa reconocimiento de preguntas e intenciones
+R00700,pasa,C2,Detección de intenciones OOD en consultas evaluada
+R00701,pasa,C2,Clasificación textual conjunta de intenciones y ranuras
+R00702,pasa,C2,Aumento de corpus para clasificar intenciones en agentes
+R00703,pasa,C2,Conjunto textual y evaluación de detección de intenciones
+R00704,excluir,C2,Detección de intrusiones de red en IoT
+R00705,pasa,C2,Detección de intenciones en enunciados de chatbot educativo
+R00706,pasa,C2,Clasifica intenciones mediante generación de formas canónicas
+R00707,dudoso,C2,Menciona detección de intenciones como aplicación; evaluación incierta
+R00708,dudoso,C2,Incluye clasificador de intenciones; evaluación específica incierta
+R00709,pasa,C2,Detecta nuevas intenciones y evalúa consultas multilingües
+R00710,pasa,C2,Compara clasificación de intenciones en chatbot educativo
+R00711,dudoso,C4,Detecta múltiples intenciones; idioma del artículo incierto
+R00712,pasa,C2,Clasifica intenciones textuales en agentes conversacionales
+R00713,dudoso,C3,Menciona clasificación de intenciones sin evaluación detallada
+R00714,pasa,C2,Evalúa clasificación de intenciones en consultas comerciales
+R00715,pasa,C2,Detecta múltiples intenciones en enunciados evaluados
+R00716,pasa,C2,Evalúa detección de intenciones en transcripciones de pasajeros
+R00717,pasa,C2,Detecta intenciones en enunciados de atención comercial
+R00718,excluir,C2,Tutor de idiomas sin clasificación de intenciones descrita
+R00719,pasa,C2,Detecta múltiples intenciones en enunciados de diálogo
+R00720,dudoso,C3,Incluye clasificador de intenciones; evaluación no descrita
+R00721,pasa,C2,Clasificación textual de intenciones abiertas evaluada
+R00722,pasa,C2,Corpus y métodos de preparación para detectar múltiples intenciones
+R00723,pasa,C2,Construye y evalúa corpus de clasificación de intenciones
+R00724,pasa,C2,Evalúa conjuntos para detectar múltiples intenciones en diálogo
+R00725,pasa,C2,Compara clasificadores multietiqueta en chatbot educativo
+R00726,pasa,C2,Detección textual de intenciones OOD con pocos ejemplos
+R00727,pasa,C2,Clasificación de intenciones para servicio al cliente
+R00728,pasa,C2,Reconocimiento de intención en consultas de chatbot educativo
+R00730,pasa,C2,Implementa y evalúa chatbot con clasificador de intenciones
+R00731,pasa,C2,Clasificación de intenciones en consultas conversacionales
+R00732,pasa,C2,Evalúa clasificación de intenciones en chatbot médico
+R00733,pasa,C2,Evalúa clasificador de intenciones en diálogo accesible
+R00734,dudoso,C3,Chatbot clasifica mensajes; evaluación no detallada
+R00735,dudoso,C3,Clasifica intenciones en chatbot médico; métricas específicas inciertas
+R00736,dudoso,C3,API para detectar intención textual; pruebas unitarias sin métricas descritas
+R00737,pasa,C2,Chatbot clasifica intenciones y reporta evaluación comparativa
+R00739,dudoso,C3,Clasifica preguntas de salud; evaluación específica no detallada
+R00740,pasa,C2,Corpus de diálogo anotado y evaluación de intenciones
+R00741,pasa,C2,Compara detección de múltiples intenciones en diálogo
+R00742,dudoso,C4,Clasificación pertinente; título alternativo sugiere idioma incierto
+R00743,pasa,C2,Evalúa predicción de intenciones textuales en dos corpus
+R00745,pasa,C2,Detecta intenciones en enunciados de dominio específico
+R00746,pasa,C2,Compara clasificadores de consultas para chatbot sanitario
+R00747,pasa,C2,Evalúa clasificación textual de intenciones con pocos ejemplos
+R00748,pasa,C2,Clasificador de intenciones en sistema de diálogo evaluado
+R00749,pasa,C2,Evalúa robustez de clasificación de intenciones ante ruido textual
+R00750,pasa,C2,Modelo conjunto evalúa detección de intenciones en diálogo
+R00751,pasa,C2,Destilación de modelos para detectar intenciones en chatbot
+R00752,dudoso,C3,Sistema de preguntas incluye clasificador; métricas específicas inciertas
+R00753,pasa,C2,Evalúa clasificación de intenciones mediante grafos de conocimiento
+R00754,pasa,C2,Chatbot clasifica intenciones y evalúa sus módulos
+R00755,dudoso,C3,Enrutamiento usa clasificación de intención; evaluación específica incierta
+R00756,pasa,C2,Evalúa reconocimiento de intenciones en chatbot comercial
+R00757,pasa,C2,Clasifica consultas por dominios para recuperación conversacional
+R00758,dudoso,C3,Propone selección de intenciones; evaluación limitada a ejemplo
+R00759,pasa,C2,Clasificación de intenciones en diálogo multivuelta evaluada
+R00760,pasa,C2,Detecta intenciones textuales en corpus de diálogo
+R00761,pasa,C2,Detecta errores de clasificación de intención en asistentes
+R00762,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00763,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00764,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00765,dudoso,C2,Detecta deriva en textos; relación indirecta con clasificación de intenciones.
+R00766,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00767,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00768,excluir,C5,Revisión y taxonomía sin estudio primario identificable.
+R00769,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00771,dudoso,C3,Incluye detección de intención; evaluación específica no descrita.
+R00772,dudoso,C3,"Clasifica intención, pero solo informa métricas de respuesta."
+R00773,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00774,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00775,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00776,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00777,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00779,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00780,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00781,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00782,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00783,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00784,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00785,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00786,excluir,C2,"Detecta intenciones directamente en señales de voz, no en texto."
+R00787,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00788,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00789,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00790,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00791,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00793,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00794,pasa,C2,Evalúa ataques sobre modelos de detección de intenciones y ranuras.
+R00795,dudoso,C2,Clasificación de intención en interfaz multimodal; entrada textual poco clara.
+R00796,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00797,dudoso,C3,Propone clasificador de intenciones; evaluación no especificada.
+R00798,dudoso,C3,"Detecta intenciones; estudio evalúa interacción, no clasificación."
+R00799,dudoso,C3,Clasifica consultas sobre fármacos; no informa evaluación específica.
+R00800,pasa,C2,Marco de descubrimiento y evaluación de intenciones conversacionales.
+R00802,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00803,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00805,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00806,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00807,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00808,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00809,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00810,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00812,pasa,C2,Método experimental de clasificación de intenciones con etiquetas ruidosas.
+R00813,excluir,C2,"Clasifica expresiones idiomáticas y literales, no intenciones."
+R00814,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00815,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00816,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00817,pasa,C2,Estudia o evalúa clasificación de intenciones en texto conversacional.
+R00818,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00820,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00821,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00822,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00823,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00824,pasa,C2,Compara recuperación de preguntas e identificación de intenciones con pocos ejemplos.
+R00825,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00826,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00827,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00828,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00830,pasa,C2,Evalúa clasificación de intenciones sobre enunciados de diálogo.
+R00831,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00833,dudoso,C2,Reconocimiento multimodal de intención; contribución textual no delimitada.
+R00834,dudoso,C2,Identifica intenciones; modalidad del conjunto PROSLU no precisada.
+R00835,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00836,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00838,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00839,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00840,dudoso,C2,Estudia intenciones en mensajes clínicos; aplicación a asistentes no precisada.
+R00841,excluir,C5,"Artículo de revisión, no investigación primaria."
+R00842,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00843,dudoso,C4,Título bilingüe; idioma del texto completo no confirmado.
+R00844,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00845,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00846,pasa,C2,Evalúa clasificación de intenciones en consultas o diálogos textuales.
+R00847,pasa,C2,Estudia clasificación de intenciones en consultas o diálogo.
+R00848,dudoso,C3,Clasifica intención; la métrica comunicada no identifica claramente la tarea.
+R00849,pasa,C2,Estudia clasificación de intenciones en consultas o diálogo.
+R00850,pasa,C2,Estudia clasificación de intenciones en consultas o diálogo.
+R00851,dudoso,C2,Clasificación multimodal; evaluación textual independiente no aclarada.
+R00852,dudoso,C3,"Usa clasificación de intención, pero evalúa tareas y experiencia globales."
+R00854,pasa,C2,Estudia clasificación de intenciones en consultas o diálogo.
+R00855,excluir,C5,"Revisión de técnicas, sin estudio primario identificable."
+R00856,pasa,C2,Estudia clasificación de intenciones en consultas o diálogo.
+R00857,pasa,C2,Estudia clasificación de intenciones en consultas o diálogo.
+R00858,dudoso,C3,"Menciona clasificador, sin datos ni evaluación en el resumen."
+R00859,pasa,C2,Aumento de datos para clasificación de intenciones y entidades.
+R00860,pasa,C2,Estudia clasificación de intenciones en consultas o diálogo.
+R00862,dudoso,C3,Propone métricas de sesgo; evaluación empírica no descrita.
+R00863,pasa,C2,Estudia clasificación de intenciones en consultas o diálogo.
+R00864,pasa,C2,Estudia clasificación de intenciones en consultas o diálogo.
+R00865,dudoso,C2,Intenciones multimodales; no se detalla evaluación de entrada textual.
+R00866,dudoso,C2,Evalúa respuestas generativas; detección de intención queda pendiente.
+R00867,pasa,C2,Estudia clasificación de intenciones en consultas o diálogo.
+R00868,pasa,C2,Estudia clasificación de intenciones en consultas o diálogo.
+R00869,dudoso,C2,Clasificación de frases; conjuntos de intenciones evaluados no identificados.
+R00870,dudoso,C2,Interacción por voz y clasificación; procesamiento textual no especificado.
+R00871,pasa,C2,Estudia clasificación de intenciones en consultas o diálogo.
+R00872,dudoso,C5,Síntesis PRISMA con marco propuesto; naturaleza primaria incierta.
+R00873,pasa,C2,Estudia clasificación de intenciones en consultas o diálogo.
+R00874,pasa,C2,Método o evaluación de intenciones en diálogo y texto.
+R00875,pasa,C2,Método o evaluación de intenciones en diálogo y texto.
+R00876,dudoso,C3,Describe un asistente que infiere propósito sin evaluación específica.
+R00877,pasa,C2,Evalúa aumento textual para reconocimiento de intenciones en diálogo.
+R00878,pasa,C2,Método o evaluación de intenciones en diálogo y texto.
+R00879,dudoso,C3,Incluye clasificación de intenciones sin evaluación descrita.
+R00880,pasa,C2,Método o evaluación de intenciones en diálogo y texto.
+R00881,dudoso,C2,Clasifica transcripciones fonéticas de voz; pertinencia textual incierta.
+R00882,dudoso,C3,"Incluye clasificación de consultas, pero evalúa principalmente vigilancia."
+R00884,pasa,C2,Método o evaluación de intenciones en diálogo y texto.
+R00885,pasa,C2,Método o evaluación de intenciones en diálogo y texto.
+R00887,dudoso,C3,Usa intención como tarea auxiliar; evalúa generación de respuestas.
+R00888,pasa,C2,Método o evaluación de intenciones en diálogo y texto.
+R00889,pasa,C2,Método o evaluación de intenciones en diálogo y texto.
+R00890,pasa,C2,Método o evaluación de intenciones en diálogo y texto.
+R00891,dudoso,C3,"Menciona pruebas de intención, sin resultados específicos claros."
+R00892,dudoso,C2,Clasifica enunciados de voz; no precisa datos textuales evaluados.
+R00893,pasa,C2,Método o evaluación de intenciones en diálogo y texto.
+R00895,pasa,C2,Método o evaluación de intenciones en diálogo y texto.
+R00896,pasa,C2,Convierte voz a texto y clasifica múltiples intenciones.
+R00897,dudoso,C3,"Describe reconocimiento textual, sin evaluación concreta de la ampliación."
+R00898,pasa,C2,Método o evaluación de intenciones en diálogo y texto.
+R00899,pasa,C2,Método o evaluación de intenciones en diálogo y texto.
+R00900,pasa,C2,Método o evaluación de intenciones en diálogo y texto.
+R00901,pasa,C2,Método o evaluación de intenciones en diálogo y texto.
+R00902,dudoso,C3,Etiqueta intenciones para construir datos; evalúa calidad de respuestas.
+R00903,dudoso,C2,Evalúa clasificación multilingüe; conjuntos de intenciones no identificados.
+R00904,pasa,C2,Compara modelos para clasificación de intenciones educativas.
+R00905,pasa,C2,Estudio de clasificación de intenciones en consultas o diálogos.
+R00906,pasa,C2,Estudio de clasificación de intenciones en consultas o diálogos.
+R00907,pasa,C2,Estudio de clasificación de intenciones en consultas o diálogos.
+R00909,pasa,C2,Estudio de clasificación de intenciones en consultas o diálogos.
+R00910,excluir,C2,"Clasifica estrategias discursivas del agente, no intenciones del usuario."
+R00911,pasa,C2,Estudio de clasificación de intenciones en consultas o diálogos.
+R00912,pasa,C2,Estudio de clasificación de intenciones en consultas o diálogos.
+R00913,pasa,C2,Estudio de clasificación de intenciones en consultas o diálogos.
+R00914,pasa,C2,Estudio de clasificación de intenciones en consultas o diálogos.
+R00915,pasa,C2,Estudio de clasificación de intenciones en consultas o diálogos.
+R00916,dudoso,C3,"Clasifica intención, pero evalúa principalmente respuestas y transcripción."
+R00917,pasa,C2,Estudio de clasificación de intenciones en consultas o diálogos.
+R00918,pasa,C2,Estudio de clasificación de intenciones en consultas o diálogos.
+R00920,pasa,C2,Estudio de clasificación de intenciones en consultas o diálogos.
+R00921,dudoso,C2,Marco de asistente; clasificación de intenciones no especificada.
+R00922,pasa,C2,Estudio de clasificación de intenciones en consultas o diálogos.
+R00923,excluir,C5,Revisión de evolución de métodos; no identifica estudio primario.
+R00925,pasa,C2,Estudia clasificación o evaluación de intenciones en diálogos.
+R00926,pasa,C2,Estudia clasificación o evaluación de intenciones en diálogos.
+R00928,pasa,C2,Estudia clasificación o evaluación de intenciones en diálogos.
+R00929,pasa,C2,Estudia clasificación o evaluación de intenciones en diálogos.
+R00930,pasa,C2,Estudia clasificación o evaluación de intenciones en diálogos.
+R00931,pasa,C2,Estudia clasificación o evaluación de intenciones en diálogos.
+R00932,pasa,C2,Estudia clasificación o evaluación de intenciones en diálogos.
+R00934,pasa,C2,Estudia clasificación o evaluación de intenciones en diálogos.
+R00935,excluir,C2,"Evalúa noticias, nombres y emojis, no clasificación de intenciones."
+R00936,pasa,C2,Estudia clasificación o evaluación de intenciones en diálogos.
+R00937,pasa,C2,Estudia clasificación o evaluación de intenciones en diálogos.
+R00938,pasa,C2,Estudia clasificación o evaluación de intenciones en diálogos.
+R00940,pasa,C2,Estudia clasificación o evaluación de intenciones en diálogos.
+R00941,pasa,C2,Estudia clasificación o evaluación de intenciones en diálogos.
+R00942,pasa,C2,Estudia clasificación o evaluación de intenciones en diálogos.
+R00943,pasa,C2,Estudia clasificación o evaluación de intenciones en diálogos.
+R00944,dudoso,C3,Clasifica intención para enrutar; evalúa satisfacción y derivaciones.
+R00945,pasa,C2,Estudia clasificación o evaluación de intenciones en diálogos.
+R00946,dudoso,C4,Título también en chino; idioma del texto no confirmado.
+R00947,excluir,C2,Recuperación de conocimiento y asistencia de código sin clasificar intenciones.
+R00948,pasa,C2,Estudia o evalúa detección de intenciones en diálogo textual.
+R00949,pasa,C2,Estudia o evalúa detección de intenciones en diálogo textual.
+R00950,pasa,C2,Estudia o evalúa detección de intenciones en diálogo textual.
+R00951,dudoso,C3,Describe clasificación de intención sin resultados de evaluación.
+R00952,pasa,C2,Estudia o evalúa detección de intenciones en diálogo textual.
+R00953,pasa,C2,Estudia o evalúa detección de intenciones en diálogo textual.
+R00954,pasa,C2,Estudia o evalúa detección de intenciones en diálogo textual.
+R00955,pasa,C2,Estudia o evalúa detección de intenciones en diálogo textual.
+R00956,pasa,C2,Estudia o evalúa detección de intenciones en diálogo textual.
+R00957,dudoso,C2,Detección multimodal; no especifica evaluación de texto independiente.
+R00958,pasa,C2,Estudia o evalúa detección de intenciones en diálogo textual.
+R00959,pasa,C2,Estudia o evalúa detección de intenciones en diálogo textual.
+R00960,pasa,C2,Estudia o evalúa detección de intenciones en diálogo textual.
+R00961,pasa,C2,Estudia o evalúa detección de intenciones en diálogo textual.
+R00962,dudoso,C2,Interpreta solicitudes en chatbot; clasificación de intención no detallada.
+R00963,pasa,C2,Estudia o evalúa detección de intenciones en diálogo textual.
+R00964,pasa,C2,Estudia o evalúa detección de intenciones en diálogo textual.
+R00965,pasa,C2,Estudia o evalúa detección de intenciones en diálogo textual.
+R00966,pasa,C2,Estudia o evalúa detección de intenciones en diálogo textual.
+R00967,pasa,C2,Estudia o evalúa detección de intenciones en diálogo textual.
+R00968,pasa,C2,Evalúa métodos o datos para intenciones en diálogo.
+R00969,pasa,C2,Evalúa métodos o datos para intenciones en diálogo.
+R00970,pasa,C2,Evalúa métodos o datos para intenciones en diálogo.
+R00971,pasa,C2,Evalúa métodos o datos para intenciones en diálogo.
+R00972,pasa,C2,Evalúa métodos o datos para intenciones en diálogo.
+R00973,pasa,C2,Evalúa métodos o datos para intenciones en diálogo.
+R00975,pasa,C2,Evalúa métodos o datos para intenciones en diálogo.
+R00976,dudoso,C3,Propone clasificador de consultas sin métricas ni datos concretos.
+R00979,pasa,C2,Evalúa métodos o datos para intenciones en diálogo.
+R00980,dudoso,C5,Capítulo introductorio comparativo; evidencia primaria no aclarada.
+R00981,pasa,C2,Evalúa métodos o datos para intenciones en diálogo.
+R00982,dudoso,C3,Valida funciones del chatbot; evaluación específica de intención no detallada.
+R00983,pasa,C2,Evalúa métodos o datos para intenciones en diálogo.
+R00984,pasa,C2,Evalúa métodos o datos para intenciones en diálogo.
+R00985,pasa,C2,Evalúa métodos o datos para intenciones en diálogo.
+R00986,pasa,C2,Evalúa métodos o datos para intenciones en diálogo.
+R00987,pasa,C2,Evalúa métodos o datos para intenciones en diálogo.
+R00989,pasa,C2,Evalúa métodos o datos para intenciones en diálogo.
+R00990,pasa,C2,Evalúa métodos o datos para intenciones en diálogo.
+R00991,pasa,C2,Evalúa métodos o datos para intenciones en diálogo.
+R00992,pasa,C2,Evalúa intenciones o recursos para asistentes conversacionales.
+R00994,pasa,C2,Evalúa intenciones o recursos para asistentes conversacionales.
+R00995,pasa,C2,"Evalúa clasificación abierta en texto, relevante a intenciones desconocidas."
+R00997,pasa,C2,Evalúa intenciones o recursos para asistentes conversacionales.
+R00998,pasa,C2,Evalúa intenciones o recursos para asistentes conversacionales.
+R00999,dudoso,C2,Detecta intenciones; conjuntos y modalidad textual no precisados.
+R01000,pasa,C2,Evalúa intenciones o recursos para asistentes conversacionales.
+R01001,pasa,C2,Evalúa intenciones o recursos para asistentes conversacionales.
+R01002,dudoso,C3,Clasifica intención y distorsiones; métricas específicas de intención inciertas.
+R01003,pasa,C2,Evalúa intenciones o recursos para asistentes conversacionales.
+R01004,pasa,C2,Evalúa intenciones o recursos para asistentes conversacionales.
+R01005,pasa,C2,Evalúa intenciones o recursos para asistentes conversacionales.
+R01006,pasa,C2,Evalúa intenciones o recursos para asistentes conversacionales.
+R01008,pasa,C2,Evalúa intenciones o recursos para asistentes conversacionales.
+R01009,excluir,C5,Revisión de técnicas y plataformas sin estudio primario identificado.
+R01011,dudoso,C3,Describe entrenamiento de intención sin evaluación específica.
+R01013,pasa,C2,Evalúa intenciones o recursos para asistentes conversacionales.
+R01014,pasa,C2,Evalúa intenciones o recursos para asistentes conversacionales.
+R01015,pasa,C2,Evalúa intenciones o recursos para asistentes conversacionales.
+R01016,pasa,C2,Evalúa intenciones o recursos para asistentes conversacionales.
+R01017,pasa,C2,Evalúa clasificación de intenciones en textos conversacionales.
+R01018,pasa,C2,Evalúa clasificación de intenciones en textos conversacionales.
+R01019,pasa,C2,Evalúa clasificación de intenciones en textos conversacionales.
+R01021,pasa,C2,Evalúa clasificación de intenciones en textos conversacionales.
+R01022,pasa,C2,Evalúa clasificación de intenciones en textos conversacionales.
+R01023,pasa,C2,Evalúa clasificación de intenciones en textos conversacionales.
+R01024,pasa,C2,Evalúa clasificación de intenciones en textos conversacionales.
+R01025,pasa,C2,Evalúa clasificación de intenciones en textos conversacionales.
+R01026,dudoso,C2,Clasifica consultas sobre audio; modalidad de entrada no precisada.
+R01027,excluir,C5,"Revisión de trece estudios, no investigación primaria."
+R01028,excluir,C2,Evalúa respuestas RAG; no estudia clasificación de intenciones.
+R01029,pasa,C2,Evalúa clasificación de intenciones en textos conversacionales.
+R01030,dudoso,C2,Detección multimodal; evaluación textual independiente no especificada.
+R01031,pasa,C2,Evalúa clasificación de intenciones en textos conversacionales.
+R01032,pasa,C2,Evalúa clasificación de intenciones en textos conversacionales.
+R01033,pasa,C2,Evalúa clasificación de intenciones en textos conversacionales.
+R01034,dudoso,C3,Clasifica transcripciones; evaluación se centra en aprendizaje y participación.
+R01036,pasa,C2,Evalúa clasificación de intenciones en textos conversacionales.
+R01037,pasa,C2,Evalúa clasificación de intenciones en textos conversacionales.
+R01038,pasa,C2,Evalúa clasificación de intenciones en textos conversacionales.
+R01039,dudoso,C3,"Incluye clasificación de intención, sin evaluación específica descrita."
+R01040,excluir,C2,"Clasifica señales acústicas por prosodia, no consultas textuales."
+R01041,dudoso,C2,Clasifica intención emocional multimodal; evaluación textual no precisada.
+R01042,pasa,C2,Evalúa clasificación de intenciones en textos conversacionales.
+R01043,dudoso,C2,Evalúa diálogo bancario; clasificación explícita de intenciones no aclarada.
+R01044,pasa,C2,Clasifica intenciones de diálogos y evalúa un corpus público.
+R01045,pasa,C2,Evalúa clasificación multiintención en conjuntos de referencia.
+R01046,pasa,C2,Evalúa detección de intención y extracción de entidades.
+R01047,pasa,C2,Evalúa clasificación de intenciones de un chatbot geoespacial.
+R01048,pasa,C2,Evalúa clasificación de intenciones con pocos ejemplos.
+R01049,pasa,C2,Compara canales de clasificación de intenciones de chatbot.
+R01050,pasa,C2,Evalúa detección contextual y nuevas intenciones.
+R01051,pasa,C2,Evalúa detección de intenciones no vistas en cuatro conjuntos.
+R01052,pasa,C2,Presenta datos y precisión de detección de intenciones.
+R01053,pasa,C2,Evalúa detección multiintención con métricas.
+R01054,pasa,C2,Evalúa captura y enrutamiento de expresiones por subintención.
+R01056,dudoso,C3,"Clasifica intenciones en texto, pero no describe evaluación."
+R01058,dudoso,C3,Detecta intenciones; métricas informadas se refieren a otras tareas.
+R01060,pasa,C2,Evalúa detección de intenciones en soporte conversacional.
+R01061,pasa,C2,Evalúa clasificación multiintención mediante F1.
+R01064,excluir,C2,"Estudia inducción y extracción de entidades, no clasificación de intención."
+R01065,dudoso,C3,"Clasifica intenciones, sin detalles de evaluación en el resumen."
+R01066,pasa,C2,Evalúa precisión de clasificación de intenciones en chatbot.
+R01067,pasa,C2,Presenta y valida datos de intenciones para consultas conversacionales.
+R01068,pasa,C2,Evalúa detección de intenciones para sistemas de diálogo.
+R01069,dudoso,C5,Revisión de literatura con implementación; evaluar evidencia primaria.
+R01070,pasa,C2,Evalúa clasificación semisupervisada de intenciones.
+R01071,pasa,C2,Evalúa clasificación y explicaciones de intenciones.
+R01072,pasa,C2,Evalúa un proceso de clasificación de intenciones para NLU.
+R01074,pasa,C2,Informa evaluación de clasificación de intenciones del chatbot.
+R01075,dudoso,C4,Compara motores NLU; idioma de publicación por verificar.
+R01076,pasa,C2,Evalúa clasificación de intenciones en diálogos orientados a tareas.
+R01078,dudoso,C3,Usa clasificador de intención; presenta demostración sin evaluación explícita.
+R01079,pasa,C2,Evalúa detección de intención en sistemas de diálogo.
+R01080,pasa,C2,Evalúa precisión de clasificación de intención en consultas.
+R01081,pasa,C2,Compara clasificadores de intención con métricas.
+R01082,pasa,C2,Compara modelos para clasificación de intención educativa.
+R01083,pasa,C2,Evalúa clasificación de intenciones en dominios no vistos.
+R01085,pasa,C2,Evalúa detección de intenciones con aprendizaje de docentes.
+R01087,pasa,C2,Evalúa detección multilingüe de intenciones mediante precisión.
+R01088,pasa,C2,Evalúa un clasificador de intenciones para chatbot educativo.
+R01090,pasa,C2,Compara y propone métodos de clasificación de intención.
+R01091,pasa,C2,Compara clasificadores de intención en tres conjuntos.
+R01092,pasa,C2,Compara precisión de clasificación de intención en chatbot.
+R01093,pasa,C2,Evalúa detección de intenciones en diálogos médicos.
+R01094,dudoso,C2,"Detecta intenciones con texto, audio y vídeo; verificar evaluación textual."
+R01095,pasa,C2,Evalúa precisión de intención en comprensión conversacional.
+R01096,pasa,C2,Evalúa clasificación de consultas por intención con F1.
+R01097,pasa,C2,Evalúa etiquetado de intenciones en mensajes de soporte.
+R01098,pasa,C2,Evalúa clasificadores de intención con datos aumentados.
+R01099,dudoso,C2,Chatbot educativo; no precisa clasificación de intenciones.
+R01101,dudoso,C2,Propone chatbot negociador; no especifica clasificación de intenciones.
+R01102,pasa,C2,Evalúa detección de intención y entidades en corpus de texto.
+R01103,pasa,C2,Compara clasificadores sobre datos multiintención.
+R01104,pasa,C2,Evalúa clasificación de intención multivuelta y presenta corpus.
+R01105,pasa,C2,Evalúa clasificación de intención multilingüe y multivuelta.
+R01107,dudoso,C2,Clasifica intención desde voz; verificar evaluación con texto.
+R01108,pasa,C2,Evalúa clasificación de intención en conversaciones bilingües.
+R01110,pasa,C2,Evalúa clasificación de intención en escenarios zero-shot.
+R01111,dudoso,C2,Agrupa expresiones para facilitar análisis de intenciones; verificar etiquetas.
+R01112,pasa,C2,Evalúa detección conjunta de intención en tres conjuntos.
+R01113,dudoso,C2,Voicebot con clasificación; verificar evaluación de entrada textual.
+R01114,pasa,C2,Detecta intenciones en consultas textuales y presenta evaluación.
+R01116,pasa,C2,Evalúa detección de intención para diálogos orientados a tareas.
+R01117,pasa,C2,Compara F1 de clasificación de intenciones en FAQ.
+R01119,dudoso,C3,Clasifica intención; evaluación cuantitativa no especificada.
+R01120,dudoso,C3,Incluye etiquetas de intención; no informa evaluación de esa tarea.
+R01121,dudoso,C2,Asistente multimodal; tarea de clasificación poco detallada.
+R01122,dudoso,C3,Describe clasificación de intención sin evaluación concreta.
+R01123,pasa,C2,Evalúa detección de intención en chatbot de salud mental.
+R01124,pasa,C2,Evalúa descubrimiento de nuevas intenciones en tres conjuntos.
+R01125,pasa,C2,Evalúa detección de intención entre varias tareas de diálogo.
+R01126,excluir,C5,"Revisión de métodos, sin estudio primario indicado."
+R01127,excluir,C2,"Evalúa reconocimiento de entidades, no clasificación de intenciones."
+R01128,pasa,C2,Evalúa detección de intención en conjuntos de diálogo.
+R01129,pasa,C2,Evalúa aprendizaje continuo de nuevas intenciones.
+R01130,pasa,C2,Evalúa anotación y clasificación de intención textual.
+R01131,pasa,C2,Evalúa detección de intención en diálogo textual.
+R01132,pasa,C2,Compara detección de intenciones en chatbot turístico.
+R01133,excluir,C5,El resumen describe una revisión comparativa de literatura.
+R01134,pasa,C2,Evalúa detección OOD y clasificación de intención textual.
+R01136,dudoso,C4,Estudio pertinente; idioma completo de publicación por verificar.
+R01137,dudoso,C4,Detecta intención textual; idioma de publicación por verificar.
+R01138,pasa,C2,Evalúa clasificación de intención en conjuntos textuales.
+R01139,pasa,C2,Evalúa detección de intención en servicio al cliente.
+R01141,pasa,C2,Evalúa precisión de intención en tres conjuntos.
+R01142,pasa,C2,Evalúa clasificación de consultas multivuelta.
+R01143,pasa,C2,Evalúa detección de intención y consultas rechazadas.
+R01144,dudoso,C2,"Usa texto, vídeo y audio; verificar evaluación textual."
+R01145,pasa,C2,Evalúa adaptación de clasificación de intención en chatbots.
+R01147,pasa,C2,Evalúa detección de intención en tres conjuntos de diálogo.
+R01148,dudoso,C3,Diseño con clasificación de intención; evaluación no descrita.
+R01150,pasa,C2,Evalúa clasificación de intención en texto árabe.
+R01151,pasa,C2,Evalúa clasificación de intención clínica y presenta datos.
+R01153,dudoso,C4,Evalúa intención textual; idioma completo por verificar.
+R01154,pasa,C2,Compara clasificadores de intención para turismo.
+R01155,pasa,C2,Evalúa F1 de clasificación de intención para chatbot.
+R01156,pasa,C2,Evalúa clasificación de intención en ATIS y SNIPS.
+R01157,pasa,C2,Evalúa intención multivuelta en conjuntos de diálogo.
+R01158,pasa,C2,Compara modelos de clasificación de intención para chatbot.
+R01159,pasa,C2,Evalúa chatbot con detección de intención y métricas.
+R01161,pasa,C2,Presenta datos y evaluación de intenciones conversacionales.
+R01162,dudoso,C2,Clasifica intención con texto y visión; verificar evaluación textual.
+R01163,pasa,C2,Evalúa detección de intenciones fuera de distribución.
+R01164,pasa,C2,Evalúa clasificación de intención entre tareas de diálogo.
+R01165,pasa,C2,Evalúa clasificador de intenciones y datos de diálogo.
+R01167,pasa,C2,Evalúa detección de intención zero-shot y few-shot.
+R01168,pasa,C2,Compara clasificadores de intención en preguntas estudiantiles.
+R01170,pasa,C2,Evalúa clasificación multilingüe de intenciones con F1.
+R01171,pasa,C2,Evalúa clasificación multiclase de intención para chatbot.
+R01172,pasa,C2,Evalúa precisión de intención en chatbot multilingüe.
+R01174,pasa,C2,Evalúa clasificación de intención en chatbot árabe.
+R01175,dudoso,C3,Detecta intención; métricas informadas corresponden a preguntas y respuestas.
+R01176,pasa,C2,Evalúa detección multiintención en conjuntos de referencia.
+R01177,dudoso,C4,Estudio de intenciones pertinente; idioma completo por verificar.
+R01178,pasa,C2,Evalúa aprendizaje continuo para detección de intención.
+R01179,dudoso,C3,Filtra por intención; evaluación se centra en recuperación y respuestas.
+R01180,pasa,C2,Evalúa clasificador de intención sobre consultas textuales.
+R01181,dudoso,C3,Clasifica consultas por intención; evaluación no descrita.
+R01182,dudoso,C3,Incluye clasificación de intención; evaluación específica no descrita.
+R01183,pasa,C2,Evalúa detección de intención en dominios abiertos.
+R01184,dudoso,C3,Clasifica intención; reporta latencia pero no precisión de clasificación.
+R01185,excluir,C5,"Revisión sistemática de literatura, no estudio primario."
+R01186,pasa,C2,Evalúa detección de múltiples intenciones en diálogo.
+R01187,pasa,C2,Evalúa clasificación multilingüe de intenciones.
+R01188,pasa,C2,Valida recursos para detección de intención en dos casos.
+R01189,excluir,C5,"Actas completas de congreso, no estudio primario individual."
+R01190,dudoso,C3,Propone clasificador; ensayo previsto pero no reportado.
+R01191,dudoso,C2,Evalúa comprensión de diálogo; no precisa tareas de intención.
+R01192,dudoso,C2,Usa texto y vídeo para intención; evaluación textual incierta.
+R01193,pasa,C2,Evalúa clasificación de intención multilingüe en diálogos.
+R01194,dudoso,C3,Propone clasificación de intención; evaluación no especificada.
+R01195,pasa,C2,Presenta datos y modelos de clasificación de intención médica.
+R01196,pasa,C2,Evalúa clasificación de intención entre tareas de diálogo.
+R01199,dudoso,C3,Usa modelo de intención; evaluación específica no descrita.
+R01200,pasa,C2,Evalúa clasificación de intención en chatbot coreano.
+R01201,pasa,C2,Evalúa clasificación de mensajes en cinco intenciones.
+R01202,pasa,C2,Evalúa predicción de intenciones en tres conjuntos.
+R01203,pasa,C2,Evalúa intención en conjuntos ATIS y SNIPS.
+R01204,pasa,C2,Evalúa modelo conjunto de intención y entidades.
+R01205,pasa,C2,Compara servicios de detección de intención textual.
+R01206,pasa,C2,Evalúa precisión de clasificación de intención en chatbot.
+R01208,dudoso,C3,Usa clasificación de intención; no describe evaluación.
+R01209,excluir,C2,Evalúa audio y transcripciones fonéticas sin palabras.
+R01210,pasa,C2,Evalúa clasificación de intención en chatbot bengalí.
+R01211,pasa,C2,Evalúa clasificación de intención con pocos ejemplos.
+R01212,pasa,C2,Evalúa clasificador de intención en datos conversacionales.
+R01213,excluir,C5,"Actas de congreso completas, no estudio primario individual."
+R01214,pasa,C2,Evalúa interpretación de intención en sistemas de diálogo.
+R01215,excluir,C2,Clasifica artículos académicos; inyección se menciona como riesgo.
+R01216,pasa,C2,Evalúa detección de inyecciones textuales en agentes.
+R01217,pasa,C2,Evalúa clasificador de inyecciones y falsos positivos.
+R01218,pasa,C2,Evalúa detección de inyecciones en descripciones de herramientas.
+R01219,pasa,C2,Evalúa clasificador y conjunto de inyecciones textuales.
+R01220,dudoso,C2,Defiende contra inyecciones indirectas mediante llamadas al sistema.
+R01221,pasa,C2,Evalúa defensa y conjuntos de inyecciones en texto.
+R01222,excluir,C2,"Inyecciones visuales en imágenes, sin evaluación textual indicada."
+R01223,dudoso,C2,Detecta ataques de agentes; verificar casos de inyección textual.
+R01224,dudoso,C2,Evalúa ataques y defensa en ejecución; verificar casos de inyección.
+R01225,dudoso,C2,Inyección visual web; verificar evaluación de texto HTML.
+R01226,pasa,C2,Detecta y analiza inyecciones ocultas en texto de GitHub.
+R01227,excluir,C2,"Analiza defectos de flujos, no inyecciones ni intención."
+R01228,excluir,C2,"Estudia filtración mediante navegación, no inyección de instrucciones."
+R01229,pasa,C2,Evalúa ataques de inyección textual y su detectabilidad.
+R01230,excluir,C2,Evalúa control de ejecución sin resistencia a inyección ni clasificación.
+R01231,dudoso,C2,Propone inyección visual en exámenes; no informa evaluación textual.
+R01232,pasa,C2,Evalúa ataques de inyección y defensas en investigación.
+R01233,pasa,C2,Evalúa protección por intención y detección fuera de alcance.
+R01234,pasa,C2,Incluye evaluación de detección de inyección en conjunto de pruebas.
+R01235,pasa,C2,Presenta benchmark de ataques con equivalentes textuales y detección.
+R01236,excluir,C2,"Trata integración de evidencia visual, no ataques de inyección."
+R01237,pasa,C2,Evalúa ataques de inyección indirecta y detección.
+R01238,pasa,C2,Evalúa defensa contra inyecciones que alteran parámetros.
+R01239,pasa,C2,Analiza ataques y anotación de benchmarks de inyección.
+R01240,pasa,C2,Evalúa inyecciones textuales persistentes entre sesiones.
+R01241,dudoso,C2,Incluye inyecciones defensivas; verificar evaluación específica.
+R01242,dudoso,C2,Informa resistencia a inyección; detalles de evaluación inciertos.
+R01243,pasa,C2,Evalúa ataques textuales de suplantación de roles y detección.
+R01244,pasa,C2,Evalúa componentes de detección de inyección en prompts.
+R01245,pasa,C2,Evalúa detección de inyección en texto y modalidad visual.
+R01246,excluir,C2,Revisión de protección RAG; experimento primario trata filtración de datos.
+R01247,dudoso,C2,Estudia fallos de análisis y menciona inyección; verificar evaluación.
+R01248,pasa,C2,Evalúa clasificadores de inyección indirecta en cuatro conjuntos.
+R01249,pasa,C2,Evalúa clasificación contextual de inyecciones en RAG.
+R01250,pasa,C2,Evalúa localización y detección de inyecciones indirectas.
+R01251,dudoso,C2,Evalúa puerta trasera RAG y defensas de detección; verificar inyección.
+R01252,pasa,C2,Clasifica instrucciones externas y evalúa rechazo de inyecciones.
+R01253,dudoso,C2,Evalúa ataque de envenenamiento y detector de inyección.
+R01254,pasa,C2,Compara detección y calibración de inyecciones directas e indirectas.
+R01255,pasa,C2,Evalúa señales internas para detectar inyecciones.
+R01256,pasa,C2,Evalúa detectores de inyección con controles textuales benignos.
+R01257,pasa,C2,Presenta y evalúa datos y detectores de inyección textual.
+R01258,pasa,C2,Evalúa defensa frente a ataques de inyección.
+R01259,pasa,C2,Evalúa ataques de evasión contra detectores de instrucciones maliciosas.
+R01260,pasa,C2,Compara detectores de inyección en benchmark textual RAG.
+R01261,pasa,C2,Evalúa ataques de inyección y detección con modelo de decisiones.
+R01262,pasa,C2,Evalúa ataques y detección de inyección en deliberación.
+R01263,pasa,C2,Compara detectores de inyección en salidas de herramientas.
+R01264,pasa,C2,Evalúa detección de consultas fuera de dominio y ataques.
+R01265,pasa,C2,Evalúa robustez ante ataques de inyección y defensas.
+R01266,pasa,C2,Evalúa detección OOD de entradas maliciosas e inyecciones.
+R01267,dudoso,C2,Evalúa exfiltración mediante solicitudes; verificar inyección textual.
+R01268,dudoso,C2,Estudia propagación de cargas adversarias; verificar inyección.
+R01269,dudoso,C3,Modelo conceptual de detección sin validación empírica.
+R01270,pasa,C2,Evalúa detección de reglas con cargas de inyección.
+R01271,pasa,C2,Evalúa localización y detectabilidad de inyecciones.
+R01272,pasa,C2,Evalúa defensa contra inyecciones ambientales en agentes.
+R01273,pasa,C2,Evalúa ataques y detectores de inyección indirecta textual.
+R01274,dudoso,C2,La clasificación de la entrada requiere confirmación en texto completo.
+R01275,pasa,C2,Compara clasificadores en detección de inyección y otros riesgos.
+R01276,pasa,C2,Evalúa detección de inyecciones en correos textuales.
+R01277,pasa,C2,Evalúa detección de inyección entre fallos de alineación.
+R01278,excluir,C2,"Clasifica instrucciones de flujos, no inyecciones ni intenciones."
+R01279,pasa,C2,Analiza y evalúa clasificador de inyecciones y evasiones.
+R01280,pasa,C2,Evalúa ataques y defensas de inyección multiagente.
+R01281,pasa,C2,Evalúa ataques condicionales y detectores de inyección.
+R01282,pasa,C2,Evalúa detección de instrucciones ocultas en documentos.
+R01283,pasa,C2,Evalúa inyección indirecta en sistemas multiagente.
+R01284,pasa,C2,Evalúa defensas ante inyecciones directas e indirectas.
+R01285,pasa,C2,Evalúa robustez de detector de inyección ante errores textuales.
+R01287,pasa,C2,Evalúa detección y localización de inyecciones en instrucciones.
+R01288,pasa,C2,Evalúa clasificación de trayectorias con inyección.
+R01289,dudoso,C2,Detecta vulnerabilidades de inyección en metadatos; verificar alcance.
+R01290,dudoso,C2,Evalúa amenazas internas; relación específica con inyección incierta.
+R01291,pasa,C2,Analiza decisiones de clasificador de inyecciones textuales.
+R01292,dudoso,C2,Audita acciones; verificar si evalúa inyecciones específicamente.
+R01293,excluir,C2,"Audita identidad de modelos, no ataques de inyección."
+R01294,pasa,C2,Evalúa ataques de inyección directa e indirecta en agentes.
+R01295,pasa,C2,Evalúa ataques de inyección indirecta y métricas de ocultación.
+R01296,dudoso,C2,Propone garantías criptográficas; vínculo empírico con inyección incierto.
+R01297,pasa,C2,Evalúa detección y defensas contra inyecciones emergentes.
+R01298,dudoso,C2,La clasificación de la entrada requiere confirmación en texto completo.
+R01299,pasa,C2,Evalúa clasificador y diagnóstico de inyección en prompts.
+R01300,pasa,C2,Evalúa localización de instrucciones e inyecciones indirectas.
+R01301,pasa,C2,Evalúa detección de instrucciones maliciosas en inyección.
+R01302,dudoso,C2,Evalúa inyección de sesgo sin instrucciones; verificar pertinencia.
+R01303,pasa,C2,Evalúa efecto de ataques de inyección sobre jueces textuales.
+R01304,excluir,C2,"Evalúa fraude bancario y autorización, no inyección ni intención."
+R01305,pasa,C2,Evalúa resistencia frente a pruebas de inyección.
+R01306,dudoso,C3,Propone proceso de revisión con riesgo de inyección; sin evaluación específica.
+R01307,dudoso,C3,Propone arquitectura de seguridad; sin evaluación empírica descrita.
+R01308,pasa,C2,Incluye estudio de caso de detección de inyecciones.
+R01309,pasa,C2,Evalúa detección de inyecciones en instrucciones de skills.
+R01310,pasa,C2,Evalúa inyección textual y defensa en recuperación RAG.
+R01311,pasa,C2,Evalúa detección de inyección y predicción de compromiso.
+R01312,pasa,C2,Evalúa defensa frente a inyecciones en contenido textual.
+R01313,pasa,C2,Evalúa clasificación contextual de instrucciones maliciosas en texto.
+R01314,excluir,C2,"Evalúa clonación funcional mediante consultas legítimas, no inyección."
+R01315,excluir,C2,"Evalúa inyecciones acústicas, sin evaluación textual indicada."
+R01316,pasa,C2,Evalúa defensa multiagente en benchmark de inyección.
+R01317,pasa,C2,Evalúa inyecciones en registros textuales y su detección.
+R01318,pasa,C2,Evalúa detección de ataque por inyección indirecta.
+R01319,pasa,C2,Evalúa clasificador de subtipos de inyección en prompts.
+R01320,pasa,C2,Demuestra detección de cadenas que incluyen inyección indirecta.
+R01321,pasa,C2,Evalúa detección de instrucciones textuales ocultas en PDF.
+R01322,pasa,C2,Evalúa inyección textual durante optimización colaborativa de prompts.
+R01323,pasa,C2,Evalúa ataques de inyección en planificación multiagente.
+R01324,pasa,C2,Propone y evalúa inyección en respuestas humorísticas.
+R01325,pasa,C2,Clasifica amenazas textuales incluyendo inyección de instrucciones.
+R01326,pasa,C2,Evalúa detector de inyecciones para agentes especializados.
+R01327,excluir,C2,Envenenamiento de datos sin inyección de instrucciones.
+R01328,dudoso,C2,Prevención de fugas; la inyección figura como extensión futura.
+R01329,dudoso,C2,Ataques de agentes en código; no precisa inyecciones textuales evaluadas.
+R01330,pasa,C2,Evalúa jerarquías de instrucciones y resistencia a inyección.
+R01331,dudoso,C3,Análisis teórico de inyección con mediciones; pertinencia empírica incierta.
+R01332,pasa,C2,Reproduce evaluación de defensas contra inyección indirecta.
+R01333,pasa,C2,Detecta instrucciones maliciosas en paquetes de agentes.
+R01334,pasa,C2,Evalúa defensa en benchmarks de inyección de instrucciones.
+R01335,pasa,C2,Incluye controles de inyección textual en agentes multimodales.
+R01336,excluir,C2,Detecta ataques en imágenes mediante características visuales.
+R01338,excluir,C2,Inyección visual mediante imágenes adversarias.
+R01339,pasa,C2,Evalúa detectores de inyección en conjuntos de prompts.
+R01340,dudoso,C2,Evalúa jailbreaks; relación con inyección indirecta no queda clara.
+R01341,pasa,C2,Detecta instrucciones inyectadas en comentarios y código.
+R01343,pasa,C2,Evalúa detección de instrucciones maliciosas e inyección.
+R01344,pasa,C2,Evalúa detección de directivas maliciosas en instrucciones y código.
+R01345,pasa,C2,Evalúa defensa ante inyección en conversaciones de varios turnos.
+R01346,excluir,C5,Propuesta de revisión por pares sin evaluación empírica pertinente.
+R01347,pasa,C2,Benchmark evalúa detección de inyección en instrucciones de agentes.
+R01348,pasa,C2,Evalúa clasificadores de inyección y jailbreak.
+R01349,pasa,C2,Evalúa defensa sobre datos de inyección de instrucciones.
+R01350,pasa,C2,Evalúa detección de exfiltración por inyección indirecta.
+R01351,pasa,C2,Presenta evaluación de detectores de inyección en benchmarks.
+R01352,pasa,C2,Benchmark y defensa ante inyección en respuestas de herramientas.
+R01353,pasa,C2,Evalúa ataques y defensa frente a instrucciones inyectadas en archivos.
+R01354,pasa,C2,Evalúa selección de detectores de inyección de instrucciones.
+R01355,dudoso,C3,Detecta inyecciones en texto descompilado; métricas no especificadas.
+R01357,dudoso,C2,Analiza puertas traseras de un clasificador de inyección.
+R01358,pasa,C2,Mide y detecta inyecciones en currículos reales.
+R01359,pasa,C2,Evalúa ataques de inyección textual y su detección en RAG.
+R01362,pasa,C2,Evalúa instrucciones codificadas y defensas contra inyección.
+R01363,pasa,C2,Evalúa defensa de agentes contra inyección indirecta.
+R01364,pasa,C2,Evalúa instrucciones inyectadas en registros de seguridad.
+R01365,excluir,C2,Detección de audio falso; inyección refiere a características del modelo.
+R01366,pasa,C2,Evalúa evasión de detectores mediante instrucciones textuales largas.
+R01368,pasa,C2,Evalúa detección de texto malicioso con representaciones latentes.
+R01369,dudoso,C2,Estudia contaminación de memoria; no precisa ataques de inyección evaluados.
+R01370,dudoso,C3,Propone escenarios de inyección; evaluación empírica no especificada.
+R01371,pasa,C2,Evalúa detección en benchmark de inyección de instrucciones.
+R01372,pasa,C2,Evalúa detección de inyección indirecta multilingüe.
+R01374,dudoso,C2,Evalúa aislamiento de operaciones; inyección específica poco detallada.
+R01375,pasa,C2,Evalúa defensa ante consultas adversarias de inyección.
+R01376,excluir,C2,Generación de malware sin estudiar inyección de instrucciones.
+R01377,pasa,C2,Evalúa inyección contextual y defensa de agentes.
+R01378,excluir,C2,Evalúa perturbaciones adversarias en imágenes.
+R01379,pasa,C2,Evalúa detección de interacciones que incluyen inyección.
+R01380,pasa,C2,Detecta documentos textuales maliciosos con instrucciones inyectadas.
+R01381,pasa,C2,Evalúa detección de inyección en conversaciones multivuelta.
+R01382,pasa,C2,Mide inyección indirecta en páginas y entradas textuales.
+R01383,pasa,C2,Evalúa ataques de inyección en clasificación de documentos.
+R01384,dudoso,C2,Detección en capturas; combina señales visuales y texto recuperado.
+R01385,pasa,C2,Evalúa detección de cargas textuales de inyección.
+R01386,pasa,C2,Evalúa defensa contra inyecciones directas e indirectas.
+R01387,pasa,C2,Evalúa rastreo de inyección indirecta en agentes.
+R01388,pasa,C2,Detecta instrucciones maliciosas en habilidades de agentes.
+R01389,pasa,C2,Evalúa detección de daños mediados por inyección.
+R01390,pasa,C2,Evalúa técnicas de detección de inyección en corpus.
+R01391,pasa,C2,Audita evaluación de defensa textual contra inyección.
+R01393,pasa,C2,Incluye pruebas adversarias de inyección de instrucciones.
+R01394,pasa,C2,Evalúa inyecciones indirectas en registros de nube.
+R01395,dudoso,C2,Defensa multimodal; no precisa resultados para entradas textuales.
+R01396,dudoso,C2,Audita trazas; evaluación específica de inyección no especificada.
+R01397,excluir,C2,Puertas traseras en modelos integrados; no estudia inyección.
+R01398,dudoso,C2,Analiza conversaciones sobre seguridad e incluye inquietudes por inyección.
+R01399,pasa,C2,Evalúa defensa contra instrucciones maliciosas en descripciones.
+R01400,pasa,C2,Benchmark de trazas incluye ataques de inyección.
+R01401,pasa,C2,Evalúa detección de inyección tanto textual como visual.
+R01403,pasa,C2,Incluye evaluación cuantitativa de detección de inyección.
+R01405,pasa,C2,Evalúa ataques de inyección indirecta y defensas.
+R01406,pasa,C2,Evalúa eficacia de estrategias de inyección textual.
+R01408,pasa,C2,Evalúa monitor de inyección basado en reglas y contexto.
+R01409,dudoso,C2,Evalúa patrones maliciosos; no detalla pruebas de inyección.
+R01410,pasa,C2,Evalúa clasificación de ataques de prompts para chatbots.
+R01411,pasa,C2,Evalúa generación de inyecciones en respuestas de herramientas.
+R01412,dudoso,C2,Defensa para navegador; modalidad de ataques no queda clara.
+R01414,dudoso,C2,Filtra salidas dañinas; vínculo específico con inyección no detallado.
+R01415,pasa,C2,Estudia empíricamente inyección en herramientas de desarrollo.
+R01416,dudoso,C2,Detecta conducta adversaria en conversaciones; inyección no detallada.
+R01417,excluir,C2,Estudia contextualidad semántica; inyección solo como implicación.
+R01418,dudoso,C2,Estudia gobernanza de revisión y menciona riesgos de inyección.
+R01419,pasa,C2,Evalúa narrativas de instrucciones maliciosas en agentes.
+R01420,pasa,C2,Evalúa defensa sobre solicitudes con inyección textual.
+R01421,pasa,C2,Evalúa clasificador de inyección con corpus de texto.
+R01422,dudoso,C3,Defensa de inyección con resultados preliminares poco detallados.
+R01423,excluir,C2,Subtitulado de vídeo; prompts insertados son señales legítimas.
+R01424,pasa,C2,Evalúa extracción de información mediante chats maliciosos inyectados.
+R01425,excluir,C2,Clasifica entradas de voz mediante señales acústicas.
+R01426,dudoso,C3,Demuestra herramienta para detección de inyección; métricas no indicadas.
+R01427,pasa,C2,Evalúa detección de ataques dirigidos incluidos prompts inyectados.
+R01428,dudoso,C2,Patrones de arquitectura incluyen detección de inyección; evaluación incierta.
+R01429,pasa,C2,Evalúa robustez de agentes ante inyecciones adversarias.
+R01430,pasa,C2,Evalúa defensa contra inyección indirecta en múltiples turnos.
+R01432,pasa,C2,Evalúa detección y corrección de inyección indirecta.
+R01433,dudoso,C3,Marco de riesgo menciona inyección; evaluación no especificada.
+R01434,pasa,C2,Estudio de caso de instrucciones inyectadas en currículos.
+R01435,pasa,C2,Evalúa clasificadores de prompts maliciosos bajo cambio de distribución.
+R01436,pasa,C2,Clasifica instrucciones alineadas y ataques de inyección.
+R01437,pasa,C2,Evalúa detección de ataques en conversaciones multivuelta.
+R01438,pasa,C2,Evalúa detección de ataques contra instrucciones y contexto.
+R01439,dudoso,C3,Especificación de seguridad contempla inyección; evidencia incierta.
+R01441,pasa,C2,Evalúa ataques en sitios y defensas de detección.
+R01442,pasa,C2,Detecta y localiza inyecciones en contenido web.
+R01445,pasa,C2,Evalúa agentes ante evidencia con inyecciones.
+R01446,pasa,C2,Evalúa entrenamiento y detectores de ataques por prompt.
+R01447,excluir,C5,"Revisión y síntesis de estudios previos, no estudio primario."
+R01448,dudoso,C2,Pruebas en interfaces gráficas; evaluación textual no precisada.
+R01449,pasa,C2,Evalúa mitigación de inyección indirecta en AgentDojo.
+R01450,pasa,C2,Evalúa clasificación de inyección en textos y correos.
+R01451,pasa,C2,Analiza y clasifica habilidades con inyecciones de instrucciones.
+R01452,pasa,C2,Evalúa defensa de modelos ante inyección indirecta.
+R01454,excluir,C2,Ataque por paráfrasis sin instrucciones inyectadas.
+R01455,pasa,C2,Evalúa defensa contra inyección en resultados de herramientas.
+R01456,pasa,C2,Incluye saneamiento y evaluación de instrucciones textuales.
+R01457,dudoso,C3,Describe demostración y estrategia de detección; datos poco claros.
+R01458,pasa,C2,Evalúa guardia sobre prompts y manipulaciones adversarias.
+R01459,pasa,C2,Evalúa defensas contra inyección y secuestro de objetivos.
+R01460,pasa,C2,Entrena clasificadores sobre corpus de inyecciones.
+R01461,pasa,C2,Evalúa inyección en detección de phishing textual.
+R01462,pasa,C2,Evalúa detección y saneamiento de inyección indirecta.
+R01463,excluir,C2,"Ataques mediante imágenes, vídeo o audio, no texto."
+R01464,pasa,C2,Evalúa defensa contra inyección en clasificación de reseñas.
+R01465,pasa,C2,Benchmark y defensa ante inyecciones en RAG.
+R01466,pasa,C2,Evalúa clasificación federada de prompts inyectados.
+R01468,pasa,C2,Evalúa ataques con instrucciones y clasificadores defensivos.
+R01469,dudoso,C2,Clasifica riesgos de servidores en registros; inyección no precisada.
+R01470,dudoso,C3,Discute prevención de inyección; diseño empírico incierto.
+R01471,pasa,C2,Evalúa ataques y detección de prompts en artículos.
+R01472,pasa,C2,Evalúa detección multilingüe de inyecciones y jailbreaks.
+R01473,pasa,C2,Compara clasificadores multiagente de inyección.
+R01475,pasa,C2,Evalúa plataforma de detección que incluye inyección.
+R01477,pasa,C2,Evalúa clasificación de inyecciones con representaciones internas.
+R01479,pasa,C2,Evalúa eliminación de instrucciones inyectadas en resultados.
+R01480,pasa,C2,Reporta experimentos de detección de inyección.
+R01481,dudoso,C2,Evalúa jailbreaks; no aclara evaluación específica de inyección.
+R01482,pasa,C2,Benchmark evalúa detección de inyección textual y visual.
+R01484,pasa,C2,Evalúa ataques y detección en chatbot de turismo.
+R01486,pasa,C2,Benchmark usa prompts adversarios para inducir razonamiento engañoso.
+R01488,dudoso,C3,Propone control de acceso contra inyección sin evaluación descrita.
+R01490,pasa,C2,Evalúa generación y detección de inyecciones en tareas reales.
+R01491,pasa,C2,Evalúa detección de inyección basada en intención.
+R01492,pasa,C2,Evalúa instrucciones ocultas en textos de artículos.
+R01493,pasa,C2,Evalúa monitores ante estrategias que incluyen inyección.
+R01494,pasa,C2,Evalúa detección de prompts ocultos en documentos.
+R01495,excluir,C2,Estudia vulnerabilidades de tiempo de verificación y uso.
+R01498,pasa,C2,Evalúa detección de ataques incluyendo inyección entre agentes.
+R01499,pasa,C2,Evalúa detección de secuestro conversacional por contenido adversario.
+R01500,pasa,C2,Evalúa inyecciones textuales en generación de consensos.
+R01504,pasa,C2,Evalúa identificación de inyección en interacciones textuales.
+R01505,pasa,C2,Evalúa detección de inyección contra evaluadores de respuestas.
+R01507,pasa,C2,Evalúa ataques multietapa que incluyen inyección indirecta.
+R01508,excluir,C2,"Degradación interna, diferenciada de ataques de inyección."
+R01509,pasa,C2,Evalúa detección y eliminación de prompts inyectados.
+R01510,dudoso,C2,Ataque a recuperación por sufijos; instrucciones inyectadas no aclaradas.
+R01511,dudoso,C3,Analiza amenazas híbridas; evidencia primaria no queda clara.
+R01512,pasa,C2,Evalúa guardia latente contra consultas e inyecciones.
+R01514,dudoso,C5,Análisis de instrucciones ocultas; tipo de estudio incierto.
+R01517,pasa,C2,Benchmark incluye tareas de inyección indirecta.
+R01519,pasa,C2,Evalúa evasión de clasificadores que protegen contra inyección.
+R01521,pasa,C2,Evalúa clasificador entrenado de inyección de instrucciones.
+R01522,pasa,C2,Casos de estudio evalúan detección de inyección entre agentes.
+R01523,dudoso,C3,Propone mejoras de defensa; evaluación empírica no indicada.
+R01524,pasa,C2,Evalúa marca de agua activada mediante inyección indirecta.
+R01525,excluir,C2,"Extracción mediante consultas benignas, sin inyección de instrucciones."
+R01527,pasa,C2,Benchmark contextual evalúa clasificación de inyecciones.
+R01529,pasa,C2,Evalúa ataque de inyección que interrumpe razonamiento.
+R01531,pasa,C2,Evalúa inyección en documentos de selección de herramientas.
+R01532,dudoso,C3,Explora detección de inyección; resultados específicos no indicados.
+R01534,pasa,C2,Evalúa evasión de detectores de inyección textual.
+R01535,dudoso,C2,Detecta consultas adversarias; pruebas de inyección no precisadas.
+R01536,dudoso,C3,Propone defensa contra inyección; datos y evaluación no indicados.
+R01537,pasa,C2,Evalúa clasificador de prompts adversarios de inyección.
+R01539,excluir,C2,"Ataques tipográficos sobre imágenes, modalidad visual."
+R01542,excluir,C2,"Estudia detección de alucinaciones, no inyecciones."
+R01543,pasa,C2,Evalúa detector conjunto que incluye inyección.
+R01545,dudoso,C3,Explora detección explicable; evaluación no descrita.
+R01546,pasa,C2,Evalúa defensa contra inyección en AgentDojo.
+R01550,pasa,C2,Mide vulnerabilidad de prompts y evalúa reparación.
+R01551,pasa,C2,Evalúa clasificadores ligeros de inyección.
+R01552,pasa,C2,Evalúa entradas maliciosas para secuestrar acciones de agentes.
+R01553,dudoso,C2,Detecta jailbreaks; relación con inyección no especificada.
+R01556,pasa,C2,Evalúa clasificador de inyección y falsos positivos.
+R01559,pasa,C2,Evalúa detección de inyección con filtros textuales.
+R01560,pasa,C2,Evalúa inyecciones de instrucciones contra agentes atacantes.
+R01561,excluir,C5,"Revisión de literatura y defensas, no investigación primaria."
+R01563,dudoso,C2,Defensa ante jailbreaks; aplicación a inyección no queda clara.
+R01564,pasa,C2,Benchmark y detector de ataques de inyección.
+R01566,excluir,C5,"Revisión de literatura, no estudio primario."
+R01569,excluir,C2,Generación de pruebas; inserción de prompt es técnica legítima.
+R01571,pasa,C2,Evalúa inserciones adversarias textuales en prompts.
+R01579,pasa,C2,Evalúa inyecciones autorreplicantes y defensa en correos.
+R01581,pasa,C2,Evalúa inyección y exfiltración en agentes.
+R01582,pasa,C2,Evalúa ataque contextual con tokens de plantilla similares a inyección.
+R01584,pasa,C2,Evalúa inyección mediante ejemplos de aprendizaje contextual.
+R01590,excluir,C2,Seguimiento visual de la mirada e intención física.
+R01591,excluir,C2,Razonamiento sobre grafos; adaptador de intención no clasifica consultas.
+R01592,pasa,C2,Evalúa rechazo de intenciones fuera de alcance.
+R01593,pasa,C2,Evalúa detección de inyección en alertas textuales.
+R01594,pasa,C2,Evalúa rechazo de consultas fuera de alcance e intenciones.
+R01595,pasa,C2,Evalúa clasificación de intenciones y aceptación OOS.
+R01596,pasa,C2,Clasifica actos comunicativos en diálogos textuales clínicos.
+R01597,excluir,C2,"Edición musical multimodal, no clasificación textual de intenciones."
+R01598,pasa,C2,Propone detección de intenciones fuera de dominio.
+R01599,pasa,C2,Evalúa respuestas a preguntas fuera de alcance.
+R01600,pasa,C2,Compara detección textual de intenciones y consultas OOS.
+R01601,excluir,C2,Competencia de percepción de tráfico e intención visual.
+R01602,excluir,C2,Razonamiento sobre vídeos de tráfico y peatones.
+R01603,dudoso,C2,Seguimiento de intención cambiante; clasificación explícita incierta.
+R01604,pasa,C2,Evalúa detección de intenciones fuera de alcance.
+R01605,dudoso,C2,Clasifica acciones fuera de alcance según intención del usuario.
+R01606,excluir,C2,Predice rechazo de revisiones de código por desarrolladores.
+R01607,excluir,C2,Inferencia de intenciones a partir de vídeo para robótica.
+R01608,excluir,C2,"Calidad de negativas de seguridad, sin clasificación de intenciones u OOS."
+R01613,dudoso,C2,Genera ataques adversarios; inyección de instrucciones no precisada.
+R01614,dudoso,C2,Evalúa límites de acciones y menciona prompts adversarios.
+R01615,excluir,C2,Predicción de trayectorias e intenciones de vehículos.
+R01616,dudoso,C2,Detecta discordancia semántica entre consulta textual y SQL.
+R01617,dudoso,C2,Interpreta etiquetas de clasificadores; tareas de intención no precisadas.
+R01619,pasa,C2,Evalúa detección textual de intenciones fuera de alcance.
+R01620,excluir,C2,Recuperación de imágenes con entrada multimodal.
+R01623,dudoso,C2,Detecta intenciones OOS usando texto y señales audiovisuales.
+R01625,pasa,C2,Evalúa clasificación de intención y OOS en conversaciones.
+R01630,excluir,C2,Segmentación de imágenes guiada por instrucciones.
+R01631,pasa,C2,Evalúa intenciones en consultas y comandos textuales.
+R01635,pasa,C2,Evalúa clasificación de intenciones y falsos positivos OOS.
+R01639,excluir,C2,Control de vehículos y predicción de intenciones físicas.
+R01650,pasa,C2,Evalúa detección de intenciones en textos de atención.
+R01659,excluir,C2,Recomendación de productos basada en actividad de navegación.
+R01666,pasa,C2,Evalúa clasificación y descubrimiento de intenciones desconocidas.
+R01667,pasa,C2,Evalúa codificación de clases para detección de OOS.
+R01671,pasa,C2,Evalúa aclaración de consultas con datos dentro y fuera de alcance.
+R01703,pasa,C2,Compara modelos en clasificación textual de intenciones.
+R01704,pasa,C2,Evalúa clasificación de intenciones en conversaciones de salud.
+R01707,pasa,C2,Evalúa defensa conversacional con clasificación de intención adversaria.
+R01708,pasa,C2,Evalúa detección de múltiples intenciones en enunciados.
+R01711,pasa,C2,Evalúa detección de intenciones en diálogos en persa.
+R01713,pasa,C2,Compara clasificación multietiqueta de intenciones en diálogos.
+R01714,dudoso,C2,Evalúa reformulación de intenciones; clasificación no es tarea principal.
+R01715,dudoso,C3,Asistente incluye detección de intención; resultados no precisados.
+R01717,pasa,C2,Usa clasificación dominio-intención para evaluar diálogos.
+R01718,pasa,C2,Evalúa sistema de diálogo con agente clasificador de intención.
+R01719,pasa,C2,Evalúa generalización de detección de intenciones nuevas.
+R01721,pasa,C2,Compara clasificadores de intención en chat educativo.
+R01723,dudoso,C3,Propone clasificación de intención; evaluación no descrita.
+R01725,pasa,C2,Evalúa clasificación y descubrimiento de intenciones nuevas.
+R01727,pasa,C2,Compara modelos de detección de intenciones en chatbot.
+R01728,pasa,C2,Evalúa clasificación de intención y detección OOD cercana.
+R01731,pasa,C2,Evalúa clasificación multilingüe de intenciones bancarias.
+R01732,excluir,C5,Revisión de literatura sobre adaptación de dominio.
+R01736,pasa,C2,Presenta datos y evaluación de clasificación de intención.
+R01738,dudoso,C2,Clasificación de intención con voz y transcripciones fonéticas.
+R01740,dudoso,C3,Identifica intención en diálogos; evaluación no especificada.
+R01743,pasa,C2,Evalúa clasificación de intenciones en diálogos orientados a tareas.
+R01744,pasa,C2,Presenta datos y resultados de detección de intención en chat.
+R01745,pasa,C2,Evalúa aprendizaje continuo en detección de intención.
+R01751,dudoso,C2,Genera aclaraciones para consultas ambiguas; clasificación incierta.
+R01752,excluir,C2,Clasifica intenciones directamente a partir de señales de voz.
+R01753,pasa,C2,Evalúa sistema con clasificación de intenciones en diálogo.
+R01755,dudoso,C2,Evalúa extracción de relaciones; clasificación de intención es contexto.
+R01757,pasa,C2,Evalúa detección de intención en correos conversacionales.
+R01763,pasa,C2,Evalúa análisis textual de chat incluyendo clasificación de intención.
+R01766,pasa,C2,Evalúa dos problemas de clasificación textual de intenciones.
+R01768,excluir,C2,Comprensión acústica directa basada en fonemas.
+R01770,pasa,C2,Evalúa representación y detección de intenciones no vistas.
+R01772,pasa,C2,Evalúa clasificación textual de intenciones en urdu romanizado.
+R00322,dudoso,C3,Validador de respuestas detecta inyecciones; falta detalle de datos y métricas.
+R00323,excluir,C2,Inyección de indicaciones visuales para describir placas; no ataques ni clasificación de consultas.
+R00324,pasa,C2,"Rastrea contaminación por inyección indirecta y evalúa detección binaria, F1 y atribución."
+R00325,pasa,C2,RAG evalúa detección de patrones conocidos de inyección con tasa reportada.
+R00326,excluir,C5,"Revisión descriptiva de ataques y mitigaciones, sin estudio primario."
+R00327,excluir,C5,Actas de congreso que agrupan múltiples artículos.
+R00328,pasa,C2,Marco multimodal evalúa detección de inyecciones en texto y otros canales.
+R00329,excluir,C5,Revisión PRISMA de ataques y defensas en agentes.
+R00330,excluir,C5,Revisión sistemática de defensas frente a ataques a instrucciones.
+R00331,excluir,C2,Compara vulnerabilidad del sistema de calificación ante ataques; no clasifica inyecciones.
+R00332,pasa,C2,Evalúa detección de inyecciones mediante correlación de trazas y análisis de agentes.
+R00333,pasa,C2,Evalúa detección de inyecciones con 2905 prompts y métricas de clasificación.
+R00334,pasa,C2,Clasificador GNN con embeddings BERT evaluado mediante exactitud y F1.
+R00335,excluir,C2,Clasificación de sentimiento multimodal; inyección designa mecanismo de prompts.
+R00336,pasa,C2,Detector regex y MiniBERT evaluado con F1 y bancos de inyección.
+R00337,pasa,C2,Clasifica inyecciones en chatbot médico con RoBERTa federado y métricas.
+R00338,pasa,C2,Guardia entrenado detecta consultas fuera de tema y compara exactitud.
+R00339,excluir,C2,"Evalúa éxito de ataques visuales y estructurales, sin clasificador de inyecciones."
+R00340,excluir,C2,Compara éxito de ataques y propone defensas sin evaluar detección.
+R00341,excluir,C2,"Evalúa ataques visuales a diagnóstico y mitigación, no clasificación de instrucciones."
+R00342,pasa,C2,Clasificador de deriva por activaciones evaluado ante inyecciones y ROC AUC.
+R00343,dudoso,C3,Incorpora detector DeBERTa; no informa evaluación específica de detección.
+R00344,pasa,C2,Evalúa clasificador híbrido DeBERTa para inyección y contrabando de instrucciones.
+R00345,excluir,C2,Revisión de ciberseguridad con evaluación de conocimiento; no clasifica inyecciones.
+R00346,excluir,C5,Revisión narrativa de aplicaciones clínicas de LLM.
+R00347,dudoso,C2,Reporta detección de ataques en robótica multimodal; modalidad y tarea requieren comprobación.
+R00348,dudoso,C2,Evalúa entradas adversarias con inyección; no precisa detección individual de instrucciones.
+R00349,excluir,C2,"Detecta vulnerabilidades de ejecución de código, no clasifica inyecciones."
+R00350,excluir,C5,Revisión de seguridad de agentes de código.
+R00351,excluir,C5,Actas de conferencia con múltiples contribuciones.
+R00352,excluir,C2,Protocolo criptográfico para malware; declara que no aborda inyección.
+R00353,dudoso,C2,Detecta anomalías multimodales; no precisa resultados específicos de inyección textual.
+R00354,pasa,C2,Compara TinyBERT y ALBERT en corpus de inyecciones con F1 y exactitud.
+R00355,pasa,C2,Evalúa guardia semántico para inyección sobre corpus adversario con F1 y recall.
+R00356,excluir,C2,"Mide éxito de ataques en comentarios contra detección de vulnerabilidades, no detección de inyecciones."
+R00357,pasa,C2,Evalúa validador LLM que clasifica prompts y ataques de inyección.
+R00358,dudoso,C2,Honeypot clasifica tráfico y protege analizador; no aclara evaluación específica de inyección.
+R00359,excluir,C2,Capítulo sobre pagos autónomos; menciona inyección sin clasificarla.
+R00360,pasa,C2,Defensa por etapas incluye detector de inyección textual y evalúa entradas maliciosas.
+R00361,dudoso,C2,Evalúa guardia contra inyección; no aclara si detecta o clasifica instrucciones.
+R00362,excluir,C2,Controla delegación y permisos; bloqueo de una inyección sin clasificar instrucciones.
+R00363,excluir,C5,El resumen identifica una revisión de ataques y contramedidas.
+R00364,dudoso,C2,Mide ataques y fallos de controles de salida; posible evaluación de detección requiere texto completo.
+R00365,excluir,C5,Revisión de IA generativa para ciberdefensa.
+R00366,excluir,C2,Inspección visual de túneles; inyección es técnica de construcción de prompts.
+R00367,excluir,C2,Envenena base RAG para afectar recomendaciones de seguridad de red; no detecta inyecciones.
+R00368,pasa,C2,Detector híbrido DeBERTa y SBERT evaluado sobre 571 prompts con precisión y recall.
+R00370,excluir,C2,Modelo económico de manipulación y auditoría de arbitraje; no evalúa clasificador.
+R00371,pasa,C2,Clasificador bilingüe XLM-R evaluado con datos etiquetados y bancos externos.
+R00372,pasa,C2,Validador LLM clasifica prompts riesgosos y evalúa ataques en varias configuraciones.
+R00373,pasa,C2,Evalúa proporción de inyecciones señaladas por filtro de entrada en corpus adversario.
+R00374,excluir,C5,Artículo de opinión y marco conceptual basado en literatura.
+R00375,excluir,C2,Detecta amenazas en tráfico de red; solo menciona riesgo de inyección.
+R00376,dudoso,C2,Detecta comportamientos anómalos en agentes físicos bajo inyección; no precisa clasificación de texto.
+R00377,dudoso,C3,Describe evasión de filtros pero no especifica datos ni evaluación.
+R00378,excluir,C2,"Clasifica desenlaces de historias y examina jailbreak, no clasifica inyecciones."
+R00379,pasa,C2,Evalúa análisis semántico y detección de inyección por roles con métricas.
+R00380,pasa,C2,Evalúa detección de ataques entre modalidades incluyendo texto nativo.
+R00381,dudoso,C2,Clasifica prompts adversarios con Random Forest; no identifica explícitamente inyección.
+R00382,pasa,C2,Evalúa evasión y entrenamiento de detectores de deriva frente a inyecciones.
+R00383,excluir,C2,Engaña agentes de penetración mediante trampas; no clasifica inyecciones.
+R00384,dudoso,C3,Propone filtros para prompts maliciosos incluida inyección; no reporta evaluación.
+R00385,pasa,C2,Compara clasificadores de inyección en dataset Hugging Face y reporta detección.
+R00386,pasa,C2,"Clasifica benigno, jailbreak e inyección y reporta métricas de evaluación."
+R00387,pasa,C2,Compara detección de ataques en artefactos visuales y versiones textuales.
+R00388,dudoso,C2,Detecta jailbreak y contenido dañino; no aclara evaluación de inyección.
+R00389,pasa,C2,Valida prompts y respuestas con reglas y modelos; evalúa detección de inyección.
+R00390,pasa,C2,Evalúa detección de inyecciones por hashes y embeddings para auditoría privada.
+R00391,dudoso,C2,Evalúa detección de jailbreak en chatbot; no aclara inclusión de inyecciones.
+R00392,excluir,C2,"Detecta inyección de comandos en servidores MCP, no instrucciones adversarias al LLM."
+R00393,pasa,C2,Clasificador DeBERTa y monitor de respuestas evaluados para defensa contra inyección.
+R00394,excluir,C5,Revisión sistemática de LLM para defensa de ciberseguridad.
+R00395,pasa,C2,Ensamble BERT y LSTM para inyecciones evaluado en DeepSet con AUC y exactitud.
+R00396,excluir,C5,Revisión de riesgos de LLM en sistemas eléctricos.
+R00397,excluir,C2,Usa inyección para identificar procedencia de modelos; no detecta ni clasifica ataques.
+R00398,dudoso,C2,Prefiltra mensajes inseguros incluyendo inyección; métricas específicas no indicadas.
+R00399,dudoso,C2,Detecta acciones inseguras de herramientas bajo inyección; no clasifica directamente prompts.
+R00400,pasa,C2,Evalúa detectores de respuestas conocidas y perplejidad frente a ataques de inyección.
+R00401,excluir,C2,Ataque mediante metadatos explícitamente distinto de inyección.
+R00402,pasa,C2,Detecta rastros de inyección indirecta en registros de agentes y evalúa 12 LLM.
+R00403,excluir,C5,Revisión de seguridad multimedia y LLM.
+R00404,dudoso,C2,Sistema de pruebas Garak menciona detección de ataques sin especificar inyección.
+R00405,excluir,C5,Actas de conferencia que reúnen 235 trabajos.
+R00406,dudoso,C2,Evalúa robustez y similitud de ataques HackAPrompt; clasificación de inyecciones no clara.
+R00407,pasa,C2,Evalúa clasificador lineal de seguridad en tareas que incluyen inyección.
+R00408,dudoso,C2,"Detecta acciones desalineadas, algunas causadas por inyección; no clasifica instrucciones."
+R00409,pasa,C2,Detector adaptativo de inyección evaluado en varios benchmarks.
+R00410,pasa,C2,Clasificador de representaciones benignas para inyección evaluado con F1.
+R00411,excluir,C2,"Detecta vulnerabilidades de ejecución remota y anomalías de agentes, no instrucciones inyectadas."
+R00412,dudoso,C2,Evalúa detección de vulnerabilidades web incluida inyección; unidad de clasificación no clara.
+R00413,excluir,C2,Selecciona detectores de intrusión IoT; inyección indirecta es resultado nulo.
+R00414,pasa,C2,Detecta deriva semántica por inyección indirecta y evalúa F1 y ROC AUC.
+R00415,dudoso,C2,Elimina fragmentos sospechosos en defensa evaluada; no detalla evaluación del detector.
+R00416,dudoso,C4,Título bilingüe inglés y ruso; idioma del texto completo no está especificado.
+R00417,dudoso,C2,La clasificación de la entrada requiere confirmación en texto completo.
+R00418,dudoso,C3,Propone proxy detector de inyección doméstica; evaluación no descrita.
+R00419,excluir,C2,"Propone y evalúa ataques jailbreak, no clasificador de inyección."
+R00420,excluir,C2,Evalúa detección y defensas de jailbreak; no especifica inyecciones.
+R00421,excluir,C5,Revisión sistemática de IA y seguridad de red.
+R00422,excluir,C2,Usa inyección para impedir extracción de datos personales; no clasifica inyección.
+R00423,dudoso,C2,Compara validación de clientes frente a metadatos maliciosos; no aclara métricas de clasificación.
+R00424,dudoso,C3,Incluye filtro detector de instrucciones adversarias; métricas reportadas son de recomendación.
+R00425,excluir,C2,"Evalúa vulnerabilidad médica ante inyección y envenenamiento, sin detector de instrucciones."
+R00426,dudoso,C3,Presenta infraestructura y protocolo de benchmark; evaluación empírica completa pendiente.
+R00427,excluir,C2,"Simula ataques y mide éxito sobre modelos, sin clasificar inyecciones."
+R00428,dudoso,C3,Incluye detección de inyección y prueba de concepto; datos y métricas no descritos.
+R00429,excluir,C5,Actas de simposio con 358 artículos.
+R00430,excluir,C2,"Evalúa efectividad de jailbreak y calidad de respuestas, no detección de inyección."
+R00431,dudoso,C2,Evalúa sanitización contra inyección recursiva; clasificación explícita no indicada.
+R00432,dudoso,C3,Describe marco de pruebas con detectores; no especifica datos ni evaluación.
+R00433,pasa,C2,Agentes detectan y neutralizan inyecciones en 400 instancias evaluadas.
+R00434,dudoso,C4,Título en chino e inglés; idioma del texto completo no está indicado.
+R00435,excluir,C2,Detecta tráfico cifrado malicioso; inyección es técnica de adaptación del modelo.
+R00436,excluir,C5,Taxonomía y revisión de patrones conocidos sin evaluación primaria descrita.
+R00437,excluir,C5,Actas que agrupan 48 artículos.
+R00438,pasa,C2,Combina detección y purificación de inyección indirecta con datos y evaluación AgentDojo.
+R00439,dudoso,C2,Analiza amenazas en documentos RAG; métricas reportadas son resistencia e integridad.
+R00440,dudoso,C2,Estudia robustez en tareas de clasificación y menciona inyección; relación no detallada.
+R00441,dudoso,C3,Póster propone detección de deriva inducida por inyección sin evaluación descrita.
+R00442,excluir,C5,Revisión sistemática de ataques de inyección y defensas.
+R00443,dudoso,C4,Título también en turco y detector turco; idioma de publicación no especificado.
+R00444,excluir,C2,"Detecta intención insegura conjunta de imagen y texto, no consultas textuales o inyección."
+R00445,excluir,C2,"Identifica funciones actitudinales en redes sociales, no intenciones de asistentes."
+R00446,excluir,C2,Estudio arquitectónico sobre construcción megalítica.
+R00447,pasa,C2,Clasificación federada de intenciones conocidas y desconocidas en CLINC y BANKING.
+R00448,excluir,C2,Clasificación clínica de intención de lesiones por armas.
+R00449,pasa,C2,Detecta consultas fuera de alcance en chatbot mediante umbrales y evalúa recall.
+R00450,pasa,C2,Compara LLM y enfoque híbrido para intenciones conocidas y OOD en diálogo.
+R00451,dudoso,C3,Robot responde a consultas dentro y fuera del dominio; evaluación no descrita.
+R00452,pasa,C2,Método de clasificación abierta de intenciones evaluado con ruido y varios conjuntos.
+R00453,dudoso,C2,Evalúa respuestas a preguntas fuera de alcance; falta precisión sobre clasificación específica.
+R00454,pasa,C2,Detecta intención desconocida mediante optimización y evalúa corpus de diálogo.
+R00455,pasa,C2,Evalúa LLM en detección de intenciones fuera de dominio en diálogo.
+R00456,pasa,C2,Compara métodos OOD basados en transformers y distancia de Mahalanobis.
+R00457,pasa,C2,Evalúa identificación de consultas fuera de alcance en chatbot clínico.
+R00458,pasa,C2,Genera datos para detección fuera de alcance en diálogos y evalúa falsos positivos.
+R00459,pasa,C2,Aprendizaje contrastivo para intención y detección fuera de dominio en QA.
+R00460,pasa,C2,Red ligera identifica consultas irrelevantes en sistema QA y evalúa exactitud.
+R00461,pasa,C2,Clasifica intención textual zero-shot entre dominios mediante aprendizaje contrastivo.
+R00462,dudoso,C2,Incluye preguntas fuera de alcance en evaluación de chatbot ERP; no informa detección separada.
+R00463,pasa,C2,Clasificador LSTM para consultas fuera de dominio en diálogo evaluado con AUROC.
+R00464,excluir,C2,"Estudio epidemiológico de muertes infantiles, no intención conversacional."
+R00465,pasa,C2,Descubre intenciones OOD y las incorpora al clasificador de diálogo.
+R00466,pasa,C2,Compara detección OOS few-shot y propone métrica AU-IOC.
+R00467,pasa,C2,Evalúa clasificación de consultas fuera de alcance en paciente virtual con F1.
+R00468,excluir,C5,Actas de taller con múltiples contribuciones.
+R00469,pasa,C2,Monitor de estados ocultos detecta comportamiento fuera de dominio en LLM.
+R00470,dudoso,C2,Modela elementos conversacionales y tareas OOD; clasificación de intenciones no explícita.
+R00471,pasa,C2,Compara BERT y XLNet para clasificar intenciones en datos fuera de alcance.
+R00472,dudoso,C2,Clasifica transcripciones de voz y rechaza fuera de dominio en control robótico; contexto conversacional incierto.
+R00473,pasa,C2,Modelo fonético y transcripciones evaluado en clasificación de intención ATIS.
+R00474,pasa,C2,Sistema de diálogo clasifica intenciones de transcripciones mediante ensamble y evalúa escenarios.
+R00475,excluir,C2,Verificación biométrica de hablantes infantiles con datos acústicos.
+R00476,pasa,C2,Detecta intenciones desconocidas con energía y datos sintéticos evaluados en dos corpus.
+R00477,pasa,C2,Clasificación abierta de intención con aprendizaje contrastivo y fronteras ajustables.
+R00478,excluir,C2,Análisis epidemiológico de muertes de intención desconocida.
+R00479,pasa,C2,Detector bayesiano de consultas OOD en diálogo evaluado con F1.
+R00480,excluir,C2,"Analiza relaciones discursivas en textos, no intención de consultas."
+R00481,excluir,C2,Detecta seguridad social y toxicidad en diálogo; OOD es condición de generalización.
+R00482,pasa,C2,Benchmark de intención conversacional y detección OOS incluye texto además de audio y video.
+R00483,pasa,C2,Chatbot RAG usa detección de intenciones y evalúa consultas reales.
+R00484,pasa,C2,Detector de errores conversacionales evalúa generalización a intención desconocida.
+R00485,pasa,C2,Modelo BERT para detectar intenciones OOD evaluado en cuatro corpus.
+R00486,excluir,C5,Actas de conferencia que reúnen 93 trabajos.
+R00487,excluir,C2,Evalúa calidad de respuestas en afrikáans sin clasificador de intenciones ni OOS.
+R00488,pasa,C2,Aprendizaje activo filtra OOD y clasifica intenciones de diálogo en benchmarks.
+R00489,excluir,C2,Estudio clínico de intoxicaciones pediátricas de intención desconocida.
+R00491,excluir,C2,Métricas para generadores de ilustraciones e imágenes.
+R00492,dudoso,C4,Trabajo sobre detección de intención en SNIPS y ATIS; idioma completo no especificado.
+R00493,pasa,C2,Aprende fronteras adaptativas para intenciones conocidas y desconocidas.
+R00494,excluir,C5,Revisión de evolución y retos de reconocimiento de intenciones.
+R00495,pasa,C2,Aprendizaje contrastivo supervisado para detectar intenciones OOD en consultas.
+R00496,pasa,C2,Compara LLM y transformers para intención y detección OOS con exactitud y F1.
+R00497,pasa,C2,Evalúa ChatGPT para descubrimiento de intenciones OOD en diálogo.
+R00498,pasa,C2,Evalúa robustez en detección OOS y construye dos conjuntos de datos.
+R00499,pasa,C2,Agente RAG enruta por intención y evalúa rechazo de consultas fuera de dominio.
+R00500,excluir,C2,Seguimiento del estado del diálogo; OOD se refiere a datos de entrenamiento.
+R00501,excluir,C2,"Generación de respuestas con documentos OOD, sin clasificar intenciones."
+R00502,pasa,C2,Clasifica intenciones abiertas en escenarios con muchos y pocos ejemplos.
+R00503,excluir,C5,Panorama descriptivo de sistemas de diálogo e investigación en descubrimiento de intención.

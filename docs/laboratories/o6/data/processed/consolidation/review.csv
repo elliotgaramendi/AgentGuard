@@ -1,0 +1,17 @@
+record_id,other_id,reason,status,evidence
+R00090,R00076,"Título idéntico, autores no confirmados",distinct,Volumen LNCS 14985 frente a 14982.
+R00182,R00076,"Título idéntico, autores no confirmados",distinct,Volumen LNCS 14984 frente a 14982.
+R00209,R00076,"Título idéntico, autores no confirmados",distinct,Volumen LNCS 14983 frente a 14982.
+R01444,R00382,"Título idéntico, autores no confirmados",merge,Mismo título y autores compatibles. El resumen coincide.
+R00978,R00486,"Título idéntico, autores no confirmados",merge,Mismo EID de Scopus y resumen idéntico.
+R01621,R00517,"Título idéntico, autores no confirmados",merge,Mismo título y autores. Scopus indexó nombres como apellidos.
+R01640,R00570,"Título idéntico, autores no confirmados",merge,Mismo título y autores. El primer apellido compuesto explica la discrepancia.
+R01135,R00645,"Título idéntico, autores no confirmados",merge,Mismo EID de Scopus y resumen idéntico.
+R00177,R00154,Agrupados con DOI diferentes,distinct,DOI de actas distintos. Vincular al evaluar si reportan el mismo estudio.
+R00294,R00213,Agrupados con DOI diferentes,distinct,DOI de actas distintos. Vincular al evaluar si reportan el mismo estudio.
+R01404,R00173,Variante de título,merge,Mismos autores y resumen. Cambia Generative AI por GenAI.
+R01413,R00423,Variante de título,merge,Mismos autores y evaluación sobre siete clientes. El título de la versión publicada cambia ligeramente.
+R01540,R00318,Variante de título,merge,"Mismos autores, 500 casos de evaluación y las mismas cuatro métricas."
+R01587,R00044,Variante de título,merge,Títulos y resúmenes equivalentes. La versión publicada modifica la lista de autores.
+R01709,R00721,Variante de título,merge,Mismos autores y resumen. Scopus omite la última letra del título.
+R01739,R00768,Variante de título,merge,Mismos cinco autores y resumen equivalente con un título editorial diferente.
