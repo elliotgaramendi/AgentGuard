@@ -28,5 +28,5 @@
 ## Forma de trabajo
 
 - Revisar y acordar los cambios antes de aplicarlos; no adelantar entregas de otras semanas.
-- Usar Colab para entrenamiento y tareas de cómputo complejas. Las comprobaciones y scripts pequeños pueden ejecutarse localmente.
+- Usar Google Colab con GPU T4 para entrenamiento y tareas de cómputo complejas, sujeto a disponibilidad. Las comprobaciones y scripts pequeños pueden ejecutarse localmente.
 - Mantener las fuentes y archivos de trabajo organizados en el repositorio local. En Drive guardar únicamente los informes finales o el Markdown principal acordado.
