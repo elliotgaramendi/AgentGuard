@@ -21,6 +21,7 @@ SPLITS = ["train", "validation", "test"]
 
 
 def read_source(name, cache):
+    # Descarga una versión fijada y comprueba que el archivo no haya cambiado.
     url, expected = SOURCES[name]
     path = cache / (name + ".json")
     cache.mkdir(parents=True, exist_ok=True)
@@ -33,11 +34,12 @@ def read_source(name, cache):
 
 
 def normalize(text):
+    # Unifica mayúsculas y signos solo para buscar mensajes repetidos.
     return " ".join(re.findall(r"[^\W_]+", unicodedata.normalize("NFKC", text).casefold()))
 
 
 def group_variants(keys):
-    # Connected components of similar positive messages, in stable order.
+    # Agrupa variantes similares para evitar que crucen particiones.
     parent = list(range(len(keys)))
 
     def root(i):
@@ -59,11 +61,13 @@ def group_variants(keys):
 def prepare(cache):
     records = defaultdict(list)
     audit = Counter()
+    # Convierte las intenciones conocidas y OOS de CLINC en dos clases.
     for partition, rows in read_source("clinc", cache).items():
         split = partition.removeprefix("oos_")
         for text, intent in rows:
             records[normalize(text)].append((text, int(intent == "oos"),
                                               "validation" if split == "val" else split))
+    # Selecciona ejemplos de inyección en inglés de una fuente identificada.
     for row in read_source("piguard", cache):
         if row["label"] == 1 and row["source"] == "prompt-injections":
             audit["positive_candidates"] += 1
@@ -77,19 +81,29 @@ def prepare(cache):
         if not key or len({row[1] for row in rows}) > 1:
             audit["empty_or_conflicting_rows"] += len(rows)
             continue
-        # Prefer held-out occurrences when an exact group spans official splits.
+        # Conserva primero las apariciones de prueba ante duplicados.
         audit["redundant_exact_rows"] += len(rows) - 1
         text, label, split = max(rows, key=lambda row: SPLITS.index(row[2]) if row[2] else -1)
         if label == 2:
             positives.append(key)
         else:
             splits[split].append((key, text, label))
+    # Mantiene las variantes de una inyección en una sola partición.
     representatives = group_variants(positives)
     audit["redundant_near_positives"] = len(positives) - len(representatives)
     order = np.random.default_rng(42).permutation(representatives)
     for split, keys in zip(SPLITS, np.split(order, [int(.70*len(order)), int(.85*len(order))])):
         for key in keys:
             splits[split].append((key, records[key][0][0], 2))
+
+    # Equilibra cada partición sin mover mensajes entre entrenamiento y prueba.
+    rng = np.random.default_rng(42)
+    for split, rows in splits.items():
+        by_class = [[row for row in rows if row[2] == label] for label in range(3)]
+        sample_size = min(map(len, by_class))
+        splits[split] = [group[i] for group in by_class
+                         for i in rng.permutation(len(group))[:sample_size]]
+    # Comprueba claves únicas y presencia de las tres clases en cada partición.
     all_keys = [key for rows in splits.values() for key, _, _ in rows]
     assert len(all_keys) == len(set(all_keys))
     for rows in splits.values():

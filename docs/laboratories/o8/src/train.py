@@ -1,9 +1,7 @@
 """Train and evaluate two linear text classifiers without exporting messages."""
-import argparse
 import csv
 import hashlib
 import json
-from pathlib import Path
 from statistics import mean
 
 import joblib
@@ -14,7 +12,8 @@ from sklearn.pipeline import make_pipeline
 from sklearn.metrics import classification_report, confusion_matrix, f1_score
 from sklearn.utils.class_weight import compute_sample_weight
 
-from data import LABELS, SPLITS, prepare
+from src.data import LABELS, SPLITS, prepare
+from src.evaluate import bootstrap
 
 SEEDS = [17, 29, 43]
 ALPHAS = [0.0001, 0.001]
@@ -28,6 +27,7 @@ def save_csv(path, rows):
         writer.writerows(rows)
 
 
+# Entrena una configuración y registra su evolución en cada época.
 def train(loss, alpha, seed, features, labels, weights, trace):
     model = SGDClassifier(loss=loss, alpha=alpha, penalty="l2", random_state=seed,
                           learning_rate="optimal", shuffle=False)
@@ -44,24 +44,10 @@ def train(loss, alpha, seed, features, labels, weights, trace):
     return model, scores["validation"]
 
 
-def macro_f1(truth, prediction):
-    matrix = np.bincount(3 * truth + prediction, minlength=9).reshape(3, 3)
-    return np.mean(2 * matrix.diagonal() / (matrix.sum(0) + matrix.sum(1)))
 
-
-def bootstrap(truth, predictions):
-    rng = np.random.default_rng(2026)
-    strata = [np.flatnonzero(truth == label) for label in range(3)]
-    rows = []
-    for replicate in range(2000):
-        sample = np.concatenate([rng.choice(group, size=len(group)) for group in strata])
-        scores = {name: macro_f1(truth[sample], values[sample])
-                  for name, values in predictions.items()}
-        rows.append(dict(replicate=replicate, **scores, difference=scores["hinge"]-scores["log_loss"]))
-    return rows
-
-
+# Prepara las particiones, compara las líneas base y guarda los resultados.
 def run(cache, output, save_model=None):
+    # Carga las particiones y ajusta TF-IDF solo con entrenamiento.
     splits, audit = prepare(cache)
     features, labels, counts = {}, {}, {}
     manifest = []
@@ -75,8 +61,10 @@ def run(cache, output, save_model=None):
         for key, label in zip(keys, classes):
             manifest.append(dict(group_sha256=hashlib.sha256(key.encode()).hexdigest(),
                                  split=split, label=LABELS[label]))
+    # Da más peso a las clases con menos ejemplos durante el ajuste.
     weights = compute_sample_weight("balanced", labels["train"])
     trace, results, predictions = [], {}, {}
+    # Compara configuraciones en validación y conserva una por cada modelo.
     for loss in ["log_loss", "hinge"]:
         candidates = {}
         for alpha in ALPHAS:
@@ -86,6 +74,7 @@ def run(cache, output, save_model=None):
         score, model = candidates[best]
         if save_model is not None and loss == "hinge":
             joblib.dump(make_pipeline(vectorizer, model), save_model, compress=3)
+        # Evalúa los modelos seleccionados con los mismos mensajes de prueba.
         prediction = model.predict(features["test"])
         predictions[loss] = prediction
         results[loss] = dict(alpha=best, validation_mean_macro_f1=score,
@@ -93,12 +82,14 @@ def run(cache, output, save_model=None):
                              test=classification_report(labels["test"], prediction,
                                                         target_names=LABELS, output_dict=True),
                              confusion=confusion_matrix(labels["test"], prediction).tolist())
+    # Estima la incertidumbre de ambas métricas y de su diferencia.
     draws = bootstrap(labels["test"], predictions)
     intervals = {metric: np.percentile([row[metric] for row in draws], [2.5, 97.5]).tolist()
                  for metric in ["log_loss", "hinge", "difference"]}
     test_rows = [row.copy() for row in manifest if row["split"] == "test"]
     for i, row in enumerate(test_rows):
         row.update({name: LABELS[p[i]] for name, p in predictions.items()})
+    # Guarda predicciones, métricas y trazas para poder revisar el experimento.
     output.mkdir(parents=True, exist_ok=True)
     for name, rows in [("groups", manifest), ("training", trace), ("test", test_rows),
                        ("bootstrap", draws)]:
@@ -107,11 +98,3 @@ def run(cache, output, save_model=None):
                   models=results, bootstrap_ci95=intervals)
     (output / "metrics.json").write_text(json.dumps(report, indent=2) + "\n")
 
-
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--cache", type=Path, required=True)
-    parser.add_argument("--output", type=Path, default=Path(__file__).parent / "results")
-    parser.add_argument("--save-model", type=Path, help="Export the selected linear SVM with TF-IDF")
-    args = parser.parse_args()
-    run(args.cache, args.output, args.save_model)
