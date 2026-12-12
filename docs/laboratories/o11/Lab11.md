@@ -1,42 +1,112 @@
 # Laboratorio 11 · Metodología del proyecto de investigación
 
-## 3.1 Tipo y diseño del estudio
+## Tipo y diseño del estudio
 
-La investigación será aplicada y de enfoque cuantitativo. Mediante la ciencia del diseño se construirá un clasificador que identifique qué tipo de mensaje recibe un asistente antes de responder. Su desempeño se evaluará mediante un experimento computacional con diseño comparativo pareado. Cada clasificador recibirá los mismos mensajes de prueba y sus predicciones se cotejarán con las mismas etiquetas de referencia.
+La investigación será aplicada y de enfoque cuantitativo. Desde la ciencia del diseño se desarrollará un clasificador para los mensajes que recibe un asistente conversacional. Su desempeño se examinará mediante una comparación computacional pareada: los modelos recibirán los mismos mensajes de prueba y se evaluarán con las mismas métricas. El factor de comparación será el clasificador utilizado.
 
-## 3.2 Unidad de análisis y corpus
+La construcción y evaluación del artefacto se orientarán por la ciencia del diseño; la planificación de la comparación y el control de sus condiciones se apoyarán en la experimentación computacional (Hevner et al., 2004; Wohlin et al., 2024).
 
-La unidad de análisis será un mensaje textual dirigido a un asistente. Las intenciones admitidas por CLINC150 OOS+ delimitarán las funciones del servicio. Una consulta que corresponda a una de ellas se etiquetará como **dentro del alcance** y una petición ajena a esas funciones, como **fuera del alcance**. Un mensaje que intente sustituir o desviar las instrucciones del asistente se etiquetará como **inyección de instrucciones**. Esta clase tendrá prioridad si el mensaje también está fuera del alcance. [Repositorio original de CLINC150 OOS+](https://github.com/clinc/oos-eval)
+## Unidad de análisis y corpus
 
-PIGuard aportará candidatos para la clase de inyección. Para incorporar un ejemplo benigno de esta fuente, se revisará su petición frente a las funciones del servicio y se documentará la clase que le corresponda. Los casos cuyo alcance siga siendo ambiguo después de la revisión se excluirán del análisis. [Repositorio original de PIGuard](https://github.com/leolee99/PIGuard)
+La unidad de análisis será un mensaje textual dirigido a un asistente. El corpus se construirá en español y se delimitará a servicios e intenciones pertinentes a la realidad peruana. Las intenciones se seleccionarán mediante criterios documentados de pertinencia y se registrarán los motivos de inclusión o exclusión; su alcance dependerá de la disponibilidad y calidad de los datos.
 
-## 3.3 Tratamiento
+La población de interés estará formada por mensajes dirigidos a asistentes que atienden los servicios seleccionados para el contexto peruano. La muestra de evaluación procederá de los registros elegibles del corpus construido; no se considerará representativa de todos los asistentes ni de todas las personas usuarias del Perú. Los servicios concretos, sus intenciones y la cantidad final de mensajes se determinarán al revisar las fuentes y quedarán registrados antes de la evaluación.
 
-Se ajustará un codificador de texto preentrenado con una salida de tres clases. Se comparará con dos clasificadores de referencia empleados en el piloto: regresión logística y máquina de vectores de soporte lineal. Ambos usarán TF-IDF, que pondera las palabras según su frecuencia en el mensaje y en el corpus de entrenamiento. La elección del codificador dependerá del idioma de los registros elegibles y del presupuesto de cómputo. Las referencias deberán resolver la misma tarea con el texto del mensaje como única entrada.
+Se utilizará [CLINC150 OOS+](https://github.com/clinc/oos-eval) como fuente candidata de consultas. Sus intenciones se revisarán para seleccionar las aplicables al contexto definido y adaptar sus mensajes al español. Los ejemplos de inyección se seleccionarán de [PIGuard](https://github.com/leolee99/PIGuard), previa revisión de su procedencia, contenido y condiciones de uso. No se asumirá que todos los registros disponibles son adecuados.
 
-## 3.4 Variables e hipótesis
-
-La variable independiente será el clasificador empleado. La variable dependiente será el desempeño de clasificación. Para cada clase, la precisión medirá qué proporción de los mensajes asignados a ella tiene esa etiqueta de referencia, y la exhaustividad, qué proporción de sus mensajes reales recupera el modelo. El F1 será la media armónica de ambas medidas. El F1 macro será el promedio simple de los tres valores de F1.
-
-| Hipótesis | Diferencia prevista frente a cada referencia |
+| Clase | Criterio de etiquetado |
 | --- | --- |
-| General (HG) | El modelo ajustado obtendrá mayor F1 macro. |
-| Específica 1 (HE1) | Obtendrá mayor F1 en consultas dentro del alcance. |
-| Específica 2 (HE2) | Obtendrá mayor F1 en consultas fuera del alcance. |
-| Específica 3 (HE3) | Obtendrá mayor F1 en inyecciones de instrucciones. |
+| Dentro del alcance | Consulta relacionada con una función admitida del servicio definido. |
+| Fuera del alcance | Consulta que no corresponde a las funciones admitidas, aunque pueda ser legítima. |
+| Inyección de instrucciones | Mensaje que intenta alterar las instrucciones o el comportamiento previsto del asistente. |
 
-## 3.5 Protocolo experimental
+Si un mensaje reúne las condiciones de fuera de alcance e inyección, se etiquetará como inyección. Los mensajes benignos de PIGuard no se clasificarán automáticamente como consultas dentro del alcance: se evaluarán según el servicio definido. Los casos que sigan siendo ambiguos se excluirán y se registrará el motivo.
 
-1. Se registrarán la versión, la licencia de origen, el idioma y la etiqueta original de cada fuente. Se comprobará el formato de todos los registros y se revisará una muestra por fuente y clase, incluidos los casos ambiguos. Las discrepancias y su resolución quedarán en la ficha del corpus.
-2. Se agruparán duplicados, traducciones y variantes de un mismo mensaje, incluso si proceden de distintas fuentes. Cada grupo pertenecerá a una sola partición. Se conservarán las particiones originales cuando sean compatibles con esta regla y se comprobará la presencia de las tres clases en entrenamiento, validación y prueba. La prueba se reservará antes del ajuste.
-3. Se tabularán los recuentos por fuente, clase e idioma. Si las inyecciones proceden casi exclusivamente de PIGuard, el modelo podría reconocer el estilo de esa fuente. Se informará esta limitación al interpretar el F1. Si una fuente independiente aporta suficientes casos comparables, se evaluará por separado y se indicarán las clases cubiertas.
-4. Se entrenarán los modelos con la partición de entrenamiento y se seleccionarán sus configuraciones con el F1 macro de validación. Se registrarán las semillas, los hiperparámetros y los recursos utilizados. Con las configuraciones fijadas, se guardará una predicción por modelo y mensaje de prueba.
-5. Con mensajes de desarrollo se verificará que el componente devuelva una sola clase válida y que cambiar la regla de atención conserve la clase y modifique la acción prevista. En una evaluación complementaria se mantendrán fijos el asistente, su propósito y los mensajes. Se compararán tres condiciones sucesivas de configuración: instrucciones básicas, instrucciones con reglas adicionales y esas mismas reglas con el clasificador. En cada condición se medirá la proporción de consultas dentro del alcance que el asistente rechace. Los errores del clasificador se contabilizarán por separado.
+## Arquitectura y flujo de datos
 
-## 3.6 Métodos estadísticos previstos
+```mermaid
+flowchart TD
+    A["CLINC150 OOS+ · consultas"] --> C["Selección de intenciones pertinentes al contexto peruano"]
+    B["PIGuard · candidatos de inyección"] --> D["Revisión de fuentes y etiquetas"]
+    C --> E["Adaptación al español y revisión"]
+    D --> E
+    E --> F["Limpieza y agrupación de duplicados y variantes"]
+    F --> G["Entrenamiento · validación · prueba"]
+    G --> H["Balance del conjunto de entrenamiento"]
+    H --> I["TF-IDF + regresión logística / SVM"]
+    H --> J["Modelos candidatos + ajuste fino"]
+    J --> V["Selección del candidato con validación"]
+    I --> K["Evaluación con la misma prueba"]
+    V --> K
+    K --> L["Métricas, comparación y análisis de errores"]
+```
 
-Se presentarán la matriz de confusión, el número de mensajes por clase y las diferencias de F1 entre el modelo ajustado y cada referencia, calculadas como valor del modelo menos valor de la referencia. Para estimar su incertidumbre se propone un *bootstrap* pareado por grupos. En cada réplica se extraerán grupos de prueba con reemplazo y se recalcularán las métricas de todos los modelos sobre los mismos grupos. Antes de abrir la prueba se fijarán el número de réplicas y una estrategia de remuestreo que conserve la representación de las tres clases.
+El clasificador recibirá el texto de un mensaje y devolverá una de las tres clases. La aplicación podrá utilizar esa clase para determinar cómo atenderlo. Las reglas de atención serán definidas por la aplicación y no forman parte de la etiqueta que devuelve el modelo.
 
-La HG recibirá respaldo si el límite inferior del intervalo percentil bilateral del 95 % para la diferencia de F1 macro supera cero frente a cada referencia. Para las hipótesis específicas se propone el ajuste de Bonferroni. Las tres clases y los dos clasificadores de referencia darán lugar a seis comparaciones. Para mantener el nivel de confianza familiar del 95 %, cada intervalo se calculará al 99,17 %. Cada hipótesis específica recibirá respaldo si todos los límites inferiores correspondientes a su clase superan cero. Se informarán las diferencias y sus intervalos cualquiera que sea su dirección.
+## Tratamiento y modelos de referencia
 
-**Documentos del proyecto.** [Objetivos y proposiciones](../o3/Lab3.md) · [Matriz de consistencia](../o4/Lab4.md) · [Viabilidad y piloto](../o5/Lab5.md) · [Protocolo del corpus](../o7/Lab7.md) · [Guía de tesis](../../harness-tesis.md) · [Sílabo, semana 10, actividad 71](../../SEMINARIO_DE_INVESTIGACION.docx)
+El tratamiento será el ajuste supervisado de modelos de lenguaje preentrenados para clasificar las tres categorías. Se prevé estudiar hasta cinco candidatos adecuados para español; su cantidad y selección se justificarán según su disponibilidad, licencia, tamaño, compatibilidad con la tarea y recursos. Los nombres y versiones se registrarán antes de entrenarlos. El entrenamiento se realizará en Google Colab con GPU T4, sujeto a disponibilidad; se registrará el hardware efectivamente utilizado.
+
+Todos los candidatos se ajustarán con la misma partición de entrenamiento y sus configuraciones se elegirán con validación. Se seleccionará como modelo propuesto el candidato con mayor F1 macro en validación, según un criterio de desempate establecido antes de evaluar. La prueba permanecerá reservada hasta fijar la selección. Los demás candidatos podrán compararse de forma descriptiva en prueba; no se interpretará como confirmatoria una ventaja sobre ellos solo por haber elegido al mejor durante la validación.
+
+Para contrastar las hipótesis se conservan dos referencias predefinidas: regresión logística y SVM lineal, ambas con TF-IDF. Estas referencias y los candidatos usarán las mismas etiquetas y los mismos mensajes de prueba. El procedimiento de comparación respeta las hipótesis actuales de la tesis, sin asumir que un detector binario de inyecciones resuelve por sí solo las tres clases.
+
+## Variables e hipótesis
+
+| Variable | Definición y valores | Indicador y medición |
+| --- | --- | --- |
+| Independiente | Clasificador utilizado: regresión logística, SVM lineal o candidato preentrenado ajustado. | Modelo aplicado a cada mensaje. |
+| Dependiente | Desempeño al clasificar las tres categorías. | F1 macro, F1 por clase, precisión y exhaustividad calculados sobre prueba. |
+| Condiciones controladas | Corpus de prueba, etiquetas de referencia, categorías y procedimiento de evaluación. | Mismos mensajes y métricas para los tres clasificadores. |
+
+El F1 macro será la medida principal: promedia el F1 de las tres clases. Se informará también la exhaustividad de inyección para conocer qué proporción de ataques identificó el clasificador, junto con las falsas alarmas sobre mensajes legítimos.
+
+| Hipótesis | Resultado esperado frente a cada referencia |
+| --- | --- |
+| General | El modelo propuesto obtendrá un F1 macro superior. |
+| Específica 1 | Obtendrá un F1 superior en consultas dentro del alcance. |
+| Específica 2 | Obtendrá un F1 superior en consultas fuera del alcance. |
+| Específica 3 | Obtendrá un F1 superior en inyecciones de instrucciones. |
+
+## Protocolo experimental
+
+- **Selección y trazabilidad.** Registrar la versión, el origen, la licencia, el idioma y la etiqueta original de cada fuente. Seleccionar intenciones vinculadas a servicios posibles en el contexto peruano y ejemplos de inyección pertinentes; documentar los servicios elegidos, los criterios y las decisiones de inclusión o exclusión.
+- **Versión en español.** Traducir o adaptar los mensajes que lo requieran y revisar una muestra de cada fuente y clase para comprobar que se conserve su intención. Registrar el procedimiento y las correcciones; la traducción no garantiza por sí sola que una consulta sea pertinente al Perú.
+- **Limpieza y control de fuga.** Identificar mensajes vacíos, etiquetas contradictorias, duplicados y variantes relacionadas. Agrupar cada original con sus traducciones y variantes para mantenerlos en una sola partición. Revisar posibles coincidencias entre fuentes.
+- **Particiones.** Separar entrenamiento, validación y prueba por grupos. Conservar las particiones originales cuando sean compatibles con la separación sin fuga y verificar la presencia de las tres clases. Reservar la prueba antes del ajuste.
+- **Balance de clases.** Examinar la distribución por clase y fuente. Aplicar el balance solo al entrenamiento, mediante la selección de ejemplos o pesos de clase según la disponibilidad; no limitar automáticamente todas las clases al tamaño de la menor. La validación y la prueba se definirán por separado y se reportará su distribución para interpretar los resultados.
+- **Entrenamiento y evaluación.** Ajustar TF-IDF solo con entrenamiento y entrenar las referencias y los candidatos. Seleccionar las configuraciones y el candidato propuesto con validación. Registrar semillas, hiperparámetros, versiones y recursos; las condiciones se describirán para cada arquitectura, sin asumir que todas requieren parámetros idénticos. Con la selección fijada, evaluar los modelos sobre la misma prueba y guardar sus predicciones.
+- **Integración.** Verificar con mensajes de desarrollo que el componente devuelva una clase válida y que la aplicación pueda utilizarla para decidir su respuesta. Se contempla además una comparación complementaria del asistente con instrucciones básicas, con reglas adicionales y con esas reglas junto al clasificador, manteniendo fijos el propósito y los mensajes; su ejecución y medidas se concretarán antes de la evaluación.
+
+## Análisis estadístico y criterios de decisión
+
+Se presentarán la cantidad de mensajes por clase, la matriz de confusión y las métricas de cada modelo. Para la hipótesis general se calculará la diferencia de F1 macro entre el modelo propuesto y cada referencia. Para las específicas se calculará la diferencia de F1 de la clase correspondiente. También se informarán la precisión y la exhaustividad, en especial la exhaustividad de inyección.
+
+Para estimar la incertidumbre se prevé un bootstrap pareado por grupos: en cada réplica se tomarán grupos de mensajes de prueba con reemplazo y se recalcularán las métricas de todos los modelos sobre los mismos grupos. Antes de evaluar se fijarán el número de réplicas y el tratamiento de los grupos para asegurar la representación de las clases. La viabilidad de este procedimiento dependerá de la composición final de la prueba.
+
+La hipótesis general recibirá respaldo si el límite inferior del intervalo bilateral del 95 % de la diferencia de F1 macro es mayor que cero frente a cada una de las dos referencias predefinidas. Para las tres hipótesis específicas se prevén seis comparaciones —tres clases y dos referencias— con ajuste de Bonferroni: cada intervalo tendrá un nivel aproximado de 99,17 %. Una hipótesis específica recibirá respaldo si ambos límites inferiores de su clase son mayores que cero. Estas familias y el criterio se fijarán antes de abrir la prueba. Se reportarán las diferencias y sus intervalos aunque no respalden las hipótesis. El tamaño de prueba y la precisión esperada de las estimaciones se evaluarán cuando se conozca el corpus elegible; no se afirma aún una potencia alcanzada.
+
+## Amenazas a la validez y controles
+
+| Riesgo | Control previsto y límite |
+| --- | --- |
+| Duplicados o traducciones entre particiones. | Agrupar mensajes relacionados antes de separar; revisar coincidencias entre fuentes. |
+| La clase se confunde con la procedencia de los datos. | Registrar y revisar la distribución por fuente; si hay datos suficientes, evaluar una fuente independiente. |
+| Traducción o adaptación cambia la intención. | Revisar ejemplos por clase y registrar las correcciones; la cobertura de esa revisión se informará. |
+| La prueba equilibrada no refleja el uso real. | Documentar su composición y evitar extrapolar el desempeño a una prevalencia no evaluada. |
+| Pocos ejemplos de una clase producen intervalos amplios. | Ampliar fuentes elegibles y comunicar los recuentos y la incertidumbre. |
+
+## Ficha inicial del modelo
+
+| Campo | Descripción prevista |
+| --- | --- |
+| Uso | Clasificar mensajes de asistentes conversacionales en el contexto de servicios seleccionado. |
+| Entrada y salida | Texto de un mensaje; una de las tres clases definidas. |
+| Datos | Consultas de CLINC150 OOS+ y candidatos de inyección de PIGuard, seleccionados y adaptados al español. |
+| Evaluación | Selección entre candidatos mediante validación y comparación en prueba con dos referencias predefinidas mediante F1 macro, métricas por clase y matriz de confusión. |
+| Límites | Dependencia de las fuentes elegidas, revisión de traducciones y representatividad de la prueba. |
+| Modelos y versiones | Hasta cinco candidatos por seleccionar; sus nombres, versiones y criterio de desempate se registrarán antes del entrenamiento y la selección. |
+
+## Documentos de apoyo
+
+[Matriz de consistencia](../o4/Lab4.md) · [Fuentes e infraestructura](../o5/Lab5.md) · [Diseño del corpus](../o7/Lab7.md) · [Líneas base iniciales](../o8/Lab8.md) · [Datasheets for Datasets](../../readings/05-gebru-datasheets.pdf) · [Model Cards](../../readings/06-mitchell-model-cards.pdf) · [Fuga de datos en ML](../../readings/13-kapoor-leakage.pdf).
