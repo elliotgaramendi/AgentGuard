@@ -54,3 +54,13 @@ Las fuentes se conservarán en su idioma original. La prueba cuantitativa princi
 El capítulo I plantea una hipótesis global con F1 macro y dos específicas, centradas en la detección de inyecciones y las falsas alarmas. Son hipótesis que podrían no cumplirse. Las decisiones sobre corpus, balance, modelos concretos y protocolo estadístico se documentarán antes de evaluar la prueba. Se proyectan dos referencias con TF-IDF y tres candidatos preentrenados, con selección en validación y comparación en prueba. El trabajo pesado se realizará en Colab.
 
 El [plan](PLAN.md) contiene pendientes. El [superprompt](docs/thesis/model-prompt.md) reúne el contexto para el siguiente chat. La revisión integral sigue abierta, en particular la figura del flujo de datos y las citas y tablas modificadas.
+
+## 16 de diciembre de 2026 · Reinicio del desarrollo del modelo
+
+Se eligió editar notebooks .ipynb en VS Code y versionarlos con Git. La ejecución de celdas, el procesamiento y el entrenamiento se harán en Google Colab Pro. La laptop se usa para edición y control de versiones. La rama local es main. No hay remoto configurado al iniciar esta etapa. Se decidirá el respaldo privado en la etapa 04. Drive es una opción para persistir datos y modelos, pendiente de una prueba entre sesiones.
+
+El intento anterior se descartó. Se quitaron sus archivos locales y se envió su cuaderno de Drive a la papelera. Los laboratorios y documentos originales permanecen intactos. El descarte de archivos no elimina la exposición previa a ejemplos. Antes de elegir la prueba se deben considerar los pilotos y las vistas previas de desarrollo, incluida la primera fila de cada origen de PIGuard.
+
+Se instalaron Google Colab 0.9.7 y Jupyter 2025.9.1 en VS Code. La prueba contiene una sola celda visible. Para reproducirla, abrir notebooks/00_hello_world.ipynb, elegir Select Kernel → Colab → Auto Connect y comprobar que el servidor es de Google antes de ejecutar. La salida esperada es «Hola mundo». La ejecución anterior en el navegador no acredita esta conexión.
+
+De [frontend.md](docs/architecture/frontend.md) tomamos como guía organizar por responsabilidad, validar entradas externas y añadir abstracciones cuando sean necesarias. En esta fase todo el código de la prueba debe ser legible en la celda. Sin módulos empaquetados, estado oculto ni instalaciones dentro del notebook. La estructura para el corpus y el skill final se definirán después de validar el flujo con el tesista.

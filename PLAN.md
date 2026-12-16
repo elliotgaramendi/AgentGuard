@@ -10,6 +10,29 @@
 
 ## Modelo
 
+### Ruta de trabajo
+
+Avanzar una etapa por vez. Explicar el objetivo y el cambio antes de ejecutarlo, mostrar la evidencia y registrar la decisión en [memory.md](memory.md). Revisar juntos el resultado antes de continuar. La lista de investigación posterior queda en espera.
+
+| Etapa | Estado | Evidencia para cerrar |
+|---|---|---|
+| 00 · Entorno | Elegido | VS Code para editar, Git local para versionar y Colab Pro para ejecutar |
+| 01 · Conexión | En curso | VS Code muestra un kernel remoto de Colab seleccionado |
+| 02 · Prueba mínima | Pendiente | La única celda de [00_hello_world.ipynb](notebooks/00_hello_world.ipynb) imprime `Hola mundo` en ese kernel |
+| 03 · Recursos | Pendiente | Registrar en Google las versiones, la RAM y el acelerador disponibles |
+| 04 · Persistencia | Pendiente | Probar que un archivo inocuo se recupera desde otra sesión y acordar el respaldo privado del código |
+| 05 · Arquitectura | Pendiente | Acordar responsabilidades, nombres, entradas, salidas y controles de los notebooks |
+| 06 · CLINC150 | Pendiente | Revisar por separado estructura, catálogo y procedencia |
+| 07 · PIGuard | Pendiente | Revisar por separado estructura, fuentes internas y condiciones de uso |
+| 08 · Integración | Pendiente | Aprobar reglas de mapeo, ambigüedad, exposición previa y agrupación |
+| 09 · Corpus | Pendiente | Verificar etiquetas humanas, conteos y separación de grupos |
+| 10 · Diseño experimental | Pendiente | Fijar comparaciones, selección y protocolo de prueba |
+| 11 · Entrenamiento y evaluación | Pendiente | Reproducir el experimento en Google y documentar sus límites |
+| 12 · API | Pendiente | Verificar contrato y paridad de predicciones en privado |
+| 13 · Skill | Pendiente | Extraer las prácticas verificadas y ensayarlas desde una sesión limpia |
+
+### Pendientes de investigación
+
 - [ ] Inventariar CLINC150 OOS+ y PIGuard en Colab y verificar licencias, idiomas, etiquetas y fuentes.
 - [ ] Acordar el alcance del catálogo, resolver etiquetas ambiguas y preparar el corpus con trazabilidad.
 - [ ] Definir particiones por grupos y evitar fugas entre entrenamiento, validación y prueba.
