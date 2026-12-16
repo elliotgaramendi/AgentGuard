@@ -68,3 +68,9 @@ De [frontend.md](docs/architecture/frontend.md) tomamos como guía organizar por
 ### Resultado de las etapas 00 a 02
 
 Se comprobó el notebook del commit local `f0b0d07` en el perfil AI de VS Code. La extensión confirmó la suscripción Colab Pro. En Select Kernel → Colab → Auto Connect se eligió Python 3 (ipykernel) del servidor Colab CPU. El selector indicó `/usr/bin/python3 (Colab)`. La salida observada debajo de la única celda fue `Hola mundo`. Se conserva el notebook versionado sin salidas. Esta prueba no requirió montar Drive ni solicitar GPU. Queda por revisar juntos la etapa 03 antes de añadir otra celda.
+
+### Resultado de la etapa 03
+
+El 16 de diciembre de 2026 se ejecutó `notebooks/01_runtime.ipynb` en el kernel `/usr/bin/python3 (Colab)` desde VS Code. Se observaron Python 3.13.18, 2 hilos de CPU, 12,67 GiB de RAM total y 11,50 GiB disponibles. No había GPU NVIDIA disponible en esa sesión. Los recursos disponibles pueden cambiar entre sesiones. Se usará CPU para pruebas básicas y se solicitará una T4 cuando una tarea lo justifique.
+
+La skill `semantic-commits` recoge la preferencia por commits graduales, semánticos y en inglés. El código nuevo se escribe en inglés. La persistencia y el respaldo privado se revisarán en la etapa 04.
