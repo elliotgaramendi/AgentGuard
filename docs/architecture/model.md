@@ -5,12 +5,12 @@ Estado: propuesta para revisar. Las rutas futuras se crearán cuando se necesite
 ## Flujo
 
 ```text
-VS Code + Git → código versionado → Colab → resultados en Drive
+VS Code + Git → código versionado → ejecución local ligera o Colab
                                       ↓
-                                modelo evaluado → API privada
+                           resultados pesados en Drive → API privada
 ```
 
-VS Code permite editar y revisar. Git conserva la historia del código. Colab ejecuta el trabajo en recursos de Google. Drive conserva datos y artefactos entre sesiones. El respaldo privado del repositorio aún está pendiente.
+VS Code permite editar y revisar. Git conserva la historia del código. Las verificaciones ligeras se realizan localmente. Colab ejecuta el procesamiento intensivo en recursos de Google. Drive conserva datos y artefactos de trabajos pesados cuando sea necesario. El respaldo privado del repositorio aún está pendiente.
 
 ## Responsabilidades previstas
 

@@ -22,7 +22,7 @@ Avanzar una etapa por vez. Explicar el objetivo y el cambio antes de ejecutarlo,
 | 03 · Recursos | Completada | Registrar en Google las versiones, la RAM y el acelerador disponibles |
 | 04 · Persistencia | En curso | Escritura y lectura en la misma sesión observadas y archivo comprobado por el tesista en Drive. Falta lectura desde una sesión independiente y respaldo privado del código |
 | 05 · Arquitectura | En curso | Revisar la [propuesta inicial](docs/architecture/model.md) y acordar responsabilidades, entradas, salidas y controles |
-| 06 · CLINC150 | Pendiente | Revisar por separado estructura, catálogo y procedencia |
+| 06 · CLINC150 | En curso | Revisar [inventario inicial](docs/architecture/clinc150.md), validar los 30 identificadores y examinar los demás dominios antes de asignar etiquetas |
 | 07 · PIGuard | Pendiente | Revisar por separado estructura, fuentes internas y condiciones de uso |
 | 08 · Integración | Pendiente | Aprobar reglas de mapeo, ambigüedad, exposición previa y agrupación |
 | 09 · Corpus | Pendiente | Verificar etiquetas humanas, conteos y separación de grupos |
@@ -35,7 +35,7 @@ Avanzar una etapa por vez. Explicar el objetivo y el cambio antes de ejecutarlo,
 
 El proyecto se llama **AgentGuard**. Para la prueba de persistencia se usa `MyDrive/develop/agent-guard/checks/`.
 
-- [ ] Inventariar CLINC150 OOS+ y PIGuard en Colab y verificar licencias, idiomas, etiquetas y fuentes.
+- [ ] Completar el inventario de CLINC150 OOS+ y PIGuard, y verificar licencias, idiomas, etiquetas y fuentes.
 - [ ] Acordar el alcance del catálogo, resolver etiquetas ambiguas y preparar el corpus con trazabilidad.
 - [ ] Definir particiones por grupos y evitar fugas entre entrenamiento, validación y prueba.
 - [ ] Examinar el balance real y comparar alternativas en desarrollo.
