@@ -78,3 +78,5 @@ La skill `semantic-commits` recoge la preferencia por commits graduales, semánt
 ### Etapa 04 en curso
 
 Se preparó `notebooks/02_persistence.ipynb` para montar Drive, escribir un archivo de prueba y leerlo desde otra sesión. La recuperación independiente aún no se ha comprobado. El destino del respaldo privado del repositorio está pendiente de elección. Los comentarios del código explican las operaciones en español.
+
+La primera ejecución en Colab CPU montó Drive y escribió `MyDrive/thesis-persistence-test/hello.txt`. La lectura en una sesión independiente sigue pendiente. La interfaz de VS Code mostró aproximadamente 0,08 unidades por hora para esa sesión de CPU estándar, una observación puntual que puede variar.
