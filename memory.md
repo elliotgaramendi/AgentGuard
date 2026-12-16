@@ -64,3 +64,7 @@ El intento anterior se descartó. Se quitaron sus archivos locales y se envió s
 Se instalaron Google Colab 0.9.7 y Jupyter 2025.9.1 en VS Code. La prueba contiene una sola celda visible. Para reproducirla, abrir notebooks/00_hello_world.ipynb, elegir Select Kernel → Colab → Auto Connect y comprobar que el servidor es de Google antes de ejecutar. La salida esperada es «Hola mundo». La ejecución anterior en el navegador no acredita esta conexión.
 
 De [frontend.md](docs/architecture/frontend.md) tomamos como guía organizar por responsabilidad, validar entradas externas y añadir abstracciones cuando sean necesarias. En esta fase todo el código de la prueba debe ser legible en la celda. Sin módulos empaquetados, estado oculto ni instalaciones dentro del notebook. La estructura para el corpus y el skill final se definirán después de validar el flujo con el tesista.
+
+### Resultado de las etapas 00 a 02
+
+Se comprobó el notebook del commit local `f0b0d07` en el perfil AI de VS Code. La extensión confirmó la suscripción Colab Pro. En Select Kernel → Colab → Auto Connect se eligió Python 3 (ipykernel) del servidor Colab CPU. El selector indicó `/usr/bin/python3 (Colab)`. La salida observada debajo de la única celda fue `Hola mundo`. Se conserva el notebook versionado sin salidas. Esta prueba no requirió montar Drive ni solicitar GPU. Queda por revisar juntos la etapa 03 antes de añadir otra celda.
