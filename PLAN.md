@@ -18,10 +18,10 @@ Avanzar una etapa por vez. Explicar el objetivo y el cambio antes de ejecutarlo,
 |---|---|---|
 | 00 · Entorno | Completada | VS Code para editar, Git local para versionar y Colab Pro para ejecutar |
 | 01 · Conexión | Completada | VS Code muestra un kernel remoto de Colab seleccionado |
-| 02 · Prueba mínima | Completada | La única celda de [00_hello_world.ipynb](notebooks/00_hello_world.ipynb) imprime `Hola mundo` en ese kernel |
+| 02 · Prueba mínima | Completada | El notebook [00_hello_world.ipynb](notebooks/00_hello_world.ipynb) ejecutó su celda en Colab. La salida original fue `Hola mundo`, después se cambió a `Hello world` |
 | 03 · Recursos | Completada | Registrar en Google las versiones, la RAM y el acelerador disponibles |
-| 04 · Persistencia | En curso | Probar que un archivo inocuo se recupera desde otra sesión y acordar el respaldo privado del código |
-| 05 · Arquitectura | Pendiente | Acordar responsabilidades, nombres, entradas, salidas y controles de los notebooks |
+| 04 · Persistencia | Aplazada | Al necesitar Drive, definir nombre y ubicación, comprobar lectura entre sesiones y acordar respaldo privado del código |
+| 05 · Arquitectura | En curso | Acordar responsabilidades, nombres, entradas, salidas y controles de los notebooks |
 | 06 · CLINC150 | Pendiente | Revisar por separado estructura, catálogo y procedencia |
 | 07 · PIGuard | Pendiente | Revisar por separado estructura, fuentes internas y condiciones de uso |
 | 08 · Integración | Pendiente | Aprobar reglas de mapeo, ambigüedad, exposición previa y agrupación |

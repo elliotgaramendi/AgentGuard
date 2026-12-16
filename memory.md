@@ -77,6 +77,16 @@ La skill `semantic-commits` recoge la preferencia por commits graduales, semánt
 
 ### Etapa 04 en curso
 
-Se preparó `notebooks/02_persistence.ipynb` para montar Drive, escribir un archivo de prueba y leerlo desde otra sesión. La recuperación independiente aún no se ha comprobado. El destino del respaldo privado del repositorio está pendiente de elección. Los comentarios del código explican las operaciones en español.
+Se preparó `notebooks/02_persistence.ipynb` para montar Drive, escribir un archivo de prueba y leerlo desde otra sesión. La recuperación independiente aún no se ha comprobado. El destino del respaldo privado del repositorio está pendiente de elección.
 
 La primera ejecución en Colab CPU montó Drive y escribió un archivo de prueba. Después se organizó en `MyDrive/thesis-model/checks/hello.txt`. La lectura en una sesión independiente sigue pendiente. La interfaz de VS Code mostró aproximadamente 0,08 unidades por hora para esa sesión de CPU estándar, una observación puntual que puede variar.
+
+### Acuerdos para continuar
+
+El tesista solicita código, comentarios, títulos y descripciones de programación en inglés. El plan y la memoria se actualizan en cada etapa. La skill global `project-continuity` conserva esta práctica en proyectos futuros, respetando sus convenciones e instrucciones.
+
+La integración de Drive queda aplazada hasta necesitar datos o artefactos persistentes. El tesista organiza una carpeta `dev` y moverá los archivos. El nombre del proyecto, la ruta definitiva y el respaldo remoto del código están por decidir. Las rutas del notebook 02 corresponden a la prueba anterior y deben revisarse antes de usarlo otra vez.
+
+El notebook 00 tiene ahora propósito y comentario en inglés. Su nuevo mensaje `Hello world` no se ha ejecutado todavía. El notebook 01 pasó a consultar el dispositivo de PyTorch con `torch.cuda.is_available()` y `torch.device`. La versión revisada aún no se ha ejecutado en Colab. El resultado anterior de la etapa 03 corresponde a la versión previa con `nvidia-smi`.
+
+La etapa 05 comienza con el acuerdo de mantener notebooks legibles, archivos de código versionados con Git, y datos o pesos persistentes fuera de Git cuando se necesiten. Las responsabilidades, contratos y estructura detallada se decidirán antes de procesar los datasets. El skill de desarrollo de modelos se elaborará al validar esas prácticas.
