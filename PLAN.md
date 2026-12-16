@@ -20,7 +20,7 @@ Avanzar una etapa por vez. Explicar el objetivo y el cambio antes de ejecutarlo,
 | 01 · Conexión | Completada | VS Code muestra un kernel remoto de Colab seleccionado |
 | 02 · Prueba mínima | Completada | El notebook [00_hello_world.ipynb](notebooks/00_hello_world.ipynb) ejecutó su celda en Colab. La salida original fue `Hola mundo`, después se cambió a `Hello world` |
 | 03 · Recursos | Completada | Registrar en Google las versiones, la RAM y el acelerador disponibles |
-| 04 · Persistencia | Aplazada | Al necesitar Drive, definir nombre y ubicación, comprobar lectura entre sesiones y acordar respaldo privado del código |
+| 04 · Persistencia | En curso | Ejecutar el notebook 02 en Colab y comprobar lectura entre sesiones. Acordar respaldo privado del código |
 | 05 · Arquitectura | En curso | Acordar responsabilidades, nombres, entradas, salidas y controles de los notebooks |
 | 06 · CLINC150 | Pendiente | Revisar por separado estructura, catálogo y procedencia |
 | 07 · PIGuard | Pendiente | Revisar por separado estructura, fuentes internas y condiciones de uso |
@@ -32,6 +32,8 @@ Avanzar una etapa por vez. Explicar el objetivo y el cambio antes de ejecutarlo,
 | 13 · Skill | Pendiente | Extraer las prácticas verificadas y ensayarlas desde una sesión limpia |
 
 ### Pendientes de investigación
+
+El proyecto se llama **AgentGuard**. Para la prueba de persistencia se usa `MyDrive/develop/agent-guard/checks/`.
 
 - [ ] Inventariar CLINC150 OOS+ y PIGuard en Colab y verificar licencias, idiomas, etiquetas y fuentes.
 - [ ] Acordar el alcance del catálogo, resolver etiquetas ambiguas y preparar el corpus con trazabilidad.

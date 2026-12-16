@@ -90,3 +90,7 @@ La integración de Drive queda aplazada hasta necesitar datos o artefactos persi
 El notebook 00 tiene ahora propósito y comentario en inglés. Su nuevo mensaje `Hello world` no se ha ejecutado todavía. El notebook 01 pasó a consultar el dispositivo de PyTorch con `torch.cuda.is_available()` y `torch.device`. La versión revisada aún no se ha ejecutado en Colab. El resultado anterior de la etapa 03 corresponde a la versión previa con `nvidia-smi`.
 
 La etapa 05 comienza con el acuerdo de mantener notebooks legibles, archivos de código versionados con Git, y datos o pesos persistentes fuera de Git cuando se necesiten. Las responsabilidades, contratos y estructura detallada se decidirán antes de procesar los datasets. El skill de desarrollo de modelos se elaborará al validar esas prácticas.
+
+### AgentGuard y persistencia
+
+El tesista eligió **AgentGuard** como nombre del proyecto. En Drive se observó la carpeta `MyDrive/develop`, vacía al revisarla. El notebook 02 usa `MyDrive/develop/agent-guard/checks/hello.txt` para escribir y leer la prueba. Se corrigió una discrepancia entre ambas rutas. En Colab, la ejecución escribió el archivo y leyó `Hello from Colab!` en la misma sesión. Al intentar reiniciar el kernel, Jupyter informó `404 Not Found`; la lectura desde una sesión independiente sigue pendiente. La disponibilidad comercial del nombre no se ha verificado.
