@@ -42,7 +42,7 @@ Separar población accesible, corpus elegible y muestra de prueba. Proponer una 
 
 > (Validar todos los datasets y calcularlos para la población)
 
-Contar cada origen y partición, justificar exclusiones y reconciliar totales. El [inventario inicial](model-prompt.md) aún no representa la muestra final.
+Contar cada origen y partición, justificar exclusiones y reconciliar totales. El inventario inicial aún no representa la muestra final.
 
 ### 3.9.1 · Idioma
 

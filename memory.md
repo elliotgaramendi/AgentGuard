@@ -53,7 +53,7 @@ Las fuentes se conservarán en su idioma original. La prueba cuantitativa princi
 
 El capítulo I plantea una hipótesis global con F1 macro y dos específicas, centradas en la detección de inyecciones y las falsas alarmas. Son hipótesis que podrían no cumplirse. Las decisiones sobre corpus, balance, modelos concretos y protocolo estadístico se documentarán antes de evaluar la prueba. Se proyectan dos referencias con TF-IDF y tres candidatos preentrenados, con selección en validación y comparación en prueba. El trabajo pesado se realizará en Colab.
 
-El [plan](PLAN.md) contiene pendientes. El [superprompt](docs/thesis/model-prompt.md) reúne el contexto para el siguiente chat. La revisión integral sigue abierta, en particular la figura del flujo de datos y las citas y tablas modificadas.
+El [plan](PLAN.md) contiene pendientes. La revisión integral sigue abierta, en particular la figura del flujo de datos y las citas y tablas modificadas.
 
 ## 16 de diciembre de 2026 · Reinicio del desarrollo del modelo
 
@@ -74,3 +74,7 @@ Se comprobó el notebook del commit local `f0b0d07` en el perfil AI de VS Code. 
 El 16 de diciembre de 2026 se ejecutó `notebooks/01_runtime.ipynb` en el kernel `/usr/bin/python3 (Colab)` desde VS Code. Se observaron Python 3.13.18, 2 hilos de CPU, 12,67 GiB de RAM total y 11,50 GiB disponibles. No había GPU NVIDIA disponible en esa sesión. Los recursos disponibles pueden cambiar entre sesiones. Se usará CPU para pruebas básicas y se solicitará una T4 cuando una tarea lo justifique.
 
 La skill `semantic-commits` recoge la preferencia por commits graduales, semánticos y en inglés. El código nuevo se escribe en inglés. La persistencia y el respaldo privado se revisarán en la etapa 04.
+
+### Etapa 04 en curso
+
+Se preparó `notebooks/02_persistence.ipynb` para montar Drive, escribir un archivo de prueba y leerlo desde otra sesión. La recuperación independiente aún no se ha comprobado. El destino del respaldo privado del repositorio está pendiente de elección. Los comentarios del código explican las operaciones en español.

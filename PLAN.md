@@ -20,7 +20,7 @@ Avanzar una etapa por vez. Explicar el objetivo y el cambio antes de ejecutarlo,
 | 01 · Conexión | Completada | VS Code muestra un kernel remoto de Colab seleccionado |
 | 02 · Prueba mínima | Completada | La única celda de [00_hello_world.ipynb](notebooks/00_hello_world.ipynb) imprime `Hola mundo` en ese kernel |
 | 03 · Recursos | Completada | Registrar en Google las versiones, la RAM y el acelerador disponibles |
-| 04 · Persistencia | Pendiente | Probar que un archivo inocuo se recupera desde otra sesión y acordar el respaldo privado del código |
+| 04 · Persistencia | En curso | Probar que un archivo inocuo se recupera desde otra sesión y acordar el respaldo privado del código |
 | 05 · Arquitectura | Pendiente | Acordar responsabilidades, nombres, entradas, salidas y controles de los notebooks |
 | 06 · CLINC150 | Pendiente | Revisar por separado estructura, catálogo y procedencia |
 | 07 · PIGuard | Pendiente | Revisar por separado estructura, fuentes internas y condiciones de uso |
@@ -48,4 +48,4 @@ Avanzar una etapa por vez. Explicar el objetivo y el cambio antes de ejecutarlo,
 - [ ] Completar la revisión de fuentes y preparar la exposición.
 - [ ] Preparar el artículo cuando se conozca su formato y el resumen de lecturas según la consigna.
 
-El contexto está en [memory.md](memory.md). Para el desarrollo usar [model-prompt.md](docs/thesis/model-prompt.md).
+El contexto y los acuerdos están en [memory.md](memory.md).
