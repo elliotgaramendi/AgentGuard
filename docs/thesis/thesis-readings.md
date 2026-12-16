@@ -1,8 +1,10 @@
 # Resúmenes de las fuentes de la tesis
 
-¿Cómo reconoce un asistente que una consulta queda fuera de sus funciones o que alguien intenta cambiar sus instrucciones? Estas diez lecturas recorren el problema desde la selección de los mensajes hasta la comparación de los modelos. El número de cada lectura corresponde a su ID en la [hoja de lecturas](https://docs.google.com/spreadsheets/d/1_qWpntJKKoDviyUSduBXq6EH1MNmZJazbaf0afcFDwY/edit#gid=1844115768).
+¿Cómo reconoce un asistente que una consulta queda fuera de sus funciones o que alguien intenta cambiar sus instrucciones? Estas diez lecturas recorren el problema desde la selección de los mensajes hasta la comparación de los modelos. El número de cada lectura corresponde a su ID en la [hoja de lecturas](https://docs.google.com/spreadsheets/d/1_qWpntJKKoDviyUSduBXq6EH1MNmZJazbaf0afcFDwY/edit#gid=1844115768). Los títulos reproducen los de las obras originales. La clave de lectura y la brecha son interpretaciones para la tesis. El ID se mantiene aunque cambie el orden de estudio.
 
-## Lectura 1 · Cuando ninguna intención del catálogo encaja
+## Lectura 1 · An Evaluation Dataset for Intent Classification and Out-of-Scope Prediction
+
+**Clave de lectura** · Cuando ninguna intención del catálogo encaja
 
 Larson et al. (2019). [An Evaluation Dataset for Intent Classification and Out-of-Scope Prediction](https://aclanthology.org/D19-1131/). *EMNLP-IJCNLP, 1311–1316.*
 
@@ -49,9 +51,15 @@ flowchart TD
 
 Incluso después de ampliar el entrenamiento, la SVM dejó sin reconocer más de siete de cada diez consultas externas. Para evaluar los límites del servicio hay que incluir pedidos que ninguna de sus funciones pueda resolver.
 
+### Brecha de mejora
+
+Distinguir consultas ajenas que se parecen a las funciones disponibles.
+
 <div style="break-before: page"></div>
 
-## Lectura 2 · PIGuard y el costo de las falsas alarmas
+## Lectura 2 · PIGuard: Prompt Injection Guardrail via Mitigating Overdefense for Free
+
+**Clave de lectura** · PIGuard y el costo de las falsas alarmas
 
 Li et al. (2025). [PIGuard: Prompt Injection Guardrail via Mitigating Overdefense for Free](https://aclanthology.org/2025.acl-long.1468/). *ACL, 30420–30437.*
 
@@ -98,9 +106,15 @@ flowchart TD
 
 Un detector que identifica ataques puede seguir siendo poco útil si rechaza preguntas legítimas. El estudio muestra cómo hacer visible ese costo mediante una prueba específica.
 
+### Brecha de mejora
+
+Medir a la vez las inyecciones omitidas y las consultas legítimas bloqueadas.
+
 <div style="break-before: page"></div>
 
-## Lectura 3 · Solicitudes ajenas que se parecen a las admitidas
+## Lectura 3 · Are Pre-trained Transformers Robust in Intent Classification? A Missing Ingredient in Evaluation of Out-of-Scope Intent Detection
+
+**Clave de lectura** · Solicitudes ajenas que se parecen a las admitidas
 
 Zhang et al. (2022). [Are Pre-trained Transformers Robust in Intent Classification? A Missing Ingredient in Evaluation of Out-of-Scope Intent Detection](https://aclanthology.org/2022.nlp4convai-1.2/). *NLP4ConvAI, 12–20.*
 
@@ -147,58 +161,69 @@ flowchart TD
 
 Una prueba con preguntas sobre temas completamente distintos puede sobrestimar la capacidad de reconocer los límites reales del asistente.
 
+### Brecha de mejora
+
+Separar las consultas externas cercanas al catálogo de las que cambian de tema.
+
 <div style="break-before: page"></div>
 
-## Lectura 4 · CAPTURE y las instrucciones que parecen parte de la tarea
+## Lectura 9 · Generating Hard-Negative Out-of-Scope Data with ChatGPT for Intent Classification
 
-Kholkar y Ahuja (2025). [CAPTURE: Context-Aware Prompt Injection Testing and Robustness Enhancement](https://aclanthology.org/2025.llmsec-1.13/). *LLMSEC, 176–188.*
+**Clave de lectura** · Ejemplos difíciles para detectar pedidos fuera del alcance
 
-*Lectura clave. PDF pp. 3–5. Tablas 2 y 3 y limitaciones.*
+Li, Larson y Leach (2024). [Generating Hard-Negative Out-of-Scope Data with ChatGPT for Intent Classification](https://aclanthology.org/2024.lrec-main.674/). *LREC-COLING, 7634–7646.*
+
+*Lectura clave. PDF p. 4, §3. Después §5.3 sobre entrenamiento.*
 
 ### Contexto
 
-Una instrucción que aparta al asistente de su propósito puede utilizar el vocabulario habitual de la aplicación. A la vez, una petición legítima puede parecer extraña fuera de contexto.
+Una consulta sobre el clima es fácil de distinguir de un pedido financiero. La prueba se vuelve más exigente cuando una solicitud externa utiliza casi las mismas palabras que una admitida.
 
 ### Objetivo
 
-Kholkar y Ahuja quisieron medir qué errores aparecen cuando los ejemplos se preparan para tareas concretas.
+Los autores estudiaron si podían generar consultas externas plausibles y utilizarlas para mejorar la detección.
 
 ### Método
 
-Generaron casos legítimos y manipulaciones vinculados a distintas aplicaciones. Compararon omisiones y falsas alarmas de varios detectores y entrenaron CAPTUREGUARD con ejemplos contextualizados.
+Eligieron pares de palabras frecuentes en una intención y pidieron a ChatGPT que redactara preguntas que las incluyeran con otro propósito. Luego comprobaron si cada pregunta quedaba fuera de todas las intenciones del catálogo. Evaluaron tres clasificadores en cinco conjuntos de datos.
 
 ### Aporte
 
-CAPTURE separa **las dos direcciones del error**. Un falso negativo deja pasar una manipulación y un falso positivo impide atender un pedido válido.
+Un **negativo difícil** comparte rasgos con una clase admitida aunque quede fuera de ella. Los autores lo usaron para diagnosticar errores y estudiar el entrenamiento.
 
 ### Resultados
 
-En el asistente de cine, CAPTUREGUARD registró un 0 % de omisiones y un 2,05 % de falsas alarmas. En esa misma prueba, Promptguard tampoco omitió ataques, pero marcó como ataques el 100 % de las solicitudes legítimas.
+Los tres clasificadores se equivocaron con más frecuencia ante estas preguntas y en ocasiones lo hicieron con mucha confianza. Incorporar ejemplos difíciles al entrenamiento mejoró su detección. La mejora en las consultas externas más generales varió según el conjunto.
 
 ### Diagrama
 
-**Figura 4. Falsas alarmas en el asistente de cine con un 0 % de omisiones**
+**Figura 4. Cómo identificar una consulta externa difícil**
 
 ```mermaid
 flowchart TD
-    A["Consultas legítimas de cine"]
-    A --> B["CAPTUREGUARD"] --> C["2,05 % rechazadas"]
-    A --> D["Promptguard"] --> E["100 % rechazadas"]
+    A["Vocabulario de una intención"]
+    A --> B["Pregunta con otra finalidad"] --> C["Revisión del catálogo completo"] --> D["Ejemplo externo si no encaja"]
     classDef focus fill:#e8f4ff,stroke:#3274ac,color:#123555
     classDef origin fill:#fff3df,stroke:#b67825,color:#704308
     class A origin
-    class C,E focus
+    class D focus
 ```
 
-*Elaboración propia a partir de Kholkar y Ahuja (2025), tabla 2.*
+*Elaboración propia a partir de Li, Larson y Leach (2024), sección 3.*
 
 ### Conclusiones
 
-La utilidad del detector depende de las tareas representadas en la prueba. Los resultados requieren una nueva comprobación al cambiar de aplicación.
+Elegir ejemplos que se parezcan a los pedidos habituales permite observar errores que pasarían inadvertidos en una prueba de temas muy distintos.
+
+### Brecha de mejora
+
+Contrastar casos generados con consultas originales revisadas por personas.
 
 <div style="break-before: page"></div>
 
-## Lectura 5 · Cómo comparar estudios de inyección de instrucciones
+## Lectura 5 · Formalizing and Benchmarking Prompt Injection Attacks and Defenses
+
+**Clave de lectura** · Cómo comparar estudios de inyección de instrucciones
 
 Liu et al. (2024). [Formalizing and Benchmarking Prompt Injection Attacks and Defenses](https://www.usenix.org/conference/usenixsecurity24/presentation/liu-yupei). *USENIX Security, 1831–1847.*
 
@@ -245,154 +270,70 @@ flowchart TD
 
 Para interpretar una tasa de éxito hay que conocer qué se pidió al sistema y cómo se juzgó su respuesta. Detectar un mensaje y comprobar el comportamiento posterior de la aplicación requieren mediciones distintas.
 
+### Brecha de mejora
+
+Distinguir el acierto del clasificador del efecto de la defensa en la aplicación.
+
 <div style="break-before: page"></div>
 
-## Lectura 6 · Clasificación de reclamos del sector público peruano
+## Lectura 4 · CAPTURE: Context-Aware Prompt Injection Testing and Robustness Enhancement
 
-Diaz Tunjar (2025). [Clasificación de reclamos virtuales en el sector público: un análisis comparativo de algoritmos de aprendizaje automático usando procesamiento de lenguaje natural](https://hdl.handle.net/20.500.12672/28151). *Tesis de maestría, Universidad Nacional Mayor de San Marcos.*
+**Clave de lectura** · CAPTURE y las instrucciones que parecen parte de la tarea
 
-*Lectura clave. P. 33 de la tesis. Luego, resultados de TF-IDF y tabla por clase «reclamo».*
+Kholkar y Ahuja (2025). [CAPTURE: Context-Aware Prompt Injection Testing and Robustness Enhancement](https://aclanthology.org/2025.llmsec-1.13/). *LLMSEC, 176–188.*
+
+*Lectura clave. PDF pp. 3–5. Tablas 2 y 3 y limitaciones.*
 
 ### Contexto
 
-En el libro de reclamaciones virtual, una categoría aparecía escrita de distintas formas. Antes de entrenar un clasificador había que decidir cuáles de esas diferencias cambiaban el tipo de solicitud.
+Una instrucción que aparta al asistente de su propósito puede utilizar el vocabulario habitual de la aplicación. A la vez, una petición legítima puede parecer extraña fuera de contexto.
 
 ### Objetivo
 
-Diaz Tunjar evaluó qué técnicas permitían reconocer el tipo de registro a partir de su descripción.
+Kholkar y Ahuja quisieron medir qué errores aparecen cuando los ejemplos se preparan para tareas concretas.
 
 ### Método
 
-Normalizó 694 etiquetas y reunió 261 627 textos en seis clases. Comparó una representación basada en la importancia de las palabras (TF-IDF) con vectores que representan oraciones. Reservó el 20 % para evaluar y aplicó SMOTE, una técnica que genera ejemplos de clases poco frecuentes, solo al 80 % destinado al entrenamiento.
+Generaron casos legítimos y manipulaciones vinculados a distintas aplicaciones. Compararon omisiones y falsas alarmas de varios detectores y entrenaron CAPTUREGUARD con ejemplos contextualizados.
 
 ### Aporte
 
-Al comparar Naive Bayes, Random Forest, regresión logística, LinearSVC y Claude sin ajuste específico, la autora mostró **qué diferencias quedaban ocultas al observar únicamente el resultado general**.
+CAPTURE separa **las dos direcciones del error**. Un falso negativo deja pasar una manipulación y un falso positivo impide atender un pedido válido.
 
 ### Resultados
 
-En «reclamo», la regresión logística con TF-IDF obtuvo 92,88 % de precisión, 80,74 % de exhaustividad y un F1 de 0,8639. Acertó en la mayoría de sus alertas, aunque omitió casi uno de cada cinco reclamos reales.
+En el asistente de cine, CAPTUREGUARD registró un 0 % de omisiones y un 2,05 % de falsas alarmas. En esa misma prueba, Promptguard tampoco omitió ataques, pero marcó como ataques el 100 % de las solicitudes legítimas.
 
 ### Diagrama
 
-**Figura 6. Preparación de las seis clases antes de la comparación**
+**Figura 6. Falsas alarmas en el asistente de cine con un 0 % de omisiones**
 
 ```mermaid
 flowchart TD
-    A["261 627 mensajes"]
-    A --> B["80 % para entrenar"] --> C["SMOTE y ajuste"]
-    A --> D["20 % para evaluar"] --> E["Medición por clase"]
+    A["Consultas legítimas de cine"]
+    A --> B["CAPTUREGUARD"] --> C["2,05 % rechazadas"]
+    A --> D["Promptguard"] --> E["100 % rechazadas"]
     classDef focus fill:#e8f4ff,stroke:#3274ac,color:#123555
     classDef origin fill:#fff3df,stroke:#b67825,color:#704308
     class A origin
     class C,E focus
 ```
 
-*Elaboración propia a partir de Diaz Tunjar (2025), metodología y resultados.*
+*Elaboración propia a partir de Kholkar y Ahuja (2025), tabla 2.*
 
 ### Conclusiones
 
-La regresión logística y LinearSVC superaron a Claude sin ajuste en esta comparación. El estudio respalda evaluar primero modelos sencillos entrenados con datos del servicio.
+La utilidad del detector depende de las tareas representadas en la prueba. Los resultados requieren una nueva comprobación al cambiar de aplicación.
+
+### Brecha de mejora
+
+Verificar si las bajas tasas de error se mantienen fuera del asistente de cine.
 
 <div style="break-before: page"></div>
 
-## Lectura 9 · Ejemplos difíciles para detectar pedidos fuera del alcance
+## Lectura 26 · Leakage and the reproducibility crisis in machine-learning-based science
 
-Li, Larson y Leach (2024). [Generating Hard-Negative Out-of-Scope Data with ChatGPT for Intent Classification](https://aclanthology.org/2024.lrec-main.674/). *LREC-COLING, 7634–7646.*
-
-*Lectura clave. PDF p. 4, §3. Después §5.3 sobre entrenamiento.*
-
-### Contexto
-
-Una consulta sobre el clima es fácil de distinguir de un pedido financiero. La prueba se vuelve más exigente cuando una solicitud externa utiliza casi las mismas palabras que una admitida.
-
-### Objetivo
-
-Los autores estudiaron si podían generar consultas externas plausibles y utilizarlas para mejorar la detección.
-
-### Método
-
-Eligieron pares de palabras frecuentes en una intención y pidieron a ChatGPT que redactara preguntas que las incluyeran con otro propósito. Luego comprobaron si cada pregunta quedaba fuera de todas las intenciones del catálogo. Evaluaron tres clasificadores en cinco conjuntos de datos.
-
-### Aporte
-
-Un **negativo difícil** comparte rasgos con una clase admitida aunque quede fuera de ella. Los autores lo usaron para diagnosticar errores y estudiar el entrenamiento.
-
-### Resultados
-
-Los tres clasificadores se equivocaron con más frecuencia ante estas preguntas y en ocasiones lo hicieron con mucha confianza. Incorporar ejemplos difíciles al entrenamiento mejoró su detección. La mejora en las consultas externas más generales varió según el conjunto.
-
-### Diagrama
-
-**Figura 7. Cómo identificar una consulta externa difícil**
-
-```mermaid
-flowchart TD
-    A["Vocabulario de una intención"]
-    A --> B["Pregunta con otra finalidad"] --> C["Revisión del catálogo completo"] --> D["Ejemplo externo si no encaja"]
-    classDef focus fill:#e8f4ff,stroke:#3274ac,color:#123555
-    classDef origin fill:#fff3df,stroke:#b67825,color:#704308
-    class A origin
-    class D focus
-```
-
-*Elaboración propia a partir de Li, Larson y Leach (2024), sección 3.*
-
-### Conclusiones
-
-Elegir ejemplos que se parezcan a los pedidos habituales permite observar errores que pasarían inadvertidos en una prueba de temas muy distintos.
-
-<div style="break-before: page"></div>
-
-## Lectura 22 · Cómo BERT aprende del contexto y se adapta a una tarea
-
-Devlin et al. (2019). [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://aclanthology.org/N19-1423/). *NAACL-HLT, 4171–4186.*
-
-*Lectura clave. PDF pp. 3–5. Figura 1 y §§3.1–3.2.*
-
-### Contexto
-
-La palabra «banco» puede referirse a un asiento o a una entidad financiera. Para escoger el significado adecuado importan tanto las palabras anteriores como las posteriores. Conseguir ejemplos etiquetados para cada posible uso del lenguaje sería muy costoso.
-
-### Objetivo
-
-Devlin y sus colaboradores buscaron que un modelo aprendiera del contexto en ambas direcciones y pudiera aprovechar ese conocimiento en tareas diferentes.
-
-### Método
-
-Durante el preentrenamiento ocultaron algunas palabras para que el modelo las recuperara a partir del contexto. También le enseñaron a decidir si un fragmento seguía al anterior. En el ajuste fino añadieron una salida específica para cada tarea y actualizaron los parámetros con ejemplos etiquetados.
-
-### Aporte
-
-BERT permite **reutilizar una misma representación del lenguaje**. En clasificación, una señal especial al principio del texto, denominada [CLS], reúne información que la capa de salida utiliza para elegir la categoría.
-
-### Resultados
-
-El artículo informó mejoras en once tareas de procesamiento del lenguaje. En GLUE, un conjunto de pruebas de comprensión, BERT alcanzó 80,5 puntos, una mejora de 7,7 puntos sobre la referencia que citan los autores.
-
-### Diagrama
-
-**Figura 8. Del aprendizaje del lenguaje a la clasificación**
-
-```mermaid
-flowchart TD
-    A["Textos sin etiquetar"]
-    A --> B["Preentrenamiento de BERT"] --> C["Ajuste con ejemplos etiquetados"] --> D["Predicción de una clase"]
-    classDef focus fill:#e8f4ff,stroke:#3274ac,color:#123555
-    classDef origin fill:#fff3df,stroke:#b67825,color:#704308
-    class A origin
-    class D focus
-```
-
-*Elaboración propia a partir de Devlin et al. (2019), figura 1.*
-
-### Conclusiones
-
-El modelo aprovecha lo aprendido antes de conocer las etiquetas de una aplicación. El desempeño en una tarea nueva se comprueba con ejemplos reservados para esa tarea.
-
-<div style="break-before: page"></div>
-
-## Lectura 26 · Fuga de datos en la investigación con aprendizaje automático
+**Clave de lectura** · Fuga de datos en la investigación con aprendizaje automático
 
 Kapoor, S. y Narayanan, A. (2023). [Leakage and the reproducibility crisis in machine-learning-based science](https://doi.org/10.1016/j.patter.2023.100804). *Patterns, 4*(9), 100804.
 
@@ -420,7 +361,7 @@ Las revisiones consultadas documentaron fugas en al menos 294 artículos de 17 d
 
 ### Diagrama
 
-**Figura 9. Cómo evitar que los datos de prueba influyan al completar valores faltantes**
+**Figura 7. Cómo evitar que los datos de prueba influyan al completar valores faltantes**
 
 ```mermaid
 flowchart TD
@@ -439,9 +380,124 @@ flowchart TD
 
 El estudio muestra que una ventaja atribuida al algoritmo puede deberse a la preparación de los datos. Para valorar si el modelo funcionará en condiciones reales, los autores recomiendan justificar tanto la información que recibe como la forma en que se evalúa.
 
+### Brecha de mejora
+
+Evitar que duplicados o variantes relacionadas crucen particiones.
+
 <div style="break-before: page"></div>
 
-## Lectura 28 · Por qué dos cálculos de F1 macro pueden dar resultados distintos
+## Lectura 6 · Clasificación de reclamos virtuales en el sector público: un análisis comparativo de algoritmos de aprendizaje automático usando procesamiento de lenguaje natural
+
+**Clave de lectura** · Clasificación de reclamos del sector público peruano
+
+Diaz Tunjar (2025). [Clasificación de reclamos virtuales en el sector público: un análisis comparativo de algoritmos de aprendizaje automático usando procesamiento de lenguaje natural](https://hdl.handle.net/20.500.12672/28151). *Tesis de maestría, Universidad Nacional Mayor de San Marcos.*
+
+*Lectura clave. P. 33 de la tesis. Luego, resultados de TF-IDF y tabla por clase «reclamo».*
+
+### Contexto
+
+En el libro de reclamaciones virtual, una categoría aparecía escrita de distintas formas. Antes de entrenar un clasificador había que decidir cuáles de esas diferencias cambiaban el tipo de solicitud.
+
+### Objetivo
+
+Diaz Tunjar evaluó qué técnicas permitían reconocer el tipo de registro a partir de su descripción.
+
+### Método
+
+Normalizó 694 etiquetas y reunió 261 627 textos en seis clases. Comparó una representación basada en la importancia de las palabras (TF-IDF) con vectores que representan oraciones. Reservó el 20 % para evaluar y aplicó SMOTE, una técnica que genera ejemplos de clases poco frecuentes, solo al 80 % destinado al entrenamiento.
+
+### Aporte
+
+Al comparar Naive Bayes, Random Forest, regresión logística, LinearSVC y Claude sin ajuste específico, la autora mostró **qué diferencias quedaban ocultas al observar únicamente el resultado general**.
+
+### Resultados
+
+En «reclamo», la regresión logística con TF-IDF obtuvo 92,88 % de precisión, 80,74 % de exhaustividad y un F1 de 0,8639. Acertó en la mayoría de sus alertas, aunque omitió casi uno de cada cinco reclamos reales.
+
+### Diagrama
+
+**Figura 8. Preparación de las seis clases antes de la comparación**
+
+```mermaid
+flowchart TD
+    A["261 627 mensajes"]
+    A --> B["80 % para entrenar"] --> C["SMOTE y ajuste"]
+    A --> D["20 % para evaluar"] --> E["Medición por clase"]
+    classDef focus fill:#e8f4ff,stroke:#3274ac,color:#123555
+    classDef origin fill:#fff3df,stroke:#b67825,color:#704308
+    class A origin
+    class C,E focus
+```
+
+*Elaboración propia a partir de Diaz Tunjar (2025), metodología y resultados.*
+
+### Conclusiones
+
+La regresión logística y LinearSVC superaron a Claude sin ajuste en esta comparación. El estudio respalda evaluar primero modelos sencillos entrenados con datos del servicio.
+
+### Brecha de mejora
+
+Probar una referencia léxica en las tres clases con idénticos mensajes de prueba.
+
+<div style="break-before: page"></div>
+
+## Lectura 22 · BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
+
+**Clave de lectura** · Cómo BERT aprende del contexto y se adapta a una tarea
+
+Devlin et al. (2019). [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://aclanthology.org/N19-1423/). *NAACL-HLT, 4171–4186.*
+
+*Lectura clave. PDF pp. 3–5. Figura 1 y §§3.1–3.2.*
+
+### Contexto
+
+La palabra «banco» puede referirse a un asiento o a una entidad financiera. Para escoger el significado adecuado importan tanto las palabras anteriores como las posteriores. Conseguir ejemplos etiquetados para cada posible uso del lenguaje sería muy costoso.
+
+### Objetivo
+
+Devlin y sus colaboradores buscaron que un modelo aprendiera del contexto en ambas direcciones y pudiera aprovechar ese conocimiento en tareas diferentes.
+
+### Método
+
+Durante el preentrenamiento ocultaron algunas palabras para que el modelo las recuperara a partir del contexto. También le enseñaron a decidir si un fragmento seguía al anterior. En el ajuste fino añadieron una salida específica para cada tarea y actualizaron los parámetros con ejemplos etiquetados.
+
+### Aporte
+
+BERT permite **reutilizar una misma representación del lenguaje**. En clasificación, una señal especial al principio del texto, denominada [CLS], reúne información que la capa de salida utiliza para elegir la categoría.
+
+### Resultados
+
+El artículo informó mejoras en once tareas de procesamiento del lenguaje. En GLUE, un conjunto de pruebas de comprensión, BERT alcanzó 80,5 puntos, una mejora de 7,7 puntos sobre la referencia que citan los autores.
+
+### Diagrama
+
+**Figura 9. Del aprendizaje del lenguaje a la clasificación**
+
+```mermaid
+flowchart TD
+    A["Textos sin etiquetar"]
+    A --> B["Preentrenamiento de BERT"] --> C["Ajuste con ejemplos etiquetados"] --> D["Predicción de una clase"]
+    classDef focus fill:#e8f4ff,stroke:#3274ac,color:#123555
+    classDef origin fill:#fff3df,stroke:#b67825,color:#704308
+    class A origin
+    class D focus
+```
+
+*Elaboración propia a partir de Devlin et al. (2019), figura 1.*
+
+### Conclusiones
+
+El modelo aprovecha lo aprendido antes de conocer las etiquetas de una aplicación. El desempeño en una tarea nueva se comprueba con ejemplos reservados para esa tarea.
+
+### Brecha de mejora
+
+Evaluar la transferencia al español con textos independientes si se amplía el alcance.
+
+<div style="break-before: page"></div>
+
+## Lectura 28 · A Closer Look at Classification Evaluation Metrics and a Critical Reflection of Common Evaluation Practice
+
+**Clave de lectura** · Por qué dos cálculos de F1 macro pueden dar resultados distintos
 
 Opitz (2024). [A Closer Look at Classification Evaluation Metrics and a Critical Reflection of Common Evaluation Practice](https://doi.org/10.1162/tacl_a_00675). *Transactions of the Association for Computational Linguistics, 12, 820–836.*
 
@@ -487,3 +543,7 @@ flowchart TD
 ### Conclusiones
 
 Para interpretar una comparación conviene pedir la fórmula y los resultados por clase. El promedio de los F1 da el mismo peso a cada categoría, aunque una aparezca con mucha mayor frecuencia.
+
+### Brecha de mejora
+
+Fijar el promedio de F1 por clase y documentar clases sin soporte.

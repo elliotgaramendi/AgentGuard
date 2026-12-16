@@ -41,3 +41,16 @@ La presentación y sus puntos sobre métricas, incertidumbre, comparación y rep
 ## Semana 10 · Metodología
 
 La presentación fue revisada y se cerró el [Lab 11](docs/laboratories/o11/Lab11.md). El informe se exportó a PDF y se subió a Drive. Las decisiones posteriores sobre la comparación de modelos se aplicarán al desarrollar la tesis.
+# Acuerdos actuales · 16 de diciembre de 2026
+
+La fuente de verdad de la tesis es el documento de Drive. Las anotaciones fueron escritas por Elliot durante la presentación del avance. Su transcripción está en [advisor-feedback.md](docs/thesis/advisor-feedback.md).
+
+Elliot aclaró que «pruebas cross» se refiere a probar mensajes variados de todas las clases e intenciones, como los que podría recibir un asistente. La expresión no implica necesariamente validación cruzada. El docente relacionó la población con el vocabulario y las matrices del modelo. Queda por aclarar con él cómo integrar esa observación en la definición metodológica de población.
+
+La unidad de análisis es el mensaje. La población accesible se delimita por los registros disponibles y sus criterios de selección. El vocabulario y los parámetros son características del modelo. Las cantidades definitivas del corpus y la muestra siguen pendientes de auditoría.
+
+Las fuentes se conservarán en su idioma original. La prueba cuantitativa principal se proyecta en inglés y se prepararán casos funcionales en español. Para afirmar desempeño en español será necesaria una evaluación independiente con etiquetas verificadas. El clasificador entrega una categoría y la aplicación decide cómo atenderla.
+
+El capítulo I plantea una hipótesis global con F1 macro y dos específicas, centradas en la detección de inyecciones y las falsas alarmas. Son hipótesis que podrían no cumplirse. Las decisiones sobre corpus, balance, modelos concretos y protocolo estadístico se documentarán antes de evaluar la prueba. Se proyectan dos referencias con TF-IDF y tres candidatos preentrenados, con selección en validación y comparación en prueba. El trabajo pesado se realizará en Colab.
+
+El [plan](PLAN.md) contiene pendientes. El [superprompt](docs/thesis/model-prompt.md) reúne el contexto para el siguiente chat. La revisión integral sigue abierta, en particular la figura del flujo de datos y las citas y tablas modificadas.

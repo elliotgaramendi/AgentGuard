@@ -1,30 +1,28 @@
-# Plan de trabajo · Seminario de investigación
-
-## Lecturas
-
-- [ ] Presentar el listado de las lecturas mapeadas, con sus títulos en español. El índice y los PDF están en [docs/readings](docs/readings/README.md).
-- [ ] Preparar una síntesis breve de cada lectura y elegir juntos las seis que se resumirán para la entrega.
-- [ ] Elaborar los seis resúmenes seleccionados, de hasta dos páginas cada uno y con gráficos que ayuden a comprenderlos.
+# Plan de trabajo
 
 ## Tesis
 
-- [ ] Revisar la metodología de la tesis e incorporar las decisiones acordadas sobre los modelos de comparación y la prioridad de detectar inyecciones.
-- [ ] Definir los servicios y las intenciones pertinentes al contexto peruano.
-- [ ] Seleccionar, adaptar al español y revisar los mensajes de las tres clases. Documentar fuentes, licencias, traducciones y etiquetas.
-- [ ] Construir y auditar las particiones de entrenamiento, validación y prueba, controlando duplicados y variantes.
-- [ ] Seleccionar tres modelos preentrenados candidatos y justificar su elección según el idioma, las licencias y los recursos disponibles.
-- [ ] Definir antes de la evaluación el criterio para elegir el candidato y las comparaciones que respaldarán las hipótesis.
-- [ ] Ajustar los tres candidatos y entrenar las dos referencias con TF-IDF sobre el corpus final.
-- [ ] Evaluar los cinco modelos sobre los mismos mensajes de prueba y analizar el desempeño general, por clase y la detección de inyecciones.
-- [ ] Completar y revisar el informe y la exposición del proyecto de tesis.
+- [ ] Revisar con el docente las hipótesis propuestas y la relación entre el vocabulario del modelo y la población de mensajes.
+- [ ] Actualizar la figura 1 del capítulo III cuando se decida el flujo práctico y revisar las figuras existentes por referencias a la traducción.
+- [ ] Revisar en Drive las citas y la presentación de las tablas y figuras modificadas.
+- [ ] Fijar el protocolo estadístico antes de consultar la prueba final, justificando comparaciones, incertidumbre y multiplicidad.
+- [ ] Sustituir los recuentos y decisiones pendientes cuando el corpus haya sido auditado.
 
-## Entregas finales
+## Modelo
 
-- [ ] Preparar el manuscrito de contribución cuando conozcamos y revisemos el formato solicitado.
-- [ ] Organizar el proyecto y su código para el repositorio GitHub solicitado por el docente.
+- [ ] Inventariar CLINC150 OOS+ y PIGuard en Colab y verificar licencias, idiomas, etiquetas y fuentes.
+- [ ] Acordar el alcance del catálogo, resolver etiquetas ambiguas y preparar el corpus con trazabilidad.
+- [ ] Definir particiones por grupos y evitar fugas entre entrenamiento, validación y prueba.
+- [ ] Examinar el balance real y comparar alternativas en desarrollo.
+- [ ] Definir y entrenar dos referencias y tres candidatos. Seleccionar con validación.
+- [ ] Evaluar en la prueba reservada, examinar errores y preparar casos funcionales en español.
+- [ ] Preparar una prueba con mensajes variados de las tres clases e intenciones admitidas y externas, que simulen peticiones de usuarios. Registrar su procedencia y etiquetas de referencia.
+- [ ] Integrar el clasificador elegido en una API sencilla y verificar sus predicciones.
 
-## Forma de trabajo
+## Lecturas y entregas
 
-- Revisar y acordar los cambios antes de aplicarlos.
-- Usar Google Colab con GPU T4 para entrenamiento y tareas de cómputo complejas, sujeto a disponibilidad. Las comprobaciones y scripts pequeños pueden ejecutarse localmente.
-- Mantener las fuentes y archivos de trabajo organizados en el repositorio local. En Drive guardar únicamente los informes finales o el Markdown principal acordado.
+- [ ] Ordenar el Excel por prioridad, con identificadores según la primera aparición en la tesis y títulos originales con traducción fiel al español. Las brechas permanecen en los resúmenes.
+- [ ] Completar la revisión de fuentes y preparar la exposición.
+- [ ] Preparar el artículo cuando se conozca su formato y el resumen de lecturas según la consigna.
+
+El contexto está en [memory.md](memory.md). Para el desarrollo usar [model-prompt.md](docs/thesis/model-prompt.md).
