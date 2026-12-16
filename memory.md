@@ -94,3 +94,5 @@ La etapa 05 comienza con el acuerdo de mantener notebooks legibles, archivos de 
 ### AgentGuard y persistencia
 
 El tesista eligió **AgentGuard** como nombre del proyecto. En Drive se observó la carpeta `MyDrive/develop`, vacía al revisarla. El notebook 02 usa `MyDrive/develop/agent-guard/checks/hello.txt` para escribir y leer la prueba. Se corrigió una discrepancia entre ambas rutas. En Colab, la ejecución escribió el archivo y leyó `Hello from Colab!` en la misma sesión. Al intentar reiniciar el kernel, Jupyter informó `404 Not Found`; la lectura desde una sesión independiente sigue pendiente. La disponibilidad comercial del nombre no se ha verificado.
+
+El tesista confirmó que comprobó el archivo en Drive. Esta comprobación acredita su presencia en Drive; no se ha confirmado si realizó una lectura desde una sesión distinta de Colab. El notebook contiene salidas locales posteriores a la prueba y se preservan como cambios del tesista. La [propuesta inicial de arquitectura](docs/architecture/model.md) queda en revisión. El próximo paso es acordar el flujo y luego examinar CLINC150, sin procesar todavía el corpus.

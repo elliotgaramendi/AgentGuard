@@ -20,8 +20,8 @@ Avanzar una etapa por vez. Explicar el objetivo y el cambio antes de ejecutarlo,
 | 01 · Conexión | Completada | VS Code muestra un kernel remoto de Colab seleccionado |
 | 02 · Prueba mínima | Completada | El notebook [00_hello_world.ipynb](notebooks/00_hello_world.ipynb) ejecutó su celda en Colab. La salida original fue `Hola mundo`, después se cambió a `Hello world` |
 | 03 · Recursos | Completada | Registrar en Google las versiones, la RAM y el acelerador disponibles |
-| 04 · Persistencia | En curso | Ejecutar el notebook 02 en Colab y comprobar lectura entre sesiones. Acordar respaldo privado del código |
-| 05 · Arquitectura | En curso | Acordar responsabilidades, nombres, entradas, salidas y controles de los notebooks |
+| 04 · Persistencia | En curso | Escritura y lectura en la misma sesión observadas y archivo comprobado por el tesista en Drive. Falta lectura desde una sesión independiente y respaldo privado del código |
+| 05 · Arquitectura | En curso | Revisar la [propuesta inicial](docs/architecture/model.md) y acordar responsabilidades, entradas, salidas y controles |
 | 06 · CLINC150 | Pendiente | Revisar por separado estructura, catálogo y procedencia |
 | 07 · PIGuard | Pendiente | Revisar por separado estructura, fuentes internas y condiciones de uso |
 | 08 · Integración | Pendiente | Aprobar reglas de mapeo, ambigüedad, exposición previa y agrupación |
