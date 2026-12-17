@@ -17,6 +17,8 @@ Los hashes identifican lo descargado en esta ejecución. Aún no se han contrast
 
 ## Estructura y particiones observadas
 
+Las copias originales están disponibles localmente en `data/raw/clinc150/`, una carpeta excluida de Git. La versión full se identifica con SHA-256 `36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0`. Las copias reproducen los bytes publicados y no se traducen.
+
 El JSON principal es un objeto con seis listas. Cada fila observada tiene dos cadenas, texto original y etiqueta original, sin un identificador en la fila. Se puede construir una referencia estable con revisión, nombre de partición e índice de fila, conservando el archivo sin cambios. El catálogo relaciona cada dominio con sus identificadores de intención.
 
 | Partición oficial | Intenciones conocidas | `oos` | Total |
@@ -27,6 +29,12 @@ El JSON principal es un objeto con seis listas. Cada fila observada tiene dos ca
 | Total | 22 500 | 1 350 | 23 850 |
 
 Los conteos corresponden al archivo descargado y coinciden con Lab 5. Hay 150 etiquetas distintas en cada una de las tres listas de intenciones conocidas y una etiqueta en cada lista OOS. La variante OOS+ tiene 250 ejemplos OOS de entrenamiento, frente a 100 en la variante full según la documentación de la distribución. Las particiones oficiales se conservarán y se revisará la posible presencia de duplicados entre ellas y con otras fuentes.
+
+## Cómo se construyó
+
+Según [Larson et al.](https://aclanthology.org/D19-1131.pdf), los autores solicitaron a participantes preguntas y órdenes relacionadas con dominios temáticos. Agruparon manualmente las consultas en intenciones y recogieron más ejemplos mediante reformulación y escenarios. Recogieron consultas OOS tanto de respuestas que no correspondían a ninguna intención como de tareas planteadas sobre temas adicionales. Los autores asignaron las consultas de cada participante a una sola partición para las intenciones conocidas y agruparon las OOS por consigna de recopilación. Informaron que pasaron el texto a minúsculas, retiraron puntuación final y reemplazaron duplicados. La copia distribuida es el original disponible para nuestra investigación, no una transcripción sin procesar de los participantes.
+
+En el archivo cada partición contiene filas `[text, intent]`. El dominio se obtiene por separado desde `domains.json`; los mensajes OOS llevan la etiqueta `oos` y no tienen un dominio equivalente en el catálogo. Los datos no están anidados por dominio o intención.
 
 ## Intenciones y alcance
 
