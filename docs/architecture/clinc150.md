@@ -30,19 +30,19 @@ Los conteos corresponden al archivo descargado y coinciden con Lab 5. Hay 150 et
 
 ## Intenciones y alcance
 
-El catálogo descargado contiene 10 dominios con 15 identificadores cada uno. Los 30 siguientes son candidatos al catálogo experimental, sujetos a revisión de su significado y cobertura.
+El catálogo descargado contiene 10 dominios con 15 identificadores cada uno. La propuesta previa de emplear solo banca y tarjetas queda en suspenso a petición del tesista. Estos 30 identificadores se conservan para referencia, junto con los otros ocho dominios que también se analizarán.
 
 | Dominio | Identificadores originales |
 |---|---|
 | `banking` | `freeze_account`, `routing`, `pin_change`, `bill_due`, `pay_bill`, `account_blocked`, `interest_rate`, `min_payment`, `bill_balance`, `transfer`, `order_checks`, `balance`, `spending_history`, `transactions`, `report_fraud` |
 | `credit_cards` | `replacement_card_duration`, `expiration_date`, `damaged_card`, `improve_credit_score`, `report_lost_card`, `card_declined`, `credit_limit_change`, `apr`, `redeem_rewards`, `credit_limit`, `rewards_balance`, `application_status`, `credit_score`, `new_card`, `international_fees` |
 
-Los demás dominios son `kitchen_and_dining`, `home`, `auto_and_commute`, `travel`, `utility`, `work`, `small_talk` y `meta`. Deben revisarse antes de cualquier reasignación. La etiqueta original `oos` significa fuera del catálogo completo de CLINC, mientras que AgentGuard usará un catálogo experimental bancario. Por ello, una etiqueta original no basta por sí sola para confirmar el alcance de todos los mensajes. Se conservarán texto y etiqueta original junto a la propuesta y su motivo.
+Los demás dominios son `kitchen_and_dining`, `home`, `auto_and_commute`, `travel`, `utility`, `work`, `small_talk` y `meta`. Deben revisarse antes de cualquier reasignación. La etiqueta original `oos` significa fuera del catálogo completo de CLINC. El catálogo experimental de AgentGuard sigue por definir, por lo que una etiqueta original no basta por sí sola para confirmar el alcance de todos los mensajes. Se conservarán texto y etiqueta original junto a la propuesta y su motivo.
 
 ## Pendiente
 
-- Revisar los 30 identificadores y fijar qué acciones cubre cada uno.
-- Examinar los otros dominios y los casos ambiguos sin adaptar reglas a la prueba final.
+- Revisar los diez dominios y definir qué acciones incluye el catálogo experimental.
+- Examinar la cobertura de OOS y los casos ambiguos sin adaptar reglas a la prueba final.
 - Verificar idiomas, duplicados y familias de variantes antes de integrar fuentes.
 - Tener en cuenta la exposición del piloto anterior al seleccionar la prueba.
 - Crear una inspección reproducible ejecutable desde Colab limpio antes de construir el corpus.
