@@ -17,7 +17,7 @@ Los hashes identifican lo descargado en esta ejecución. Aún no se han contrast
 
 ## Estructura y particiones observadas
 
-Las copias originales están disponibles localmente en `data/raw/clinc150/`. Por decisión del tesista se incluyen en Git. La versión full se identifica con SHA-256 `36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0`. Se cambiaron los nombres de archivo locales y se conservaron los bytes publicados sin traducción.
+Las copias están disponibles en `data/raw/clinc150/` y se incluyen en Git. Los hashes de la descarga original están registrados en esta sección. Posteriormente se modificó localmente el formato JSON de full y plus. El contenido interpretado coincide con el commit anterior, pero sus bytes y hashes actuales son distintos. El catálogo conserva su hash original.
 
 El JSON principal es un objeto con seis listas. Cada fila observada tiene dos cadenas, texto original y etiqueta original, sin un identificador en la fila. Se puede construir una referencia estable con revisión, nombre de partición e índice de fila, conservando el archivo sin cambios. El catálogo relaciona cada dominio con sus identificadores de intención.
 
@@ -31,6 +31,12 @@ El JSON principal es un objeto con seis listas. Cada fila observada tiene dos ca
 Los conteos corresponden al archivo descargado y coinciden con Lab 5. Hay 150 etiquetas distintas en cada una de las tres listas de intenciones conocidas y una etiqueta en cada lista OOS. La variante OOS+ tiene 250 ejemplos OOS de entrenamiento, frente a 100 en la variante full según la documentación de la distribución. Las particiones oficiales se conservarán y se revisará la posible presencia de duplicados entre ellas y con otras fuentes.
 
 La comparación local de ambas versiones mostró que las cinco listas distintas de `oos_train` son iguales. Comparando pares exactos en `oos_train`, las versiones comparten 99 registros, uno aparece solo en full y 151 solo en OOS+. La lista full no es por completo un subconjunto de OOS+. Debe evitarse sumar ambas versiones como si fueran fuentes independientes.
+
+## Unión preliminar reproducible
+
+Desde la raíz ejecutar `python3 scripts/consolidate_clinc.py`. El comando usa Python estándar, lee ambos archivos y el catálogo, valida que las otras cinco particiones sean idénticas, conserva todas las filas de OOS+ y añade los pares de `full/oos_train` que no aparecen en `plus/oos_train`. En la ejecución del 16 de diciembre de 2026 se obtuvieron 23 851 filas, incluyendo 251 OOS de entrenamiento. El archivo generado es `data/processed/clinc150/inventory.jsonl`, con SHA-256 `e8c3ff511e57c83e9e207e8bc754343034cd5fc4b799fbe31426378777bf5d6a` para esa ejecución.
+
+Esta unión es un inventario preliminar, no un corpus elegible. Conserva las particiones originales sin asignar particiones experimentales, idioma, grupos o etiquetas finales. Los registros compartidos se identifican por la fila de plus y los exclusivos por la de full. Aún falta registrar una referencia a ambas filas para cada coincidencia, revisar duplicados entre particiones y otras fuentes, exposición previa, idioma, catálogo y etiquetas humanas. El criterio de pares exactos se aplica solo a las dos listas de entrenamiento OOS y no detecta variantes.
 
 ## Cómo se construyó
 

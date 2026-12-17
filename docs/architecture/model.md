@@ -25,6 +25,8 @@ VS Code permite editar y revisar. Git conserva la historia del código. Las veri
 
 El tesista decidió incluir los datos en Git. Los pesos y otros artefactos permanecen excluidos. Las rutas de datos y artefactos podrán apuntar a Drive desde Colab cuando sea necesario. Las reglas de clasificación y evaluación deben poder probarse sin depender de la interfaz HTTP. La API recibe texto, devuelve una etiqueta y deja la decisión de atención a la aplicación.
 
+El código nuevo usa indentación de dos espacios. Cada operación incorporará un comando sencillo y documentado para reproducirla, con entradas y salidas explícitas.
+
 ## Siguiente paso
 
 Revisar esta estructura y después inspeccionar CLINC150 por separado, empezando por su procedencia, licencia y esquema. La integración con otras fuentes y la construcción del corpus vendrán después.
