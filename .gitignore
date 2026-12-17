@@ -3,6 +3,4 @@
 __pycache__/
 cache/
 reproduced/
-data/raw/
-data/processed/
 artifacts/

@@ -23,7 +23,7 @@ VS Code permite editar y revisar. Git conserva la historia del código. Las veri
 | `data/processed/` | Guardar el corpus y sus particiones. |
 | `artifacts/` | Guardar modelos, predicciones y resultados de ejecución. |
 
-Los datos y pesos permanecen fuera de Git. Las rutas de datos y artefactos podrán apuntar a Drive desde Colab. Las reglas de clasificación y evaluación deben poder probarse sin depender de la interfaz HTTP. La API recibe texto, devuelve una etiqueta y deja la decisión de atención a la aplicación.
+El tesista decidió incluir los datos en Git. Los pesos y otros artefactos permanecen excluidos. Las rutas de datos y artefactos podrán apuntar a Drive desde Colab cuando sea necesario. Las reglas de clasificación y evaluación deben poder probarse sin depender de la interfaz HTTP. La API recibe texto, devuelve una etiqueta y deja la decisión de atención a la aplicación.
 
 ## Siguiente paso
 
