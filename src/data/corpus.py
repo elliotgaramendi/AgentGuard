@@ -1,12 +1,10 @@
-"""Build the provisional English corpus from the project root."""
+"""Build the provisional multilingual corpus from the project root."""
 
 import csv
 import tomllib
 from collections import Counter
 from dataclasses import fields
 from pathlib import Path
-
-from lingua import Language, LanguageDetectorBuilder
 
 from .duplicates import group_candidates
 from .filters import select
@@ -29,15 +27,8 @@ def build():
   candidates = select(rows, config, excluded)
   messages = list(group_candidates(candidates, config, excluded))
 
-  # Screen multilingual attack collections. Keep uncertain families out as a unit.
-  detector = LanguageDetectorBuilder.from_all_languages().build()
-  pending = {row.group_id for row in messages if row.label == "PROMPT_INJECTION"
-             and detector.detect_language_of(row.text) != Language.ENGLISH}
-  blocked = {row.id for row in messages if row.group_id in pending}
-  for row in rows:
-    if row.id in blocked or excluded.get(row.id, ("", ""))[1] in blocked:
-      excluded[row.id] = ("pending_language", "")
-  messages = sorted((r for r in messages if r.id not in blocked), key=lambda r: r.id)
+  # Preserve original text in every language and order rows by stable ID.
+  messages = sorted(messages, key=lambda row: row.id)
 
   # Keep provenance in the consolidated layer and project three columns per split.
   folder = Path(paths["consolidated"])

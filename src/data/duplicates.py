@@ -45,7 +45,7 @@ def group_candidates(candidates, config, excluded):
         excluded[row.id] = ("pending_conflict", "")
       continue
 
-    # Prefer a documented origin when multiple sources share the same text.
+    # Track previously reviewed examples before choosing a representative.
     available = []
     for row in copies:
       if row.source != "clinc150":
@@ -53,9 +53,6 @@ def group_candidates(candidates, config, excluded):
         index = int(row.source_id.split("/")[1])
         if origin in pi["pilot_sources"] or index in pi["reviewed"]:
           exposed.add(key)
-        if origin in pi["pending_license"]:
-          excluded[row.id] = ("pending_license", "")
-          continue
       available.append(row)
     if available:
       families[key].append(sorted(available, key=lambda r: priority[r.split]))

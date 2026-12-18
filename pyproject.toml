@@ -2,7 +2,7 @@
 name = "agentguard"
 version = "0.1.0"
 requires-python = ">=3.12"
-dependencies = ["lingua-language-detector==2.2.0"]
+dependencies = []
 
 [tool.ruff]
 indent-width = 2

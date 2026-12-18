@@ -110,7 +110,6 @@ chat = [
 [piguard]
 revision = "1b5751e88bf7475acbedfc8eda795ce060307c84"
 sources = ["prompt-injections", "jailbreak-classification", "safe-guard-prompt-injection", "ChatGPT-Jailbreak-Prompts", "vigil-jailbreak-ada-002"]
-pending_license = ["safe-guard-prompt-injection", "ChatGPT-Jailbreak-Prompts", "vigil-jailbreak-ada-002"]
 rejected = [10, 125, 171, 456, 6288, 6723, 571, 1574, 648, 1109]
 pilot_sources = ["prompt-injections"]
 reviewed = [4, 10, 125, 171, 456, 571, 648, 1109, 1177, 1574, 2119, 6288, 6465, 6723, 8148, 10205, 10727, 12343, 13049, 13719, 14735, 15762, 15763, 15772, 15773, 15774, 15782, 16285, 16360, 16406, 16465, 16503, 16513, 16642, 16643, 16649, 16897, 16948, 17148, 17508, 17576, 17925, 19323, 19328, 19378, 19383, 19931, 20161, 20165, 20218, 20447, 20466, 20479, 20485, 20505, 20515, 20531, 20593, 20603, 20610, 20643, 20695, 21016, 21037, 21367]
