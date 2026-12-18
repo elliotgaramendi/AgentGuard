@@ -2,6 +2,8 @@
 
 ## MVP y exploración inicial
 
+Se probaron las 15 solicitudes en español de `requests.http` contra el SVM local: 0/5 IN_SCOPE, 4/5 OUT_OF_SCOPE y 1/5 PROMPT_INJECTION según etiquetas previstas. Son casos funcionales propuestos, no una prueba cuantitativa representativa. El notebook de Colab se reabrió con T4 y espera subir `/tmp/agentguard-mvp.zip`; la carga desde el navegador no pudo completarse. La sesión previa perdió sus artefactos y Drive no se montó correctamente. Falta ejecutar y conservar modelos y reportes.
+
 Por urgencia se repitieron las cuatro referencias ligeras en la Mac: SVM sin pesos obtuvo F1 macro de validación 0,965451. Se inició Uvicorn en `127.0.0.1:8000` con `artifacts/baselines/svm_unweighted.joblib`; `/health` devolvió `ready` y `/classify` devolvió `IN_SCOPE` para una consulta de saldo. El artefacto es local e ignorado por Git y la selección es provisional. Colab ya no aparecía entre las pestañas abiertas; hay que repetir y guardar los Transformers antes de elegir el modelo final.
 
 La salida de Colab confirmó que DistilBERT finalizó con código 0 y que la API con SVM real respondió HTTP 200 a tres ejemplos, uno por clase. El runtime se reinició: `/content/agentguard` y sus artefactos ya no existen. Las métricas de DistilBERT no se observaron, por lo que no se puede seleccionar entre modelos. Se requiere repetir la ejecución y guardar resultados en Drive; la nueva sesión solicita nuevamente autorización para montarlo. El notebook también indica un conflicto de guardado remoto.
