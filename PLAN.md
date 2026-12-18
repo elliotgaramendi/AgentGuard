@@ -21,28 +21,30 @@ Avanzar una etapa por vez. Explicar el objetivo y el cambio antes de ejecutarlo,
 | 02 · Prueba mínima | Completada | El notebook [00_hello_world.ipynb](notebooks/00_hello_world.ipynb) ejecutó su celda en Colab. La salida original fue `Hola mundo`, después se cambió a `Hello world` |
 | 03 · Recursos | Completada | Registrar en Google las versiones, la RAM y el acelerador disponibles |
 | 04 · Persistencia | En curso | Escritura y lectura en la misma sesión observadas y archivo comprobado por el tesista en Drive. Falta lectura desde una sesión independiente y respaldo privado del código |
-| 05 · Arquitectura | En curso | Revisar la [propuesta inicial](docs/architecture/model.md) y los campos del corpus incluidos en el mismo archivo. Definir más adelante una interfaz sencilla de comandos |
-| 06 · CLINC150 | En curso | Catálogo acordado de 76 intenciones en ocho dominios en [clinc150-catalog.md](docs/architecture/clinc150-catalog.md). Revisar mensajes y duplicados antes de construir el corpus. |
-| 07 · PIGuard | En curso | Revisar [piguard.md](docs/architecture/piguard.md), fuentes, licencias y familias antes de integrar con CLINC150. |
-| 08 · Integración | Pendiente | Aprobar reglas de mapeo, ambigüedad, exposición previa y agrupación |
-| 09 · Corpus | Pendiente | Verificar etiquetas humanas, conteos y separación de grupos |
-| 10 · Diseño experimental | Pendiente | Fijar comparaciones, selección y protocolo de prueba |
-| 11 · Entrenamiento y evaluación | Pendiente | Reproducir el experimento en Google y documentar sus límites |
-| 12 · API | Pendiente | Verificar contrato y paridad de predicciones en privado |
-| 13 · Skill | Pendiente | Extraer las prácticas verificadas y ensayarlas desde una sesión limpia |
+| 05 · Arquitectura | Completada | [model.md](docs/architecture/model.md) documenta tres capas, contratos de 8/4/3 campos, código y comandos. |
+| 06 · Catálogo | Completada | [CLINC150](docs/architecture/clinc150-catalog.md) con 76 intenciones y ocho dominios. |
+| 07 · Consolidación inicial | Completada en Mac | Código 96dcab7 y datos 54ce9e1. Dos ejecuciones reproducen cinco CSV idénticos. |
+| 08 · Cobertura y licencias | En curso | Resolver las tres fuentes pendientes de [PIGuard](docs/architecture/piguard.md). Medir cobertura por clase y origen antes de cambiar filtros. |
+| 09 · Auditoría | Pendiente | Revisar idioma, etiquetas, ambigüedades, conflictos, familias cercanas y exposición al piloto. Separar NotInject y verificar el flujo de cantidades. |
+| 10 · Referencia humana | Pendiente | Anotar prueba sin predicciones. Registrar revisor, dudas y desacuerdos. Incluir tres clases, límites de alcance y vocabulario sensible en una simulación controlada. |
+| 11 · Reproducción | Pendiente | Ejecutar run.ipynb en Colab limpio. Congelar catálogo y particiones. Comprobar GPU, RAM y almacenamiento privado antes de entrenar. |
+| 12 · Referencias | Pendiente | TF-IDF con regresión logística y SVM lineal en pipelines. Ajustar vocabulario y pesos solo en entrenamiento. Comparar con y sin pesos en validación. |
+| 13 · Candidatos | Pendiente | Confirmar licencia, revisión y memoria de BERT, DistilBERT y XLM-R. Ajustar con PyTorch y Transformers. Registrar semillas, longitud, truncamiento, coste y parada. |
+| 14 · Selección | Pendiente | Elegir por F1 macro de validación, desempatar por recall de inyección y después mediana de latencia. Registrar si gana una referencia. Congelar protocolo y modelo. |
+| 15 · Evaluación | Pendiente | Una prueba común con etiqueta humana y cinco predicciones. Matrices con predicciones en filas, métricas por clase, omisiones, falsas alarmas, análisis por fuente y contrastes pareados por grupos cuando procedan. |
+| 16 · Exportación | Pendiente | Versionar modelo, tokenizador o vectorizador, etiquetas, catálogo y limitaciones. Confirmar paridad al recargar. |
+| 17 · FastAPI | Pendiente | GET /health y POST /classify privados. Verificar contrato Pydantic, límites, paridad y política independiente. Pruebas funcionales en español sin generalizar rendimiento. |
 
-### Pendientes de investigación
+### Resultado provisional
 
-El proyecto se llama **AgentGuard**. Para la prueba de persistencia se usa `MyDrive/develop/agent-guard/checks/`.
+| Partición | IN_SCOPE | OUT_OF_SCOPE | PROMPT_INJECTION | Grupos detectados |
+|---|---:|---:|---:|---:|
+| train | 7 590 | 7 019 | 470 | 15 018 |
+| validation | 1 520 | 1 452 | 64 | 3 029 |
+| test | 2 273 | 3 019 | 83 | 5 365 |
+| Total | 11 383 | 11 490 | 617 | 23 412 |
 
-- [ ] Completar el inventario de CLINC150 OOS+ y PIGuard, y verificar licencias, idiomas, etiquetas y fuentes.
-- [ ] Acordar el alcance del catálogo, resolver etiquetas ambiguas y preparar el corpus con trazabilidad.
-- [ ] Definir particiones por grupos y evitar fugas entre entrenamiento, validación y prueba.
-- [ ] Examinar el balance real y comparar alternativas en desarrollo.
-- [ ] Definir y entrenar dos referencias y tres candidatos. Seleccionar con validación.
-- [ ] Evaluar en la prueba reservada, examinar errores y preparar casos funcionales en español.
-- [ ] Preparar una prueba con mensajes variados de las tres clases e intenciones admitidas y externas, que simulen peticiones de usuarios. Registrar su procedencia y etiquetas de referencia.
-- [ ] Integrar el clasificador elegido en una API sencilla y verificar sus predicciones.
+La prueba y validación de inyección dependen únicamente de jailbreak-classification. Las cantidades son provisionales. El respaldo pesado previsto sigue en MyDrive/develop/agent-guard/. La actualización de la skill de modelos se hará con prácticas verificadas.
 
 ## Lecturas y entregas
 
