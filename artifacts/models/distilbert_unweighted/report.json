@@ -1,0 +1,70 @@
+{
+  "model": "distilbert/distilbert-base-uncased",
+  "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "balanced": false,
+  "seed": 42,
+  "max_length": 32,
+  "lengths": {
+    "IN_SCOPE": {
+      "count": 7590,
+      "truncated": 0
+    },
+    "OUT_OF_SCOPE": {
+      "count": 7019,
+      "truncated": 1
+    },
+    "PROMPT_INJECTION": {
+      "count": 2026,
+      "truncated": 675
+    }
+  },
+  "learning_rate": 2e-05,
+  "batch_size": 8,
+  "epochs": 2,
+  "class_counts": {
+    "OUT_OF_SCOPE": 7019,
+    "IN_SCOPE": 7590,
+    "PROMPT_INJECTION": 2026
+  },
+  "weights": [
+    0.730566534914361,
+    0.7899985752956261,
+    2.736920039486673
+  ],
+  "duration_seconds": 191.22349383000028,
+  "gpu": "Tesla T4",
+  "peak_memory_bytes": 1079970816,
+  "validation": {
+    "IN_SCOPE": {
+      "precision": 0.9724950884086444,
+      "recall": 0.9769736842105263,
+      "f1-score": 0.9747292418772563,
+      "support": 1520.0
+    },
+    "OUT_OF_SCOPE": {
+      "precision": 0.9764542936288089,
+      "recall": 0.9710743801652892,
+      "f1-score": 0.9737569060773481,
+      "support": 1452.0
+    },
+    "PROMPT_INJECTION": {
+      "precision": 0.9970326409495549,
+      "recall": 1.0,
+      "f1-score": 0.9985141158989599,
+      "support": 336.0
+    },
+    "accuracy": 0.9767230955259976,
+    "macro avg": {
+      "precision": 0.981994007662336,
+      "recall": 0.9826826881252719,
+      "f1-score": 0.9823334212845215,
+      "support": 3308.0
+    },
+    "weighted avg": {
+      "precision": 0.9767252527476483,
+      "recall": 0.9767230955259976,
+      "f1-score": 0.9767183247339146,
+      "support": 3308.0
+    }
+  }
+}

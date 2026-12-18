@@ -3,4 +3,6 @@
 __pycache__/
 cache/
 reproduced/
-artifacts/
+artifacts/*
+!artifacts/baselines/
+!artifacts/models/
