@@ -1,5 +1,6 @@
-"""Private classification API for an exported scikit-learn pipeline."""
+"""Private classification API for a trusted local model."""
 
+import json
 import os
 from contextlib import asynccontextmanager
 from pathlib import Path
@@ -10,11 +11,36 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field, field_validator
 
 
+class TransformerClassifier:
+  def __init__(self, path: Path):
+    from transformers import AutoModelForSequenceClassification, AutoTokenizer
+
+    # Load the trained weights and tokenizer once at startup.
+    self.tokenizer = AutoTokenizer.from_pretrained(path, local_files_only=True)
+    self.model = AutoModelForSequenceClassification.from_pretrained(path, local_files_only=True)
+    self.model.eval()
+    report = json.loads((path.parent / "report.json").read_text(encoding="utf-8"))
+    self.max_length = report["max_length"]
+
+  def predict(self, texts):
+    import torch
+
+    # Match the truncation used during validation.
+    inputs = self.tokenizer(texts, padding=True, truncation=True,
+                            max_length=self.max_length, return_tensors="pt")
+    with torch.inference_mode():
+      predictions = self.model(**inputs).logits.argmax(dim=-1).tolist()
+    return [self.model.config.id2label[index] for index in predictions]
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
   # Load the trusted local artifact once when the server starts.
   path = Path(os.environ.get("AGENTGUARD_MODEL", "artifacts/model/model.joblib"))
-  app.state.model = joblib.load(path) if path.is_file() else None
+  if path.is_dir():
+    app.state.model = TransformerClassifier(path)
+  else:
+    app.state.model = joblib.load(path) if path.is_file() else None
   yield
 
 
