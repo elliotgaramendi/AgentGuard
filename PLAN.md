@@ -14,6 +14,8 @@ Actualización de ejecución: el proyecto se cargó en Colab con T4 y Drive se m
 
 La API también admite un directorio Transformer local con `model/` y el `report.json` de entrenamiento en su carpeta superior; recupera de este último la longitud de truncamiento usada en validación. El contrato existente se probó con un modelo simulado. Falta comprobar la carga y las predicciones con un Transformer real.
 
+En el checkpoint 2080 de DistilBERT se observó F1 macro de validación 0,9782686011 tras la primera época. El checkpoint contiene pesos y estado de entrenamiento en Drive. Es una medida intermedia sobre el corpus provisional, no el resultado de prueba ni una selección final.
+
 Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recursos y al tiempo efectivamente disponibles. No se anticipan resultados ni se considera validada la prueba antes de su revisión.
 
 1. **Exploración y calidad.** Analizar el entrenamiento, fuentes, longitudes, clases, idioma y duplicados. Resultados iniciales en [corpus-analysis.md](docs/architecture/corpus-analysis.md). Registrar sesgo por fuente y posponer su mitigación ampliada.
