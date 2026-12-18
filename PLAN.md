@@ -18,6 +18,8 @@ En el checkpoint 2080 de DistilBERT se observó F1 macro de validación 0,978268
 
 DistilBERT y BERT finalizaron en la T4 y sus modelos e informes están en Drive y en `artifacts/models/`. Sus F1 macro de validación fueron 0,9823 y 0,9857, respectivamente. La API local cargó ambos modelos. BERT acertó 11 de 15 ejemplos funcionales en inglés y marcó cuatro consultas legítimas como inyección; tanto BERT como DistilBERT marcaron todos los 15 ejemplos anteriores en español como inyección. Los ejemplos no son una prueba representativa. El límite de 32 tokens truncó 675 de 2 026 inyecciones de entrenamiento. XLM-R sigue en curso y la elección definitiva permanece pendiente.
 
+XLM-R terminó con F1 macro de validación 0,9825. BERT se seleccionó entre los tres candidatos por su F1 macro de 0,9857 y está cargado en la API local. En 15 ejemplos funcionales en español, XLM-R acertó 10 y marcó cinco consultas legítimas como inyección; su entrenamiento truncó 714 de 2 026 inyecciones con el límite de 32 tokens. Los cinco modelos, sus reportes y los pesos están en `artifacts/`, con los pesos grandes versionados mediante Git LFS. Sigue pendiente la prueba independiente revisada y la auditoría del corpus.
+
 Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recursos y al tiempo efectivamente disponibles. No se anticipan resultados ni se considera validada la prueba antes de su revisión.
 
 1. **Exploración y calidad.** Analizar el entrenamiento, fuentes, longitudes, clases, idioma y duplicados. Resultados iniciales en [corpus-analysis.md](docs/architecture/corpus-analysis.md). Registrar sesgo por fuente y posponer su mitigación ampliada.
