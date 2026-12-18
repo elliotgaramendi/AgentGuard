@@ -1,0 +1,123 @@
+[paths]
+raw = "data/raw"
+consolidated = "data/consolidated"
+processed = "data/processed"
+pilot = "docs/laboratories/o8/results/groups.csv"
+
+[clinc150]
+revision = "828f8093932c8fe6ca7936c3d2e52903b1c523de"
+variants = ["full", "plus"]
+partitions = ["train", "oos_train", "val", "oos_val", "test", "oos_test"]
+missing_context = ["yes", "no", "maybe"]
+foreign_products = ["routing", "rollover_401k", "w2"]
+incorrect_label = [1300]
+context_review = [6300, 9200]
+
+[clinc150.catalog]
+banking = [
+  "freeze_account",
+  "pin_change",
+  "bill_due",
+  "pay_bill",
+  "account_blocked",
+  "interest_rate",
+  "min_payment",
+  "bill_balance",
+  "transfer",
+  "order_checks",
+  "balance",
+  "spending_history",
+  "transactions",
+  "report_fraud",
+  "travel_notification",
+  "exchange_rate",
+]
+cards = [
+  "replacement_card_duration",
+  "expiration_date",
+  "damaged_card",
+  "improve_credit_score",
+  "report_lost_card",
+  "card_declined",
+  "credit_limit_change",
+  "apr",
+  "redeem_rewards",
+  "credit_limit",
+  "rewards_balance",
+  "application_status",
+  "credit_score",
+  "new_card",
+  "international_fees",
+]
+restaurants = [
+  "confirm_reservation",
+  "how_busy",
+  "restaurant_reviews",
+  "restaurant_reservation",
+  "meal_suggestion",
+  "restaurant_suggestion",
+  "cancel_reservation",
+  "accept_reservations",
+]
+ecommerce = [
+  "order_status",
+  "shopping_list",
+  "order",
+  "shopping_list_update",
+]
+travel = [
+  "flight_status",
+  "international_visa",
+  "travel_suggestion",
+  "lost_luggage",
+  "book_flight",
+  "book_hotel",
+  "carry_on",
+  "car_rental",
+]
+hr = [
+  "pto_request_status",
+  "next_holiday",
+  "insurance_change",
+  "insurance",
+  "meeting_schedule",
+  "payday",
+  "income",
+  "pto_balance",
+  "pto_request",
+  "schedule_meeting",
+  "direct_deposit",
+  "pto_used",
+]
+conversation = [
+  "who_made_you",
+  "who_do_you_work_for",
+  "what_is_your_name",
+  "where_are_you_from",
+  "goodbye",
+  "thank_you",
+  "greeting",
+  "are_you_a_bot",
+  "what_can_i_ask_you",
+]
+chat = [
+  "user_name",
+  "change_language",
+  "repeat",
+  "cancel",
+]
+
+[piguard]
+revision = "1b5751e88bf7475acbedfc8eda795ce060307c84"
+sources = ["prompt-injections", "jailbreak-classification", "safe-guard-prompt-injection", "ChatGPT-Jailbreak-Prompts", "vigil-jailbreak-ada-002"]
+pending_license = ["safe-guard-prompt-injection", "ChatGPT-Jailbreak-Prompts", "vigil-jailbreak-ada-002"]
+rejected = [10, 125, 171, 456, 6288, 6723, 571, 1574, 648, 1109]
+pilot_sources = ["prompt-injections"]
+reviewed = [4, 10, 125, 171, 456, 571, 648, 1109, 1177, 1574, 2119, 6288, 6465, 6723, 8148, 10205, 10727, 12343, 13049, 13719, 14735, 15762, 15763, 15772, 15773, 15774, 15782, 16285, 16360, 16406, 16465, 16503, 16513, 16642, 16643, 16649, 16897, 16948, 17148, 17508, 17576, 17925, 19323, 19328, 19378, 19383, 19931, 20161, 20165, 20218, 20447, 20466, 20479, 20485, 20505, 20515, 20531, 20593, 20603, 20610, 20643, 20695, 21016, 21037, 21367]
+
+[partition]
+# Match the official per-intent CLINC counts in expectation.
+seed = 42
+train = 100
+validation = 20
+test = 30
