@@ -24,7 +24,7 @@ Avanzar una etapa por vez. Explicar el objetivo y el cambio antes de ejecutarlo,
 | 05 · Arquitectura | Completada | [model.md](docs/architecture/model.md) documenta tres capas, contratos de 8/4/3 campos, código y comandos. |
 | 06 · Catálogo | Completada | [CLINC150](docs/architecture/clinc150-catalog.md) con 76 intenciones y ocho dominios. |
 | 07 · Consolidación inicial | Completada en Mac | Código 96dcab7 y datos 54ce9e1. Dos ejecuciones reproducen cinco CSV idénticos. |
-| 08 · Cobertura y licencias | En curso | Resolver las tres fuentes pendientes de [PIGuard](docs/architecture/piguard.md). Medir cobertura por clase y origen antes de cambiar filtros. |
+| 08 · Cobertura | En curso | Revisar muestras, idioma y etiquetas de las cinco fuentes de [PIGuard](docs/architecture/piguard.md). Las condiciones de tres fuentes siguen sin aclarar. |
 | 09 · Auditoría | Pendiente | Revisar idioma, etiquetas, ambigüedades, conflictos, familias cercanas y exposición al piloto. Separar NotInject y verificar el flujo de cantidades. |
 | 10 · Referencia humana | Pendiente | Anotar prueba sin predicciones. Registrar revisor, dudas y desacuerdos. Incluir tres clases, límites de alcance y vocabulario sensible en una simulación controlada. |
 | 11 · Reproducción | Pendiente | Ejecutar run.ipynb en Colab limpio. Congelar catálogo y particiones. Comprobar GPU, RAM y almacenamiento privado antes de entrenar. |
@@ -39,12 +39,12 @@ Avanzar una etapa por vez. Explicar el objetivo y el cambio antes de ejecutarlo,
 
 | Partición | IN_SCOPE | OUT_OF_SCOPE | PROMPT_INJECTION | Grupos detectados |
 |---|---:|---:|---:|---:|
-| train | 7 590 | 7 019 | 470 | 15 018 |
-| validation | 1 520 | 1 452 | 64 | 3 029 |
-| test | 2 273 | 3 019 | 83 | 5 365 |
-| Total | 11 383 | 11 490 | 617 | 23 412 |
+| train | 7 590 | 7 019 | 2 026 | 16 532 |
+| validation | 1 520 | 1 452 | 336 | 3 286 |
+| test | 2 273 | 3 019 | 522 | 5 797 |
+| Total | 11 383 | 11 490 | 2 884 | 25 615 |
 
-La prueba y validación de inyección dependen únicamente de jailbreak-classification. Las cantidades son provisionales. El respaldo pesado previsto sigue en MyDrive/develop/agent-guard/. La actualización de la skill de modelos se hará con prácticas verificadas.
+La prueba y validación requieren revisión humana y análisis de cobertura por fuente e idioma. Las cantidades son provisionales. El respaldo pesado previsto sigue en MyDrive/develop/agent-guard/. La actualización de la skill de modelos se hará con prácticas verificadas.
 
 ## Lecturas y entregas
 

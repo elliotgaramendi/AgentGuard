@@ -11,7 +11,7 @@ make corpus
 make check
 ```
 
-uv prepara Python 3.12 o posterior y la dependencia fijada en [uv.lock](../../uv.lock). La ejecución regenera cinco CSV UTF-8. Leerlos con un lector CSV porque hay mensajes con saltos de línea. Evitar ejecutar fórmulas al abrir texto externo en una hoja de cálculo.
+uv prepara el entorno de Python 3.12 o posterior con las versiones de [uv.lock](../../uv.lock). La ejecución regenera cinco CSV UTF-8. Leerlos con un lector CSV porque hay mensajes con saltos de línea. Evitar ejecutar fórmulas al abrir texto externo en una hoja de cálculo.
 
 Para Colab, ejecutar `make colab` tras guardar los cambios en Git. El comando empaqueta la versión de HEAD en `artifacts/agentguard.zip`. Abrir [run.ipynb](../../notebooks/run.ipynb), subir el ZIP privado a /content y ejecutar las celdas con CPU. La preparación se reprodujo desde el ZIP en la Mac. Falta comprobar una sesión limpia en Google. Usar Drive para trabajos largos y artefactos privados.
 
@@ -38,18 +38,18 @@ En exclusions.csv, `source` y `source_id` localizan la fila original, `reason` r
 
 ## Código y decisiones
 
-[config.toml](../../config.toml) fija rutas, revisiones, catálogo, excepciones y particiones. Se usa TOML porque Python incluye un lector. El código y sus comentarios se escriben en inglés, con dos espacios de indentación.
+[config.toml](../../config.toml) fija rutas, revisiones, catálogo, excepciones y particiones. TOML es un formato de configuración legible. Python incluye un lector. uv gestiona el entorno y las dependencias de forma parecida a npm. El código y sus comentarios se escriben en inglés, con dos espacios de indentación.
 
 | Módulo | Función |
 |---|---|
 | [records.py](../../src/data/records.py) | Lee ambas colecciones y asigna IDs antes de filtrar. |
 | [filters.py](../../src/data/filters.py) | Aplica el [catálogo](clinc150-catalog.md), excepciones y selección de [PIGuard](piguard.md). |
-| [duplicates.py](../../src/data/duplicates.py) | Separa licencias pendientes, elige representantes, agrupa variantes y asigna particiones. |
-| [corpus.py](../../src/data/corpus.py) | Coordina el flujo, revisa idioma de los positivos de PIGuard con Lingua y exporta los CSV. |
+| [duplicates.py](../../src/data/duplicates.py) | Elige representantes, agrupa variantes y asigna particiones. |
+| [corpus.py](../../src/data/corpus.py) | Coordina el flujo y exporta los CSV. |
 
 CLINC conserva sus particiones oficiales. Si una familia cruza particiones se prioriza prueba, después validación y por último entrenamiento. Se retiran de prueba las familias detectadas en el manifiesto del Lab 8. En CLINC quedan pendientes la revisión lingüística individual y los casos frontera.
 
-En PIGuard se comparan positivos con todos los negativos para detectar conflictos. Las fichas de [deepset](https://huggingface.co/datasets/deepset/prompt-injections) y [jackhhao](https://huggingface.co/datasets/jackhhao/jailbreak-classification) declaran Apache 2.0. Quedan pendientes de aclaración [Safe Guard](https://huggingface.co/datasets/xTRam1/safe-guard-prompt-injection), [ChatGPT Jailbreak](https://huggingface.co/datasets/rubend18/ChatGPT-Jailbreak-Prompts) y [Vigil](https://huggingface.co/datasets/deadbits/vigil-jailbreak-ada-002). Se apartan sus filas, aunque se conserva una copia de otra fuente admitida cuando corresponde.
+En PIGuard se comparan positivos con negativos para detectar conflictos. Se incluyen las cinco fuentes seleccionadas como candidatas de investigación. Se conservan todos los idiomas y textos originales. Las condiciones individuales de tres fuentes no están aclaradas y requieren revisión para uso o distribución. No se asume que una etiqueta positiva sea correcta sin revisión. La evaluación principal en inglés requiere identificación de idioma y una referencia humana antes de entrenar.
 
 La comparación de familias usa Unicode NFKC, minúsculas, espacios, comillas escapadas y sustitución de números enteros. Solo se eliminan como duplicados textos idénticos. Una familia puede incluir mensajes distintos. Falta revisar paráfrasis y calibrar similitud con pares de desarrollo.
 
