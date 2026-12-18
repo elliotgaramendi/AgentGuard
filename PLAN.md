@@ -10,6 +10,8 @@ Por urgencia se reconstruyeron las referencias ligeras localmente y se inició l
 
 Se añadieron 15 consultas funcionales en español en `requests.http`. El SVM acertó 5 de 15 etiquetas esperadas: 0/5 incluidas, 4/5 fuera de alcance y 1/5 inyecciones. Es una muestra pequeña creada para integración, sin valor para estimar desempeño general. La carga del proyecto al nuevo runtime de Colab quedó pendiente por el selector de archivos; ningún nuevo Transformer se ha guardado.
 
+Actualización de ejecución: el proyecto se cargó en Colab con T4 y Drive se montó correctamente. Se inició DistilBERT y se dejaron BERT y XLM-R en cola, con checkpoints y resultados previstos en `MyDrive/develop/agent-guard/models/`. La finalización y la integridad de cada modelo aún deben comprobarse. La API local continúa usando el SVM provisional.
+
 Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recursos y al tiempo efectivamente disponibles. No se anticipan resultados ni se considera validada la prueba antes de su revisión.
 
 1. **Exploración y calidad.** Analizar el entrenamiento, fuentes, longitudes, clases, idioma y duplicados. Resultados iniciales en [corpus-analysis.md](docs/architecture/corpus-analysis.md). Registrar sesgo por fuente y posponer su mitigación ampliada.
