@@ -23,7 +23,7 @@ Avanzar una etapa por vez. Explicar el objetivo y el cambio antes de ejecutarlo,
 | 04 · Persistencia | En curso | Escritura y lectura en la misma sesión observadas y archivo comprobado por el tesista en Drive. Falta lectura desde una sesión independiente y respaldo privado del código |
 | 05 · Arquitectura | En curso | Revisar la [propuesta inicial](docs/architecture/model.md) y los campos del corpus incluidos en el mismo archivo. Definir más adelante una interfaz sencilla de comandos |
 | 06 · CLINC150 | En curso | Catálogo acordado de 76 intenciones en ocho dominios en [clinc150-catalog.md](docs/architecture/clinc150-catalog.md). Revisar mensajes y duplicados antes de construir el corpus. |
-| 07 · PIGuard | En curso | [piguard.md](docs/architecture/piguard.md) reúne los recuentos y 140 ejemplos. Revisar positivos y controles por fuente, licencias y solapamiento de NotInject antes de integrar. |
+| 07 · PIGuard | En curso | [piguard.md](docs/architecture/piguard.md) reúne los recuentos y 140 ejemplos. Validar decisiones por mensaje, familias únicas y licencias antes de elegir fuentes de inyección directa. |
 | 08 · Integración | Pendiente | Aprobar reglas de mapeo, ambigüedad, exposición previa y agrupación |
 | 09 · Corpus | Pendiente | Verificar etiquetas humanas, conteos y separación de grupos |
 | 10 · Diseño experimental | Pendiente | Fijar comparaciones, selección y protocolo de prueba |
