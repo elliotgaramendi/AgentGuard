@@ -122,3 +122,5 @@ Se conservaron los ocho JSON publicados en data/raw/piguard. Las tablas 4 y 5 de
 PIGuard se revisa por mensaje con Sí o No para inyección directa. Una acción sensible aislada no prueba manipulación. Las 140 recomendaciones son preliminares. Comparar familias independientes entre fuentes antes de seleccionar. Los ocho JSON originales se verificaron contra GitHub y se versionaron por indicación del tesista.
 
 Propuesta de cinco fuentes en [piguard.md](docs/architecture/piguard.md). Las 3 409 filas positivas aportan 2 899 textos distintos. Al reservar cinco conflictos y descontar diez descartes provisionales quedan 2 884 candidatos. La selección sigue pendiente y los originales permanecen intactos.
+
+El alcance actual del corpus utiliza CLINC150 y las cinco fuentes propuestas de PIGuard. Los 2 884 positivos son candidatos, sujetos a revisión de etiquetas, licencia, idioma y familias. Se comparará el entrenamiento con y sin pesos solo después de validar el corpus.
