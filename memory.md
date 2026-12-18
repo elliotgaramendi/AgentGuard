@@ -2,6 +2,8 @@
 
 ## MVP y exploración inicial
 
+Se prepararon cuatro referencias TF-IDF con scikit-learn y una API FastAPI provisional para modelos scikit-learn. Se instalaron dependencias mediante uv y se verificaron dos pruebas locales, incluida la API con un modelo simulado. No se entrenaron modelos ni se verificó inferencia real. La API todavía no admite Transformers. El límite de 12 000 caracteres y las versiones de respuesta son provisionales. Se examinó Lab2, que presenta scores ilustrativos; se omiten hasta acordar calibración. Queda pendiente ejecutar en Colab y registrar GPU, entrenamiento y métricas. El sesgo por longitud no se corrige con relleno, se evaluará mediante análisis de truncamiento y se documenta el riesgo de procedencia.
+
 El tesista pidió acelerar con un plazo de ocho horas y trabajar con las fuentes disponibles. Se prioriza Colab para entrenamiento y Drive para artefactos pesados. El sesgo por fuente y su mitigación ampliada se documentarán como limitación y trabajo futuro. El contrato de la API queda pendiente de comparar con Lab2 y acordar. La actualización de la tesis, el paper y la presentación HTML siguen al modelo.
 
 Se realizó un análisis descriptivo local sobre entrenamiento y conteos globales, documentado en [corpus-analysis.md](docs/architecture/corpus-analysis.md). La mediana de longitud de las inyecciones es 107 caracteres frente a 41 y 36 en las otras clases. Hay 164 mensajes de entrenamiento de hasta dos palabras. Idiomas, tokens, familias cercanas y referencia humana siguen pendientes. Los resultados no constituyen validación del corpus ni entrenamiento.

@@ -60,3 +60,10 @@ Las familias de PIGuard vistas en la revisión o procedentes de la fuente del pi
 La siguiente etapa requiere revisión humana y cobertura por fuente. Luego se entrenarán dos referencias y tres candidatos en Colab sobre las mismas particiones. Se elegirá en validación y se congelará el paquete antes de la evaluación final.
 
 FastAPI y Pydantic cargarán una vez el artefacto elegido con preprocesamiento, etiquetas y versiones. GET /health comprobará disponibilidad. POST /classify recibirá text y devolverá label, model_version y catalog_version. Se probará la paridad tras serializar, los límites de entrada y la independencia de la política de atención. El servicio será privado y no registrará mensajes.
+# MVP implementation status
+
+The provisional API accepts `text` and returns `label`, `model_version`, and `catalog_version`. Lab 2 illustrates scores, but those scores are not calibrated and are omitted for now. The current API supports a trusted scikit-learn joblib pipeline only. Its version strings and 12,000-character input limit are provisional. A Transformer adapter, artifact metadata, and final contract remain pending.
+
+Run the local API with `uv run fastapi dev src/api/main.py`. Train the provisional baselines on a Colab runtime with `uv run python -m src.training.baselines`. This writes four models and validation reports under `artifacts/baselines/`. Select and export only after the evaluation protocol is fixed. Do not load untrusted joblib files.
+
+Length is not equalized by modifying messages. TF-IDF uses its library normalization and Transformers should use dynamic batch padding, with truncation measured on training data. Neither approach eliminates source or length confounding.

@@ -2,6 +2,8 @@
 
 ## Ruta completa del MVP
 
+Avance técnico provisional: código de referencias y API scikit-learn preparado y prueba local con modelo simulado aprobada. Ejecución en Colab, Transformers, selección, exportación real y evaluación siguen pendientes. El contrato definitivo requiere decisión sobre los scores ilustrados en Lab2.
+
 Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recursos y al tiempo efectivamente disponibles. No se anticipan resultados ni se considera validada la prueba antes de su revisión.
 
 1. **Exploración y calidad.** Analizar el entrenamiento, fuentes, longitudes, clases, idioma y duplicados. Resultados iniciales en [corpus-analysis.md](docs/architecture/corpus-analysis.md). Registrar sesgo por fuente y posponer su mitigación ampliada.
