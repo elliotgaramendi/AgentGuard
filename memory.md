@@ -2,6 +2,8 @@
 
 ## MVP y exploración inicial
 
+Por urgencia se repitieron las cuatro referencias ligeras en la Mac: SVM sin pesos obtuvo F1 macro de validación 0,965451. Se inició Uvicorn en `127.0.0.1:8000` con `artifacts/baselines/svm_unweighted.joblib`; `/health` devolvió `ready` y `/classify` devolvió `IN_SCOPE` para una consulta de saldo. El artefacto es local e ignorado por Git y la selección es provisional. Colab ya no aparecía entre las pestañas abiertas; hay que repetir y guardar los Transformers antes de elegir el modelo final.
+
 La salida de Colab confirmó que DistilBERT finalizó con código 0 y que la API con SVM real respondió HTTP 200 a tres ejemplos, uno por clase. El runtime se reinició: `/content/agentguard` y sus artefactos ya no existen. Las métricas de DistilBERT no se observaron, por lo que no se puede seleccionar entre modelos. Se requiere repetir la ejecución y guardar resultados en Drive; la nueva sesión solicita nuevamente autorización para montarlo. El notebook también indica un conflicto de guardado remoto.
 
 El 18 de diciembre se ejecutaron cuatro referencias en Colab con el corpus provisional. En validación, SVM sin ponderación obtuvo F1 macro 0,9655 y recall de inyección 0,9970. Esto no es evaluación final y puede estar afectado por el sesgo de fuente. Colab asignó GPU T4 y 12,67 GB de RAM. Se inició DistilBERT y falta confirmar su resultado. La autorización automática rechazó un clic para Google Drive for desktop por no corresponder al permiso de montaje de Colab ya concedido. Los artefactos de esta ejecución se guardan inicialmente en el runtime temporal y deben recuperarse antes de su desconexión.

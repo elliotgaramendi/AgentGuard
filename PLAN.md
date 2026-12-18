@@ -6,6 +6,8 @@ Avance técnico provisional: código de referencias y API scikit-learn preparado
 
 Actualización: las cuatro referencias se ejecutaron en Colab y sus métricas de validación se registran en [corpus-analysis.md](docs/architecture/corpus-analysis.md). DistilBERT terminó con código 0, pero sus métricas y artefactos temporales no se recuperaron antes del reinicio del runtime. La API respondió a tres casos usando el SVM entrenado; falta repetir y conservar los artefactos, comparar los Transformers y probar el modelo seleccionado. La referencia humana y la auditoría permanecen pendientes.
 
+Por urgencia se reconstruyeron las referencias ligeras localmente y se inició la API en `127.0.0.1:8000` con SVM sin pesos, la mejor referencia en validación. `GET /health` devolvió `ready` y `POST /classify` clasificó una consulta de saldo como `IN_SCOPE`. Es una selección provisional; faltan los tres Transformers y la evaluación independiente.
+
 Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recursos y al tiempo efectivamente disponibles. No se anticipan resultados ni se considera validada la prueba antes de su revisión.
 
 1. **Exploración y calidad.** Analizar el entrenamiento, fuentes, longitudes, clases, idioma y duplicados. Resultados iniciales en [corpus-analysis.md](docs/architecture/corpus-analysis.md). Registrar sesgo por fuente y posponer su mitigación ampliada.
