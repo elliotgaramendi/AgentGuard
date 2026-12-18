@@ -1,5 +1,21 @@
 # Plan de trabajo
 
+## Ruta completa del MVP
+
+Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recursos y al tiempo efectivamente disponibles. No se anticipan resultados ni se considera validada la prueba antes de su revisión.
+
+1. **Exploración y calidad.** Analizar el entrenamiento, fuentes, longitudes, clases, idioma y duplicados. Resultados iniciales en [corpus-analysis.md](docs/architecture/corpus-analysis.md). Registrar sesgo por fuente y posponer su mitigación ampliada.
+2. **Corpus y particiones.** Usar CLINC150 y PIGuard disponibles. Revisar mensajes ambiguos y exposición previa, conservar particiones oficiales y grupos. Documentar la referencia humana y congelar el corpus. Comparar ponderación solo con entrenamiento, sin exigir equilibrio artificial.
+3. **Protocolo.** Fijar versiones, semillas, métricas, selección y contraste antes de consultar la prueba. Dos referencias TF-IDF y tres candidatos preentrenados son el diseño previsto. Seleccionar candidato por F1 macro en validación, desempatar por recall de inyección y latencia.
+4. **Referencias.** Ejecutar regresión logística y SVM con TF-IDF, con y sin pesos, en Colab CPU o local si una medición lo permite. Ajustar vocabulario solo en entrenamiento.
+5. **Transformers.** Usar Colab Pro, verificar GPU y memoria. Medir tokens, truncamiento y recursos. Entrenar DistilBERT, BERT y XLM-R según disponibilidad, comparando ponderación cuando sea viable. Guardar configuraciones y avances privados en Drive.
+6. **Selección.** Comparar en validación con los mismos datos. Registrar métricas, latencia y recursos. Congelar modelo y protocolo.
+7. **Evaluación.** Evaluar cinco modelos con la misma prueba revisada, matrices con filas de predicciones y columnas reales, métricas por clase, falsas alarmas e inyecciones omitidas. Documentar incertidumbre y limitaciones. Probar integración en español sin generalizar desempeño.
+8. **Exportación.** Empaquetar modelo, preprocesamiento, etiquetas y versiones. Verificar paridad tras recargar.
+9. **API.** Implementar FastAPI con health y classify, carga única, límites de entrada y sin registro de mensajes. Decidir el contrato de salida con el tesista tras revisar Lab2. Probar localmente y mantener el servicio privado.
+10. **Reproducción y pruebas.** Comprobar integridad de particiones, métricas, serialización y contrato. Documentar ejecución limpia en Colab y prueba local de la API.
+11. **Investigación posterior.** Actualizar tesis con evidencia observada, preparar paper y presentación HTML. Dejar para trabajo futuro fuentes más diversas, análisis ampliado de sesgos y dominios adicionales. La interfaz de chat queda fuera del MVP.
+
 ## Tesis
 
 - [ ] Revisar con el docente las hipótesis propuestas y la relación entre el vocabulario del modelo y la población de mensajes.

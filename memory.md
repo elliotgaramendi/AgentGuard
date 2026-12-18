@@ -1,5 +1,11 @@
 # Memoria de avance por semana
 
+## MVP y exploración inicial
+
+El tesista pidió acelerar con un plazo de ocho horas y trabajar con las fuentes disponibles. Se prioriza Colab para entrenamiento y Drive para artefactos pesados. El sesgo por fuente y su mitigación ampliada se documentarán como limitación y trabajo futuro. El contrato de la API queda pendiente de comparar con Lab2 y acordar. La actualización de la tesis, el paper y la presentación HTML siguen al modelo.
+
+Se realizó un análisis descriptivo local sobre entrenamiento y conteos globales, documentado en [corpus-analysis.md](docs/architecture/corpus-analysis.md). La mediana de longitud de las inyecciones es 107 caracteres frente a 41 y 36 en las otras clases. Hay 164 mensajes de entrenamiento de hasta dos palabras. Idiomas, tokens, familias cercanas y referencia humana siguen pendientes. Los resultados no constituyen validación del corpus ni entrenamiento.
+
 Esta memoria registra el trabajo disponible en el proyecto. Los conceptos de cada clase se explican en el [resumen de presentaciones](docs/presentation/course-summary.md).
 
 ## Semana 1 · Propuesta y búsqueda inicial
