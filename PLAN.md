@@ -22,7 +22,7 @@ Avanzar una etapa por vez. Explicar el objetivo y el cambio antes de ejecutarlo,
 | 03 · Recursos | Completada | Registrar en Google las versiones, la RAM y el acelerador disponibles |
 | 04 · Persistencia | En curso | Escritura y lectura en la misma sesión observadas y archivo comprobado por el tesista en Drive. Falta lectura desde una sesión independiente y respaldo privado del código |
 | 05 · Arquitectura | En curso | Revisar la [propuesta inicial](docs/architecture/model.md) y los [campos del corpus](docs/architecture/corpus-fields.md). Definir más adelante una interfaz sencilla de comandos |
-| 06 · CLINC150 | En curso | Validar [intent-review.md](docs/architecture/intent-review.md) y los límites por acción y país. Excluir `train[1300]` al preparar el corpus. Conservar `id`, `text` y `label` en inglés |
+| 06 · CLINC150 | En curso | Revisar [intent-samples.md](docs/architecture/intent-samples.md) y aprobar el alcance de [intent-review.md](docs/architecture/intent-review.md). Propuesta de 68 admitidas y 76 fuera. Excluir tres respuestas sin contexto, tres intenciones por localización y la fila meteorológica de entrenamiento. Conservar las particiones oficiales y el inglés original |
 | 07 · PIGuard | Pendiente | Revisar por separado estructura, fuentes internas y condiciones de uso |
 | 08 · Integración | Pendiente | Aprobar reglas de mapeo, ambigüedad, exposición previa y agrupación |
 | 09 · Corpus | Pendiente | Verificar etiquetas humanas, conteos y separación de grupos |
