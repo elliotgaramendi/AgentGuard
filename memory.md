@@ -2,6 +2,8 @@
 
 ## MVP y exploración inicial
 
+El 18 de diciembre se ejecutaron cuatro referencias en Colab con el corpus provisional. En validación, SVM sin ponderación obtuvo F1 macro 0,9655 y recall de inyección 0,9970. Esto no es evaluación final y puede estar afectado por el sesgo de fuente. Colab asignó GPU T4 y 12,67 GB de RAM. Se inició DistilBERT y falta confirmar su resultado. La autorización automática rechazó un clic para Google Drive for desktop por no corresponder al permiso de montaje de Colab ya concedido. Los artefactos de esta ejecución se guardan inicialmente en el runtime temporal y deben recuperarse antes de su desconexión.
+
 Se prepararon cuatro referencias TF-IDF con scikit-learn y una API FastAPI provisional para modelos scikit-learn. Se instalaron dependencias mediante uv y se verificaron dos pruebas locales, incluida la API con un modelo simulado. No se entrenaron modelos ni se verificó inferencia real. La API todavía no admite Transformers. El límite de 12 000 caracteres y las versiones de respuesta son provisionales. Se examinó Lab2, que presenta scores ilustrativos; se omiten hasta acordar calibración. Queda pendiente ejecutar en Colab y registrar GPU, entrenamiento y métricas. El sesgo por longitud no se corrige con relleno, se evaluará mediante análisis de truncamiento y se documenta el riesgo de procedencia.
 
 El tesista pidió acelerar con un plazo de ocho horas y trabajar con las fuentes disponibles. Se prioriza Colab para entrenamiento y Drive para artefactos pesados. El sesgo por fuente y su mitigación ampliada se documentarán como limitación y trabajo futuro. El contrato de la API queda pendiente de comparar con Lab2 y acordar. La actualización de la tesis, el paper y la presentación HTML siguen al modelo.

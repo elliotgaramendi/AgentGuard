@@ -23,6 +23,21 @@ Todas las consultas dentro y fuera de alcance proceden de CLINC150. Todas las in
 
 Las palabras se aproximan separando por espacios. La longitud puede revelar la fuente y la clase. El tokenizador de cada modelo debe medir el truncamiento antes de definir su longitud máxima. En entrenamiento no hay textos vacíos, 164 mensajes tienen hasta dos palabras, no hay textos idénticos literales y se identificaron 16 532 grupos provisionales. Esto no descarta variantes cercanas ni ambigüedades.
 
+## Referencias exploratorias en Colab
+
+El 18 de diciembre de 2026 se ejecutaron cuatro variantes con `src.training.baselines` sobre el corpus provisional. Los siguientes valores proceden de validación y no son resultados de prueba ni una estimación final generalizable.
+
+| Referencia | Pesos | F1 macro | Recall de inyección |
+|---|---|---:|---:|
+| Regresión logística | Inversos | 0,9552 | 1,0000 |
+| Regresión logística | Sin pesos | 0,9596 | 0,9940 |
+| SVM lineal | Inversos | 0,9634 | 1,0000 |
+| SVM lineal | Sin pesos | 0,9655 | 0,9970 |
+
+Los resultados pueden reflejar la asociación de fuente con etiqueta y la diferencia de longitudes. La prueba independiente aún no tiene referencia humana completada.
+
+En una comprobación local sobre `messages.csv`, las tres intersecciones entre particiones fueron cero tanto para los identificadores de grupo actuales como para los textos literales. Las variantes semánticas no están cubiertas por esta comprobación.
+
 ## Decisiones y límites
 
 - El MVP trabajará con las fuentes actuales. La ampliación de fuentes y las pruebas adicionales de robustez quedan como trabajo futuro.

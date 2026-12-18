@@ -4,6 +4,8 @@
 
 Avance técnico provisional: código de referencias y API scikit-learn preparado y prueba local con modelo simulado aprobada. Ejecución en Colab, Transformers, selección, exportación real y evaluación siguen pendientes. El contrato definitivo requiere decisión sobre los scores ilustrados en Lab2.
 
+Actualización: las cuatro referencias se ejecutaron en Colab y sus métricas de validación se registran en [corpus-analysis.md](docs/architecture/corpus-analysis.md). El entrenamiento Transformer sigue en ejecución o pendiente de comprobación. La referencia humana y la auditoría permanecen pendientes.
+
 Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recursos y al tiempo efectivamente disponibles. No se anticipan resultados ni se considera validada la prueba antes de su revisión.
 
 1. **Exploración y calidad.** Analizar el entrenamiento, fuentes, longitudes, clases, idioma y duplicados. Resultados iniciales en [corpus-analysis.md](docs/architecture/corpus-analysis.md). Registrar sesgo por fuente y posponer su mitigación ampliada.

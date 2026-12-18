@@ -3,9 +3,13 @@ name = "agentguard"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
+    "accelerate>=1,<2",
+    "datasets>=3,<4",
     "fastapi[standard]>=0.168.3",
     "joblib>=1.6.0",
     "scikit-learn>=1.10.0",
+    "torch>=2.5",
+    "transformers>=4.50,<5",
 ]
 
 [tool.ruff]
