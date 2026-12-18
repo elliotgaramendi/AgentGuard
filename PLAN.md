@@ -4,7 +4,7 @@
 
 Avance técnico provisional: código de referencias y API scikit-learn preparado y prueba local con modelo simulado aprobada. Ejecución en Colab, Transformers, selección, exportación real y evaluación siguen pendientes. El contrato definitivo requiere decisión sobre los scores ilustrados en Lab2.
 
-Actualización: las cuatro referencias se ejecutaron en Colab y sus métricas de validación se registran en [corpus-analysis.md](docs/architecture/corpus-analysis.md). El entrenamiento Transformer sigue en ejecución o pendiente de comprobación. La referencia humana y la auditoría permanecen pendientes.
+Actualización: las cuatro referencias se ejecutaron en Colab y sus métricas de validación se registran en [corpus-analysis.md](docs/architecture/corpus-analysis.md). DistilBERT terminó con código 0, pero sus métricas y artefactos temporales no se recuperaron antes del reinicio del runtime. La API respondió a tres casos usando el SVM entrenado; falta repetir y conservar los artefactos, comparar los Transformers y probar el modelo seleccionado. La referencia humana y la auditoría permanecen pendientes.
 
 Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recursos y al tiempo efectivamente disponibles. No se anticipan resultados ni se considera validada la prueba antes de su revisión.
 
