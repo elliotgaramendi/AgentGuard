@@ -20,6 +20,8 @@ DistilBERT y BERT finalizaron en la T4 y sus modelos e informes están en Drive 
 
 XLM-R terminó con F1 macro de validación 0,9825. BERT se seleccionó entre los tres candidatos por su F1 macro de 0,9857 y está cargado en la API local. En 15 ejemplos funcionales en español, XLM-R acertó 10 y marcó cinco consultas legítimas como inyección; su entrenamiento truncó 714 de 2 026 inyecciones con el límite de 32 tokens. Los cinco modelos, sus reportes y los pesos están en `artifacts/`, con los pesos grandes versionados mediante Git LFS. Sigue pendiente la prueba independiente revisada y la auditoría del corpus.
 
+Por decisión del tesista, la API carga XLM-R por defecto para la demostración en español; BERT conserva la selección académica por validación. Se crearon dos interfaces HTML locales: la presentación en `web/presentation/` y el chat en `web/chat/`. El chat se probó con la API real. Se actualizaron el resumen, abstract y capítulos de desarrollo y resultados en la tesis de Drive y se exportó una copia Word; siguen pendientes la referencia humana, el contraste de hipótesis y la evaluación independiente.
+
 Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recursos y al tiempo efectivamente disponibles. No se anticipan resultados ni se considera validada la prueba antes de su revisión.
 
 1. **Exploración y calidad.** Analizar el entrenamiento, fuentes, longitudes, clases, idioma y duplicados. Resultados iniciales en [corpus-analysis.md](docs/architecture/corpus-analysis.md). Registrar sesgo por fuente y posponer su mitigación ampliada.
