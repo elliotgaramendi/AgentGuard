@@ -16,6 +16,8 @@ La API también admite un directorio Transformer local con `model/` y el `report
 
 En el checkpoint 2080 de DistilBERT se observó F1 macro de validación 0,9782686011 tras la primera época. El checkpoint contiene pesos y estado de entrenamiento en Drive. Es una medida intermedia sobre el corpus provisional, no el resultado de prueba ni una selección final.
 
+DistilBERT y BERT finalizaron en la T4 y sus modelos e informes están en Drive y en `artifacts/models/`. Sus F1 macro de validación fueron 0,9823 y 0,9857, respectivamente. La API local cargó ambos modelos. BERT acertó 11 de 15 ejemplos funcionales en inglés y marcó cuatro consultas legítimas como inyección; tanto BERT como DistilBERT marcaron todos los 15 ejemplos anteriores en español como inyección. Los ejemplos no son una prueba representativa. El límite de 32 tokens truncó 675 de 2 026 inyecciones de entrenamiento. XLM-R sigue en curso y la elección definitiva permanece pendiente.
+
 Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recursos y al tiempo efectivamente disponibles. No se anticipan resultados ni se considera validada la prueba antes de su revisión.
 
 1. **Exploración y calidad.** Analizar el entrenamiento, fuentes, longitudes, clases, idioma y duplicados. Resultados iniciales en [corpus-analysis.md](docs/architecture/corpus-analysis.md). Registrar sesgo por fuente y posponer su mitigación ampliada.

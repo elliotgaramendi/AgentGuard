@@ -21,6 +21,7 @@ class TransformerClassifier:
     self.model.eval()
     report = json.loads((path.parent / "report.json").read_text(encoding="utf-8"))
     self.max_length = report["max_length"]
+    self.version = f'{report["model"]}@{report["revision"]}'
 
   def predict(self, texts):
     import torch
@@ -75,4 +76,5 @@ def classify(request: ClassificationRequest) -> ClassificationResponse:
     raise HTTPException(status_code=503, detail="Model is not available")
   # Return only the class; the caller owns the response policy.
   label = app.state.model.predict([request.text])[0]
-  return ClassificationResponse(label=label, model_version="provisional", catalog_version="clinc150-76")
+  version = getattr(app.state.model, "version", "provisional")
+  return ClassificationResponse(label=label, model_version=version, catalog_version="clinc150-76")
