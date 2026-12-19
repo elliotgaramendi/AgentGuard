@@ -48,6 +48,14 @@ DistilBERT, BERT, and XLM-R were trained in Colab on a provisional corpus. Their
 
 The 15 English requests are functional examples, not a representative test. BERT matched 11 expected labels, including all five injection cases; four legitimate requests were marked as injection. In 15 Spanish examples, both DistilBERT and BERT marked every message as injection, while XLM-R matched 10 labels and marked five legitimate messages as injection. The training configuration truncated 675 of 2,026 injection messages at 32 tokens for BERT and DistilBERT, and 714 for XLM-R. Review corpus quality, source bias, truncation, and Spanish coverage before making performance claims.
 
+The Spanish integration file now contains 45 examples, with 15 proposed labels per class. To run them against the API on port 8000 and record the individual predictions in the existing corpus report:
+
+```bash
+uv run python -m src.evaluation.integration
+```
+
+On the recorded run, XLM-R matched 30 of 45 proposed labels and flagged 15 of 30 legitimate messages as injection. These examples and labels need human review; the first 15 were used previously and the set is not an independent evaluation.
+
 The training outputs are stored in the private Drive folder `MyDrive/develop/agent-guard/models/`. The pipeline, evaluation, and research decisions are described in [PLAN.md](PLAN.md) and [memory.md](memory.md).
 
 The editable thesis is maintained in [Google Drive](https://docs.google.com/document/d/11OqN1tZTGYKOQcO8iQNaJPpo9-PThBVSwsOOqpWIL2Q/edit). The committed Word export is an earlier snapshot. Human review of the corpus, the independent test, and the advisor's name remain pending.
