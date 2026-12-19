@@ -38,6 +38,7 @@ Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recurso
 
 ## Tesis
 
+- Se prepararon 300 mensajes funcionales en español, sin prefijos de relleno, en `data/processed/integration_es_natural_300.csv`: 30, 30 y 40 por clase para objetivos aproximados de 25, 50 y 75 caracteres. Las etiquetas propuestas requieren revisión; la ejecución del modelo está pendiente.
 - El tesista eligió la simulación de 150 mensajes como comprobación principal. La de 300 queda identificada como exploratoria, con sus limitaciones, en resultados. El índice general se actualizó en Google Docs; las páginas de 14 tablas y cuatro figuras se cotejaron con PDF. Restan citas textuales o con enlaces comunes por vincular mediante Zotero y revisar el nombre del asesor.
 - La tesis en Drive desarrolla métricas, hipótesis y conclusiones, e incorpora una simulación funcional de 300 mensajes dependientes y etiquetados por el asistente. Revisar el índice general automático y completar la vinculación de citas con Zotero; no se han confirmado las hipótesis.
 - El borrador `docs/thesis/paper.md` se amplió con los módulos REFORMS de las plantillas suministradas y una matriz de pendientes. PRISMA corresponde a revisiones sistemáticas y no se declara aplicable a este artículo experimental.
