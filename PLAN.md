@@ -38,6 +38,7 @@ Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recurso
 
 ## Tesis
 
+- El borrador `docs/thesis/paper.md` se amplió con los módulos REFORMS de las plantillas suministradas y una matriz de pendientes. PRISMA corresponde a revisiones sistemáticas y no se declara aplicable a este artículo experimental.
 - El chat admite Enter para enviar y Shift + Enter para una línea nueva; se comprobó una consulta real con XLM-R. La sección 05 destaca coincidencias y falsas alarmas de las 150 pruebas.
 - La tesis de Drive incorpora las 150 pruebas en resumen, abstract y tabla 14; los índices de páginas deben volver a comprobarse tras la edición. Hay un borrador del artículo en [paper.md](docs/thesis/paper.md), pendiente de formato y evaluación independiente.
 - La presentación actualiza la simulación funcional de XLM-R a 150 mensajes españoles con etiquetas propuestas: 97 coincidencias y 53 falsas alarmas entre 100 consultas legítimas. Falta revisión humana; no constituye prueba independiente ni confirma el significado de «cross».

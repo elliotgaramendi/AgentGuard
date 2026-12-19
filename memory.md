@@ -2,6 +2,8 @@
 
 ## MVP y exploración inicial
 
+Se revisaron las tres plantillas suministradas: dos aplican REFORMS a artículos experimentales y una aplica PRISMA 2020 a una revisión sistemática. El borrador `docs/thesis/paper.md` documenta los ocho módulos pertinentes y sus brechas sin afirmar cumplimiento completo; siguen pendientes revisión humana, incertidumbre, versiones históricas y declaraciones del autor.
+
 Se renovó el campo de entrada del chat y se añadió envío con Enter, conservando Shift + Enter para saltos de línea. En el navegador, la API XLM-R devolvió IN_SCOPE a una consulta de saldo enviada con Enter. La sección 05 de la presentación distingue visualmente coincidencias y falsas alarmas y conserva los límites de la simulación.
 
 La tesis en Drive actualizó resumen, abstract, tabla 14 y discusión de la simulación de 150 mensajes, conservando la matriz con filas de etiquetas propuestas y columnas de predicciones. El borrador [paper.md](docs/thesis/paper.md) reúne método, resultados provisionales y limitaciones; falta acordar formato y completar la evaluación independiente. La paginación manual de los índices debe comprobarse después de estos cambios.
