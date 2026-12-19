@@ -38,6 +38,7 @@ Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recurso
 
 ## Tesis
 
+- La tesis en Drive desarrolla métricas, hipótesis y conclusiones, e incorpora una simulación funcional de 300 mensajes dependientes y etiquetados por el asistente. Revisar el índice general automático y completar la vinculación de citas con Zotero; no se han confirmado las hipótesis.
 - El borrador `docs/thesis/paper.md` se amplió con los módulos REFORMS de las plantillas suministradas y una matriz de pendientes. PRISMA corresponde a revisiones sistemáticas y no se declara aplicable a este artículo experimental.
 - El chat admite Enter para enviar y Shift + Enter para una línea nueva; se comprobó una consulta real con XLM-R. La sección 05 destaca coincidencias y falsas alarmas de las 150 pruebas.
 - La tesis de Drive incorpora las 150 pruebas en resumen, abstract y tabla 14; los índices de páginas deben volver a comprobarse tras la edición. Hay un borrador del artículo en [paper.md](docs/thesis/paper.md), pendiente de formato y evaluación independiente.
