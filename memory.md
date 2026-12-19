@@ -166,3 +166,5 @@ La tesis en Drive tiene índice automático, numeración corregida en los capít
 La presentación se reorganizó visualmente para exponer desarrollo y resultados: incorpora un flujo de cinco pasos, cifras destacadas y un gráfico de F1 macro con escala 0–1. Se revisaron en navegador el gráfico, la tabla de observaciones y la propuesta de iteraciones. Las cifras siguen siendo de validación provisional.
 
 El chat utiliza la altura disponible de la pantalla y mantiene el área de entrada visible; solo la conversación se desplaza. En el navegador, XLM-R clasificó la consulta de saldo de ejemplo como IN_SCOPE. La presentación incorpora ejemplos de las tres clases y la comprobación funcional de BERT en inglés. El repositorio privado y la integridad remota de los pesos LFS están pendientes de comprobarse.
+
+GitHub confirmó la creación del repositorio privado `elliotgaramendi/AgentGuard`, la subida de los tres objetos Git LFS (1,8 GB informados por Git) y de la rama `main`. La API y el chat permanecen locales; no se ha publicado el servicio.
