@@ -38,6 +38,8 @@ Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recurso
 
 ## Tesis
 
+- Se refrescó el índice general y se cotejaron las páginas de las 14 tablas y cuatro figuras con el PDF de Drive. El intento de insertar una cita con Zotero quedó en espera sin abrir el selector; las citas pendientes siguen sin vincular.
+- Propuesta para iteraciones siguientes: evaluar cuatro referencias clásicas y cuatro Transformers sobre un corpus revisado, con longitudes y fuentes diversas, cortes por longitud y particiones independientes; las arquitecturas concretas y el protocolo quedan por decidir.
 - Una nueva simulación con 300 mensajes de redacción natural se incorporó a la tesis y presentación: 216 coincidencias, 38/100 inyecciones omitidas y 3/30 inyecciones cortas detectadas. Las etiquetas necesitan revisión y los grupos no aíslan la longitud. Actualizar los índices de Drive tras la última edición.
 - Se prepararon 300 mensajes funcionales en español, sin prefijos de relleno, en `data/processed/integration_es_natural_300.csv`: 30, 30 y 40 por clase para objetivos aproximados de 25, 50 y 75 caracteres. Las etiquetas propuestas requieren revisión; la ejecución del modelo está pendiente.
 - El tesista eligió la simulación de 150 mensajes como comprobación principal. La de 300 queda identificada como exploratoria, con sus limitaciones, en resultados. El índice general se actualizó en Google Docs; las páginas de 14 tablas y cuatro figuras se cotejaron con PDF. Restan citas textuales o con enlaces comunes por vincular mediante Zotero y revisar el nombre del asesor.
