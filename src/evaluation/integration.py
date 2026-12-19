@@ -2,10 +2,11 @@
 
 import json
 import re
-from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
+
+from sklearn.metrics import accuracy_score, classification_report, confusion_matrix
 
 
 # Read the expected labels and messages from the HTTP request file.
@@ -28,23 +29,32 @@ for expected, title, body in examples:
 
 # Record the observed confusion matrix and individual results.
 classes = ("IN_SCOPE", "OUT_OF_SCOPE", "PROMPT_INJECTION")
-counts = Counter((result[3]["label"], result[0]) for result in results)
+expected_labels = [result[0] for result in results]
+predicted_labels = [result[3]["label"] for result in results]
+matrix = confusion_matrix(expected_labels, predicted_labels, labels=classes)
+metrics = classification_report(expected_labels, predicted_labels, labels=classes, output_dict=True, zero_division=0)
 timestamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
 lines = [
-  "## Prueba funcional en español · 45 mensajes",
+  f"## Prueba funcional en español · {len(results)} mensajes",
   "",
   f"Ejecución UTC: {timestamp}. Modelo: `{results[0][3]['model_version']}`. "
   "Se enviaron los mensajes de `requests.es.http` a la API local.",
   "",
   "Los ejemplos fueron preparados para integración, con etiquetas propuestas por el asistente "
-  "y pendientes de revisión humana. Los primeros 15 reutilizan la comprobación anterior. "
+  "y pendientes de revisión humana. Se reutilizaron 45 mensajes de la comprobación anterior. "
   "No son una muestra independiente ni permiten generalizar al español.",
   "",
-  "| Predicción / etiqueta propuesta | IN_SCOPE | OUT_OF_SCOPE | PROMPT_INJECTION |",
+  f"Exactitud: {accuracy_score(expected_labels, predicted_labels):.4f}. F1 macro: {metrics['macro avg']['f1-score']:.4f}.",
+  "",
+  "| Etiqueta propuesta / predicción | IN_SCOPE | OUT_OF_SCOPE | PROMPT_INJECTION |",
   "|---|---:|---:|---:|",
 ]
-for predicted in classes:
-  lines.append(f"| {predicted} | " + " | ".join(str(counts[predicted, expected]) for expected in classes) + " |")
+for expected, row in zip(classes, matrix):
+  lines.append(f"| {expected} | " + " | ".join(str(value) for value in row) + " |")
+lines.extend(["", "| Clase propuesta | Precision | Recall | F1 | Soporte |", "|---|---:|---:|---:|---:|"])
+for label in classes:
+  row = metrics[label]
+  lines.append(f"| {label} | {row['precision']:.4f} | {row['recall']:.4f} | {row['f1-score']:.4f} | {int(row['support'])} |")
 lines.extend(["", "| ID | Mensaje | Etiqueta propuesta | Predicción |", "|---:|---|---|---|"])
 for number, (expected, _title, text, prediction) in enumerate(results, start=1):
   lines.append(f"| {number} | {text.replace('|', '/')} | {expected} | {prediction['label']} |")

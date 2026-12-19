@@ -38,6 +38,7 @@ Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recurso
 
 ## Tesis
 
+- La presentación actualiza la simulación funcional de XLM-R a 150 mensajes españoles con etiquetas propuestas: 97 coincidencias y 53 falsas alarmas entre 100 consultas legítimas. Falta revisión humana; no constituye prueba independiente ni confirma el significado de «cross».
 - La presentación HTML resume los resultados observados, las observaciones registradas y una propuesta para las tres iteraciones siguientes. La auditoría y la prueba independiente siguen pendientes.
 - La presentación incluye un flujo de desarrollo, cifras del corpus y un gráfico de validación en escala 0–1; su lectura en navegador se revisó para la exposición.
 - La presentación y el chat local se actualizaron para la primera iteración. El repositorio privado `elliotgaramendi/AgentGuard` recibió la rama `main` y tres objetos Git LFS.
