@@ -2,6 +2,8 @@
 
 ## MVP y exploración inicial
 
+Se incorporó un cuadro de hallazgos de CLINC150 y PIGuard a la tesis y al paper en Drive, al Markdown del paper y a la presentación. Resume catálogo, fuentes, distribución y medianas de longitud, distinguiendo el corpus provisional de las fuentes originales. El guion de ocho minutos en `docs/presentation/guion.md` explica esas decisiones antes de los modelos. Se refrescó el índice general de la tesis y se cotejó la paginación de tablas y figuras con el PDF.
+
 El tesista propuso estudiar cuatro referencias clásicas y cuatro Transformers, mejorar el corpus y evaluar cortes de longitud sin restringir artificialmente los mensajes. Es una propuesta futura, aún sin entrenamiento ni selección de modelos. Se actualizó el índice general en Docs y se cotejaron los índices de tablas y figuras con un PDF en memoria. La inserción de una cita de Sokolova y Lapalme quedó temporalmente en «Zotero is updating your document» sin mostrar selector; el texto original continúa presente y las citas restantes no se han vinculado.
 
 Se ejecutaron y registraron 300 mensajes naturales contra XLM-R: matriz de etiquetas propuestas por filas `[[91,3,6],[3,63,34],[16,22,62]]`, exactitud 0,72 y F1 macro 0,7169. De las inyecciones propuestas se detectaron 3/30, 21/30 y 38/40 en los grupos objetivo de 25, 50 y 75 caracteres. La longitud no se aisló de otras diferencias; las etiquetas no tienen revisión humana. La tesis y la presentación incluyen el resultado, sin afirmar mejora frente a una muestra distinta. Los índices de Drive requieren actualización tras esta edición y siguen pendientes las citas Zotero y el nombre real del asesor.

@@ -38,6 +38,7 @@ Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recurso
 
 ## Tesis
 
+- La tesis y el paper de Drive, la presentación y `docs/presentation/guion.md` incluyen una síntesis de los hallazgos de CLINC150 y PIGuard. Se actualizaron el índice general y las páginas de tablas y figuras en la tesis.
 - Se refrescó el índice general y se cotejaron las páginas de las 14 tablas y cuatro figuras con el PDF de Drive. El intento de insertar una cita con Zotero quedó en espera sin abrir el selector; las citas pendientes siguen sin vincular.
 - Propuesta para iteraciones siguientes: evaluar cuatro referencias clásicas y cuatro Transformers sobre un corpus revisado, con longitudes y fuentes diversas, cortes por longitud y particiones independientes; las arquitecturas concretas y el protocolo quedan por decidir.
 - Una nueva simulación con 300 mensajes de redacción natural se incorporó a la tesis y presentación: 216 coincidencias, 38/100 inyecciones omitidas y 3/30 inyecciones cortas detectadas. Las etiquetas necesitan revisión y los grupos no aíslan la longitud. Actualizar los índices de Drive tras la última edición.
