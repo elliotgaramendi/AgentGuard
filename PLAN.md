@@ -46,6 +46,7 @@ Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recurso
 - La tesis en Drive incorpora la figura 3 del flujo de desarrollo y la figura 4 de F1 macro en validación, con la paleta de las tablas. La presentación identifica las figuras correspondientes.
 - Los índices de las cuatro figuras y catorce tablas se contrastaron con la vista de impresión de Drive y muestran sus páginas. Son entradas manuales: deben revisarse si cambia la paginación. La portada aún requiere el nombre del asesor.
 - El README incluye un inicio rápido con `uv sync --locked` y `uv run fastapi dev`; el arranque y una solicitud real se verificaron en el puerto 8002. Se añadió el enlace de GitHub al capítulo IV de la tesis.
+- A solicitud del tesista, el repositorio `elliotgaramendi/AgentGuard` pasó a ser público. Su código, datos versionados, pesos LFS e historial son visibles en GitHub.
 - [ ] Revisar con el docente las hipótesis propuestas y la relación entre el vocabulario del modelo y la población de mensajes.
 - [ ] Actualizar la figura 1 del capítulo III cuando se decida el flujo práctico y revisar las figuras existentes por referencias a la traducción.
 - [ ] Revisar en Drive las citas y la presentación de las tablas y figuras modificadas.

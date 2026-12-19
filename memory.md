@@ -180,3 +180,5 @@ En Drive se incorporaron dos figuras: la figura 3 muestra el flujo desde las fue
 Los índices de figuras y tablas se reconstruyeron con números de página y se compararon con la vista de impresión de la tesis: figuras 1–4 y tablas 1–14. Los números son manuales y requieren revisión tras cambios de paginación. Se corrigió el estilo de un párrafo que aparecía en el índice general y se actualizó ese índice. En la portada sigue un nombre de asesor provisional; no se ha identificado su nombre real.
 
 El tesista pidió hacer público `elliotgaramendi/AgentGuard` y enlazarlo desde la tesis. Se incorporó el enlace en el capítulo IV. El README presenta el inicio rápido con Git LFS, `uv sync --locked` y `uv run fastapi dev`; el punto de entrada de FastAPI se configuró en `pyproject.toml`. En el puerto 8002 se comprobó `/health` y una consulta que devolvió `IN_SCOPE`; el servicio principal permanece en el puerto 8000.
+
+GitHub confirmó que `elliotgaramendi/AgentGuard` ahora es público, después de la verificación de identidad del tesista. La visibilidad incluye los archivos versionados, los pesos de Git LFS y el historial del repositorio.
