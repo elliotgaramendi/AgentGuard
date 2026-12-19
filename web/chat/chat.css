@@ -1,0 +1,24 @@
+/* Keep the composer visible while only the conversation scrolls. */
+.chat-page{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column}
+.chat-page .topbar{flex:none;position:relative}
+.chat-page .chat-shell{flex:1;min-height:0;height:auto;grid-template-columns:270px minmax(0,1fr)}
+.chat-page .sidebar{display:flex;flex-direction:column;padding:32px 26px;background:var(--yellow);overflow:auto}
+.side-stamp{font:900 italic 54px/.75 'Work Sans',sans-serif;letter-spacing:-.1em;margin:45px 0 26px;transform:rotate(-7deg)}
+.side-stamp span{color:var(--pink);font-size:45px}
+.sidebar h3{font-size:29px}.side-bottom{margin-top:auto;padding-top:18px}.side-bottom p{border-top:2px solid;padding-top:20px}
+.chat-page .chat-main{min-height:0;padding:0;overflow:hidden;background:var(--cream)}
+.chat-head{flex:none;background:var(--white);min-height:75px}.chat-head strong{font:900 italic 20px 'Work Sans',sans-serif;letter-spacing:-.04em}.chat-head strong span{color:var(--pink)}
+.status{border:1.5px solid var(--ink);border-radius:99px;background:var(--green);padding:8px 10px;white-space:nowrap;font-size:10px}
+.conversation{flex:1;min-height:0;width:100%;max-width:960px;padding:20px 34px;overscroll-behavior:contain}
+.welcome{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px 0}
+.welcome-mark{width:62px;height:62px;display:grid;place-items:center;background:var(--pink);border:2px solid var(--ink);border-radius:20px;box-shadow:4px 4px 0 var(--ink);font-size:40px;transform:rotate(-9deg);margin-bottom:22px}
+.welcome h1{font-size:clamp(39px,5vw,68px);margin:15px 0}.welcome h1 span{color:var(--pink)}.welcome p{margin:0 0 24px;color:#514a4a}
+.examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:min(720px,100%);gap:10px}
+.examples .example{border:2px solid var(--ink);border-radius:14px;background:var(--white);padding:16px;text-align:left;font-weight:700;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+.example:nth-child(2){background:var(--blue)}.example:nth-child(3){background:#ffb0d1}.example span{display:block;font:700 10px 'Space Mono',monospace;margin-bottom:8px}
+.example:hover,.send:hover{transform:translateY(-2px)}
+.chat-page .composer{flex:none;padding:12px 24px 16px;width:min(100%,1008px)}
+.composer form{border-radius:16px}.composer .note{margin:8px 0 0;font-size:11px}.send{box-shadow:2px 2px 0 var(--ink)}
+.message.user{flex-direction:row-reverse}.message.user .bubble{background:var(--blue)}.message.assistant .bubble{box-shadow:3px 3px 0 var(--ink)}
+@media(max-width:760px){.chat-page .chat-shell{grid-template-columns:1fr}.chat-page .sidebar{display:none}.chat-head{padding:14px 18px;min-height:65px}.chat-head strong{font-size:17px}.conversation{padding:15px 18px}.welcome h1{font-size:clamp(36px,10vw,53px)}.welcome-mark{width:48px;height:48px;font-size:30px;margin-bottom:14px}.examples{grid-template-columns:1fr;gap:7px}.examples .example{padding:10px 14px}.example span{display:inline;margin-right:8px}.composer .note{font-size:10px}}
+@media(max-height:700px){.welcome-mark{display:none}.welcome h1{font-size:clamp(34px,5vh,54px);margin:8px 0}.welcome p{margin-bottom:12px}.welcome{justify-content:flex-start}.examples .example{padding:10px}.chat-page .composer{padding-top:6px}}
