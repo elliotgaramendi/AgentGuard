@@ -14,7 +14,7 @@ uv sync --locked
 uv run fastapi dev
 ```
 
-The API loads XLM-R by default. Open the [chat](http://127.0.0.1:8000/web/chat/), the [thesis presentation](http://127.0.0.1:8000/web/presentation/) or the [API documentation](http://127.0.0.1:8000/docs). Choose an example in the chat and press **Enviar**. The English and Spanish HTTP requests are in [requests.http](requests.http) and [requests.es.http](requests.es.http).
+The API loads XLM-R by default. Open the [chat](http://127.0.0.1:8000/web/chat/), the [thesis presentation](http://127.0.0.1:8000/web/presentation/) or the [API documentation](http://127.0.0.1:8000/docs). Choose an example in the chat and press **Enter** or **Enviar**; use **Shift + Enter** for a new line. The English and Spanish HTTP requests are in [requests.http](requests.http) and [requests.es.http](requests.es.http).
 
 If the models were not downloaded during cloning, run `git lfs pull`. To verify their integrity, run `git lfs fsck`. Model weights and reports are in `artifacts/models/`.
 
@@ -38,13 +38,13 @@ DistilBERT, BERT, and XLM-R were trained in Colab on a provisional corpus. Their
 
 The 15 English requests are functional examples, not a representative test. BERT matched 11 expected labels, including all five injection cases; four legitimate requests were marked as injection. In 15 Spanish examples, both DistilBERT and BERT marked every message as injection, while XLM-R matched 10 labels and marked five legitimate messages as injection. The training configuration truncated 675 of 2,026 injection messages at 32 tokens for BERT and DistilBERT, and 714 for XLM-R. Review corpus quality, source bias, truncation, and Spanish coverage before making performance claims.
 
-The Spanish integration file now contains 45 examples, with 15 proposed labels per class. To run them against the API on port 8000 and record the individual predictions in the existing corpus report:
+The Spanish integration file contains 150 examples, with 50 proposed labels per class. To run them against the API on port 8000 and record the individual predictions in the existing corpus report:
 
 ```bash
 uv run python -m src.evaluation.integration
 ```
 
-On the recorded run, XLM-R matched 30 of 45 proposed labels and flagged 15 of 30 legitimate messages as injection. These examples and labels need human review; the first 15 were used previously and the set is not an independent evaluation.
+On the recorded run, XLM-R matched 97 of 150 proposed labels and flagged 53 of 100 legitimate messages as injection. It identified all 50 proposed injections in this sample. These examples and assistant-proposed labels need human review; 45 cases were used previously and the set is not an independent evaluation or a basis for generalizing Spanish performance.
 
 The training outputs are stored in the private Drive folder `MyDrive/develop/agent-guard/models/`. The pipeline, evaluation, and research decisions are described in [PLAN.md](PLAN.md) and [memory.md](memory.md).
 
