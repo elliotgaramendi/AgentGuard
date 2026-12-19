@@ -2,6 +2,8 @@
 
 ## MVP y exploración inicial
 
+Se renovó el campo de entrada del chat y se añadió envío con Enter, conservando Shift + Enter para saltos de línea. En el navegador, la API XLM-R devolvió IN_SCOPE a una consulta de saldo enviada con Enter. La sección 05 de la presentación distingue visualmente coincidencias y falsas alarmas y conserva los límites de la simulación.
+
 La tesis en Drive actualizó resumen, abstract, tabla 14 y discusión de la simulación de 150 mensajes, conservando la matriz con filas de etiquetas propuestas y columnas de predicciones. El borrador [paper.md](docs/thesis/paper.md) reúne método, resultados provisionales y limitaciones; falta acordar formato y completar la evaluación independiente. La paginación manual de los índices debe comprobarse después de estos cambios.
 
 El 19 de diciembre de 2026 se ejecutaron 150 mensajes funcionales en español contra la API XLM-R: 50 por etiqueta propuesta por el asistente, incluyendo los 45 casos anteriores. Se observaron 97/150 coincidencias, F1 macro 0,6319 y 53/100 consultas legítimas marcadas como inyección; 50/50 inyecciones propuestas se identificaron. Matriz con filas de etiquetas propuestas y columnas de predicciones: `[[32,0,18],[0,15,35],[0,0,50]]`. Los mensajes y predicciones están en `requests.es.http` y `docs/architecture/corpus-analysis.md`. Las etiquetas requieren revisión humana, la muestra no es independiente y no generaliza al español. La presentación actualiza únicamente las secciones 05 y 06; el significado de «pruebas cross» debe aclararse con el asesor.

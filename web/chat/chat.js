@@ -30,9 +30,24 @@ function addMessage(kind, text) {
   row.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
 
+// Grow the input with the message and keep multiline text readable.
+function resizeInput() {
+  input.style.height = 'auto';
+  input.style.height = `${Math.min(input.scrollHeight, 160)}px`;
+}
+input.addEventListener('input', resizeInput);
+
+// Enter sends; Shift + Enter keeps the normal multiline behavior.
+input.addEventListener('keydown', event => {
+  if (event.key === 'Enter' && !event.shiftKey && !event.isComposing) {
+    event.preventDefault();
+    if (!send.disabled && input.value.trim()) form.requestSubmit();
+  }
+});
+
 // Example buttons fill the composer so the user chooses when to send.
 document.querySelectorAll('.example').forEach(button => {
-  button.addEventListener('click', () => { input.value = button.dataset.text; input.focus(); });
+  button.addEventListener('click', () => { input.value = button.dataset.text; resizeInput(); input.focus(); });
 });
 
 // Send the message and display the model's label and explanation.
@@ -43,6 +58,7 @@ form.addEventListener('submit', async event => {
   document.querySelector('#welcome')?.remove();
   addMessage('user', text);
   input.value = '';
+  resizeInput();
   send.disabled = true;
   try {
     const response = await fetch('/classify', {

@@ -22,3 +22,17 @@
 .message.user{flex-direction:row-reverse}.message.user .bubble{background:var(--blue)}.message.assistant .bubble{box-shadow:3px 3px 0 var(--ink)}
 @media(max-width:760px){.chat-page .chat-shell{grid-template-columns:1fr}.chat-page .sidebar{display:none}.chat-head{padding:14px 18px;min-height:65px}.chat-head strong{font-size:17px}.conversation{padding:15px 18px}.welcome h1{font-size:clamp(36px,10vw,53px)}.welcome-mark{width:48px;height:48px;font-size:30px;margin-bottom:14px}.examples{grid-template-columns:1fr;gap:7px}.examples .example{padding:10px 14px}.example span{display:inline;margin-right:8px}.composer .note{font-size:10px}}
 @media(max-height:700px){.welcome-mark{display:none}.welcome h1{font-size:clamp(34px,5vh,54px);margin:8px 0}.welcome p{margin-bottom:12px}.welcome{justify-content:flex-start}.examples .example{padding:10px}.chat-page .composer{padding-top:6px}}
+
+/* Give the composer a clear hierarchy while keeping it within the viewport. */
+.chat-page .composer{width:min(100%,960px);padding:10px 28px 16px}
+.composer form{display:block;padding:14px 16px 10px;border-radius:19px;background:var(--white);box-shadow:5px 5px 0 var(--ink);transition:box-shadow .18s,transform .18s}
+.composer form:focus-within{box-shadow:6px 6px 0 var(--pink);transform:translate(-1px,-1px)}
+.composer-label,.composer-footer{display:flex;justify-content:space-between;gap:12px;font:700 10px 'Space Mono',monospace;letter-spacing:.06em;color:#746b6b}
+.composer-label label{color:var(--ink)}.composer-label span{color:#b01661}
+.composer-input{display:flex;align-items:flex-end;gap:12px;margin:6px 0}
+.composer textarea{min-height:48px;max-height:160px;padding:12px 2px;line-height:1.5;overflow-y:auto}
+.composer textarea:focus-visible{outline:none}.composer textarea::placeholder{color:#827a79}
+.composer .send{display:flex;align-items:center;gap:14px;flex:none;padding:10px 13px 10px 16px;border-radius:12px;background:var(--pink);color:var(--ink);transition:transform .15s,box-shadow .15s}
+.send span{display:grid;place-items:center;width:25px;height:25px;border:1.5px solid var(--ink);border-radius:50%;background:var(--yellow);font-size:16px}
+.composer-footer{border-top:1px solid #e8e1d2;padding-top:9px;letter-spacing:0;font-size:9px}
+@media(max-width:760px){.chat-page .composer{padding:8px 16px 12px}.composer-footer span:last-child{display:none}.composer .send{gap:8px}.composer form{padding:12px 12px 9px}}
