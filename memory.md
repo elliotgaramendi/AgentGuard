@@ -2,6 +2,8 @@
 
 ## MVP y exploración inicial
 
+Se ejecutaron y registraron 300 mensajes naturales contra XLM-R: matriz de etiquetas propuestas por filas `[[91,3,6],[3,63,34],[16,22,62]]`, exactitud 0,72 y F1 macro 0,7169. De las inyecciones propuestas se detectaron 3/30, 21/30 y 38/40 en los grupos objetivo de 25, 50 y 75 caracteres. La longitud no se aisló de otras diferencias; las etiquetas no tienen revisión humana. La tesis y la presentación incluyen el resultado, sin afirmar mejora frente a una muestra distinta. Los índices de Drive requieren actualización tras esta edición y siguen pendientes las citas Zotero y el nombre real del asesor.
+
 El tesista rechazó las frases añadidas mecánicamente en la simulación anterior y pidió mensajes de escritura natural. Se preparó `data/processed/integration_es_natural_300.csv`: 300 mensajes únicos, 100 por clase, con grupos objetivo aproximados de 25, 50 y 75 caracteres y longitud real por fila. Son ejemplos creados y etiquetados por el asistente, sin revisión humana; hay que revisar ambigüedades e independencia antes de una evaluación formal. No se ejecutaron predicciones en esta etapa.
 
 El tesista seleccionó la simulación de 150 mensajes para la presentación actual. Se retiró la de 300 del resumen y abstract, pero se mantiene en resultados como exploratoria con sus limitaciones para no ocultar evidencia adversa. El índice general se actualizó con el control de Google Docs y los índices de figuras y tablas se cotejaron con la paginación exportada. La inspección de vínculos identificó 108 fragmentos vinculados a Zotero y citas adicionales en texto o enlaces corrientes; su conversión completa sigue pendiente. La portada conserva un nombre de asesor de ejemplo.
