@@ -8,6 +8,7 @@ from typing import Literal
 
 import joblib
 from fastapi import FastAPI, HTTPException
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, field_validator
 
 
@@ -37,7 +38,7 @@ class TransformerClassifier:
 @asynccontextmanager
 async def lifespan(app: FastAPI):
   # Load the trusted local artifact once when the server starts.
-  path = Path(os.environ.get("AGENTGUARD_MODEL", "artifacts/model/model.joblib"))
+  path = Path(os.environ.get("AGENTGUARD_MODEL", "artifacts/models/xlmr_unweighted/model"))
   if path.is_dir():
     app.state.model = TransformerClassifier(path)
   else:
@@ -78,3 +79,7 @@ def classify(request: ClassificationRequest) -> ClassificationResponse:
   label = app.state.model.predict([request.text])[0]
   version = getattr(app.state.model, "version", "provisional")
   return ClassificationResponse(label=label, model_version=version, catalog_version="clinc150-76")
+
+
+# Serve both interfaces from the same origin as the private API.
+app.mount("/web", StaticFiles(directory="web", html=True), name="web")
