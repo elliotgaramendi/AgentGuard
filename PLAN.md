@@ -41,6 +41,7 @@ Plazo indicado por el tesista: ocho horas. El alcance se ajustará a los recurso
 - La presentación HTML resume los resultados observados, las observaciones registradas y una propuesta para las tres iteraciones siguientes. La auditoría y la prueba independiente siguen pendientes.
 - La presentación incluye un flujo de desarrollo, cifras del corpus y un gráfico de validación en escala 0–1; su lectura en navegador se revisó para la exposición.
 - La presentación y el chat local se actualizaron para la primera iteración. El repositorio privado `elliotgaramendi/AgentGuard` recibió la rama `main` y tres objetos Git LFS.
+- Un clon limpio descargó los tres modelos desde GitHub y pasó `git lfs fsck`. Se ejecutaron `uv sync --locked` y la API en el puerto 8001; el chat clasificó la consulta de saldo como `IN_SCOPE`.
 - [ ] Revisar con el docente las hipótesis propuestas y la relación entre el vocabulario del modelo y la población de mensajes.
 - [ ] Actualizar la figura 1 del capítulo III cuando se decida el flujo práctico y revisar las figuras existentes por referencias a la traducción.
 - [ ] Revisar en Drive las citas y la presentación de las tablas y figuras modificadas.

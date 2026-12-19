@@ -168,3 +168,7 @@ La presentación se reorganizó visualmente para exponer desarrollo y resultados
 El chat utiliza la altura disponible de la pantalla y mantiene el área de entrada visible; solo la conversación se desplaza. En el navegador, XLM-R clasificó la consulta de saldo de ejemplo como IN_SCOPE. La presentación incorpora ejemplos de las tres clases y la comprobación funcional de BERT en inglés. El repositorio privado y la integridad remota de los pesos LFS están pendientes de comprobarse.
 
 GitHub confirmó la creación del repositorio privado `elliotgaramendi/AgentGuard`, la subida de los tres objetos Git LFS (1,8 GB informados por Git) y de la rama `main`. La API y el chat permanecen locales; no se ha publicado el servicio.
+
+Se clonó el repositorio en un directorio temporal sin reutilizar los pesos locales. Git LFS descargó los tres modelos y `git lfs fsck` pasó; `uv sync --locked` instaló el entorno y FastAPI se ejecutó en el puerto 8001 para evitar el servicio existente. En el navegador, el chat del clon clasificó la consulta de saldo como `IN_SCOPE`. El README documenta Git LFS, el puerto alternativo y el estado vigente de la tesis.
+
+En la tesis de Drive se añadieron tablas con la configuración compartida, el F1 macro comparativo, métricas por clase de BERT y la matriz funcional de XLM-R; se aplicó el estilo azul de las tablas existentes y resaltado celeste a ideas clave. Los resultados siguen siendo provisionales y la muestra en español no representa desempeño general.

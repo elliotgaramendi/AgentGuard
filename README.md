@@ -4,6 +4,16 @@ AgentGuard classifies a user message as `IN_SCOPE`, `OUT_OF_SCOPE`, or `PROMPT_I
 
 ## Setup
 
+Install Git LFS and uv, then clone the private repository with an account that has access:
+
+```bash
+git lfs install
+git clone https://github.com/elliotgaramendi/AgentGuard.git
+cd AgentGuard
+git lfs pull
+git lfs fsck
+```
+
 ```bash
 uv sync --locked
 ```
@@ -17,6 +27,8 @@ uv run fastapi dev src/api/main.py
 ```
 
 The API loads XLM-R by default. Open `http://127.0.0.1:8000/web/presentation/` for the thesis presentation, `http://127.0.0.1:8000/web/chat/` for the classifier demo, or `http://127.0.0.1:8000/docs` for the API. The English and Spanish requests are in [requests.http](requests.http) and [requests.es.http](requests.es.http).
+
+If port 8000 is already in use, run `uv run fastapi dev src/api/main.py --port 8001` and open the same paths on port 8001. In the chat, select an example and press **Enviar** to see its predicted label.
 
 To run BERT instead, set the model directory before starting the API:
 
@@ -38,4 +50,4 @@ The 15 English requests are functional examples, not a representative test. BERT
 
 The training outputs are stored in the private Drive folder `MyDrive/develop/agent-guard/models/`. The pipeline, evaluation, and research decisions are described in [PLAN.md](PLAN.md) and [memory.md](memory.md).
 
-The updated thesis is available as [AgentGuard-Tesis.docx](docs/thesis/AgentGuard-Tesis.docx). The Drive document remains the editable source. Human review of the corpus and independent test, the advisor's name, and replacement of the earlier data-flow figure remain pending.
+The editable thesis is maintained in [Google Drive](https://docs.google.com/document/d/11OqN1tZTGYKOQcO8iQNaJPpo9-PThBVSwsOOqpWIL2Q/edit). The committed Word export is an earlier snapshot. Human review of the corpus, the independent test, and the advisor's name remain pending.
