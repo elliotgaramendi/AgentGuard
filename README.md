@@ -2,38 +2,28 @@
 
 AgentGuard classifies a user message as `IN_SCOPE`, `OUT_OF_SCOPE`, or `PROMPT_INJECTION`. The API runs locally and does not decide how the application responds.
 
-## Setup
+## Quickstart
 
-Install Git LFS and uv, then clone the private repository with an account that has access:
+Prerequisites: Python 3.12 or newer, [uv](https://docs.astral.sh/uv/) and [Git LFS](https://git-lfs.com/). The first clone downloads the three model weights (about 1.8 GB).
 
 ```bash
 git lfs install
 git clone https://github.com/elliotgaramendi/AgentGuard.git
 cd AgentGuard
-git lfs pull
-git lfs fsck
-```
-
-```bash
 uv sync --locked
+uv run fastapi dev
 ```
 
-## Run the API
+The API loads XLM-R by default. Open the [chat](http://127.0.0.1:8000/web/chat/), the [thesis presentation](http://127.0.0.1:8000/web/presentation/) or the [API documentation](http://127.0.0.1:8000/docs). Choose an example in the chat and press **Enviar**. The English and Spanish HTTP requests are in [requests.http](requests.http) and [requests.es.http](requests.es.http).
 
-The trained model and its report are under `artifacts/models/`. Large weights use Git LFS and are also backed up in private Google Drive. After cloning a repository with access to its LFS storage, run `git lfs pull` to obtain the weights.
+If the models were not downloaded during cloning, run `git lfs pull`. To verify their integrity, run `git lfs fsck`. Model weights and reports are in `artifacts/models/`.
 
-```bash
-uv run fastapi dev src/api/main.py
-```
-
-The API loads XLM-R by default. Open `http://127.0.0.1:8000/web/presentation/` for the thesis presentation, `http://127.0.0.1:8000/web/chat/` for the classifier demo, or `http://127.0.0.1:8000/docs` for the API. The English and Spanish requests are in [requests.http](requests.http) and [requests.es.http](requests.es.http).
-
-If port 8000 is already in use, run `uv run fastapi dev src/api/main.py --port 8001` and open the same paths on port 8001. In the chat, select an example and press **Enviar** to see its predicted label.
+If port 8000 is already in use, run `uv run fastapi dev --port 8001` and open the same paths on port 8001.
 
 To run BERT instead, set the model directory before starting the API:
 
 ```bash
-AGENTGUARD_MODEL=artifacts/models/bert_unweighted/model uv run fastapi dev src/api/main.py
+AGENTGUARD_MODEL=artifacts/models/bert_unweighted/model uv run fastapi dev
 ```
 
 ## Training
