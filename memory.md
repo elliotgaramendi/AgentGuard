@@ -182,3 +182,5 @@ Los índices de figuras y tablas se reconstruyeron con números de página y se 
 El tesista pidió hacer público `elliotgaramendi/AgentGuard` y enlazarlo desde la tesis. Se incorporó el enlace en el capítulo IV. El README presenta el inicio rápido con Git LFS, `uv sync --locked` y `uv run fastapi dev`; el punto de entrada de FastAPI se configuró en `pyproject.toml`. En el puerto 8002 se comprobó `/health` y una consulta que devolvió `IN_SCOPE`; el servicio principal permanece en el puerto 8000.
 
 GitHub confirmó que `elliotgaramendi/AgentGuard` ahora es público, después de la verificación de identidad del tesista. La visibilidad incluye los archivos versionados, los pesos de Git LFS y el historial del repositorio.
+
+En `artifacts/transfer/`, los fragmentos de BERT y XLM-R se verificaron concatenando sus partes y comparando sus hashes con los pesos LFS: coinciden. También existen dos ZIP de transferencia antiguos. La herramienta no autorizó el acceso a Finder para moverlos a la papelera, por lo que siguen presentes; no se modificaron los modelos originales.
